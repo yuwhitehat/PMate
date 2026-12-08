@@ -16,6 +16,14 @@ PMate 是一个纯前端 + BYOK 的 AI 产品经理工作台：以**六阶推进
 - **BYOK 联网**：自带 Key，支持 DeepSeek / 阿里云百炼 / 智谱 / 火山方舟等，部分渠道支持联网搜索
 - **数据自持**：导出/导入备份，换设备搬家，API Key 不入备份
 
+## 界面一览
+
+| 使用介绍（方法论与规则） | 项目工作台（六阶推进 + 长记忆） |
+|:---:|:---:|
+| ![使用介绍](screenshots/intro.jpg) | ![项目工作台](screenshots/workbench.jpg) |
+| **知识答疑（知识库佐证 + 诚实兜底）** | **报告页（阶段总结自动归档）** |
+| ![知识答疑](screenshots/qa.jpg) | ![报告页](screenshots/reports.jpg) |
+
 ## 本地运行
 
 要求：Node.js 20+
