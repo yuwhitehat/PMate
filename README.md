@@ -21,13 +21,13 @@ PMate 是一个纯前端 + BYOK 的 AI 产品经理工作台：以**六阶推进
 要求：Node.js 20+
 
 ```bash
-git clone https://github.com/<你的ID>/<仓库名>.git
-cd <仓库名>
+git clone https://github.com/yuwhitehat/PMate.git
+cd PMate
 npm install
 npm run dev
 ```
 
-打开 http://localhost:5173/ ，首次进入「设置」：
+打开终端里提示的地址（默认 **http://localhost:5173/**；若端口被占用，Vite 会自动换用下一个端口，以终端输出为准），首次进入「设置」：
 
 1. 选择服务商（DeepSeek / 阿里云百炼 / 智谱 / 火山方舟 / 自定义兼容接口）
 2. 填入你自己的 API Key → 点「测试连通」
