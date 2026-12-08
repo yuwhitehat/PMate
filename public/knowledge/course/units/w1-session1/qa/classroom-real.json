@@ -1,0 +1,213 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w1-session1.classroom.q1",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "Agentic AI 和 Agent 有什么区别？",
+      "answer": "最早这两个概念接近，都是指模型决策、系统执行、工具循环的范式。\n\n后来“Agent”这个词被泛化了，很多只要有模型、能调用工具、能跑流程的东西都被叫作 Agent。于是业内又开始用 Agentic AI 强调那种真正由模型动态决策下一步、处理开放任务的形态。\n\n所以可以简单理解：Agentic AI 不是全新物种，而是为了把“真正的模型决策循环”从被泛化的 Agent 概念里重新区分出来。",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q1",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 223,
+      "routing_heading": "三、Agentic AI 是什么：由模型决策下一步",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q2",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "工作流里加 Agent，和 Agentic AI 里加工作流，哪个更有价值？",
+      "answer": "两种都可以。\n\n工作流里加入 Agent，可以在某些节点处理不确定问题。但如果大部分路径仍然被流程图限制，它还是会被工作流的边界卡住。\n\n更有价值的方向，往往是在 Agentic AI 里加入工作流。因为 Agentic AI 本身成本高、token 消耗大，如果某些子任务是确定性的，就可以封装成脚本、工具、MCP 或固定流程，让它更便宜、更稳定。\n\n也就是说，不是所有事情都应该让模型循环思考。确定的部分要工程化，不确定的部分才交给 Agent。",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q2",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 168,
+      "routing_heading": "三、Agentic AI 是什么：由模型决策下一步",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q3",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "Skill 里的 SOP 是固定流程吗？",
+      "answer": "不是。\n\n写在 Skill 里的 SOP，更像是给模型看的参考步骤。它告诉模型在某类任务里通常应该怎么做，但它不是一个强制执行的流程图。\n\n如果真的要把某个固定流程封装起来，应该把它做成脚本、工具或服务。这样它才能稳定执行，而不是每次都让模型自己解释文档。",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q3",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 108,
+      "routing_heading": "七、6D 方法论：从能力到流程",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q4",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "评测和测试有什么区别？",
+      "answer": "测试通常是确定性的。比如一个按钮点完后，金额应该从 100 变成 200。结果对就是对，错就是错，可以用 assert 判断。\n\n评测面对的是不确定输出。比如一份分析报告，什么叫好？什么叫不好？打 3 分算通过，还是必须 5 分？同一个 case 这次过了，下次可能不过。\n\n所以评测的难点在于灰度、稳定性和评分标准。AI 产品不能只靠“功能能跑”，必须建立评价标准和评测集。",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q4",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 150,
+      "routing_heading": "七、6D 方法论：从能力到流程",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q5",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "Agent Loop 复盘怎么实现？",
+      "answer": "最简单的方式就是直接问。\n\n在同一个上下文还没有结束时，模型通常保留了前面执行过程的信息。可以让它按轮次复盘：每一步做了什么判断，调用了什么工具，得到什么结果，哪里失败，怎么修正，下一步为什么这么选。\n\n更细的方式可以用 Trace 工具去记录全过程。但对产品经理课程来说，第一步不需要上来就做到工程级 Trace。先学会让 Agent 把自己的过程讲清楚，就已经很有价值。",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q5",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 168,
+      "routing_heading": "三、Agentic AI 是什么：由模型决策下一步",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q6",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "为什么先放在飞书里，而不是做成网页？",
+      "answer": "因为这门课面向很多非技术同学。飞书是学员已经熟悉的 IM 工具，用起来摩擦低：掏出手机，发一条消息，等结果回来即可。\n\n如果做成网页，需要解决登录、流式输出、中间通信、文件上传、权限、部署、稳定性等工程问题。Demo 阶段先放在飞书里，能更快让学员体验产品本身。\n\n从产品体验角度看，飞书形态还有一个优势：用户不需要守着页面等。长任务跑 20 分钟甚至 1 小时，只要不是强时效场景，用户可以去做别的事，结果回来再看。",
+      "answer_section_ids": [],
+      "answer_authority_ref": null,
+      "source_question_id": "Q6",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "knowledge_not_ready_insufficient_semantic_support",
+      "routing_score": 94,
+      "routing_heading": "七、6D 方法论：从能力到流程",
+      "routing_status": "knowledge_not_ready"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q7",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "B 端和 G 端能用这种助手吗？",
+      "answer": "可以，但前提是最终能放进对方可使用的平台和流程里。\n\nToC 和 ToB 的前几个阶段方法不同。ToC 更强调市场机会、用户洞察和竞品；ToB 更强调业务流程、甲方需求、组织认可和落地约束。\n\n所以 B/G 端不是不能做，而是 Discover、Define、Design 的方法会不同。业务需求要梳理清楚，甲方要认可，部署、权限、数据安全和运维也要有人解决。",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q7",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 132,
+      "routing_heading": "七、6D 方法论：从能力到流程",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q8",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "FDE 和这套能力有什么关系？",
+      "answer": "FDE 可以理解为“有构建能力的 ToB 产品角色”。企业落地通用 Agent 时，最大摩擦往往不是模型不会，而是企业的人不会用、场景没被产品化、流程没被拆清楚。\n\nFDE 做的事情，就是用产品思路把具体业务问题定义清楚，设计解决方案，再结合工程能力交付。\n\n这和课程里的核心逻辑是一致的：用产品方法把 Agentic AI 做成某个具体场景里开箱即用的产品。",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q8",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 141,
+      "routing_heading": "三、Agentic AI 是什么：由模型决策下一步",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q9",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "用户故事在 Agentic AI 产品里指什么？",
+      "answer": "这里的用户故事不是研发排期里的一个小 Story，而是真实用户使用产品的故事。\n\n它描述的是：这个用户是谁，在什么场景下，第一步做了什么，遇到了什么问题，期望得到什么，AI 如何帮他解决。\n\n只有用户故事清楚，后面才知道应该设计什么知识、什么 Skill、什么工具、什么确认机制、什么评测集。",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q9",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 375,
+      "routing_heading": "七、6D 方法论：从能力到流程",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q10",
+      "course_unit_id": "w1-session1",
+      "qa_type": "classroom_real",
+      "question": "学完这门课预期能做到什么程度？",
+      "answer": "预期不是每个人都立刻做出一个可以大规模商用、稳定部署、完整运维的企业级产品。真正生产级上线还涉及部署、监控、稳定性、安全和合规，这些往往需要有经验的技术团队支持。\n\n但学完之后，至少应该能找到一个用户痛点明确的场景，做出一个可体验的 AI 产品 Demo，让真实用户试用，并觉得它有用、好用、愿意继续用。\n\n这就是这门课最重要的目标：不是只会讲 AI，而是真的做出一个有人愿意用的 AI 产品。\n\n\n这节课最后收束成四个判断。\n\n第一，开箱即用是 AI 走向大众的关键。技术突破不会自动带来大众使用，产品必须降低学习成本、配置成本和决策成本。\n\n第二，Agentic AI 是下一代机会。它真正适合的是目标明确但路径未知的任务，而不是所有任务都无脑套 Agent。\n\n第三，构建 Agentic AI 产品需要技术直觉。技术直觉不是学代码，而是通过真实任务不断使用、观察、复盘和改进。\n\n第四，会用 Agent 不等于会做产品。AI 产品经理还要理解用户、场景、业务、失败处理、评测和迭代飞轮。\n\n课后任务也围绕这几个目标展开：\n\n1. 完成 AI PM 助手的初始引导；\n2. 想一个自己真正想做的 AI 产品方向；\n3. 和 AI PM 助手聊一聊这个项目，让它帮助你进入 6D 的起点；\n4. 尝试分享一次使用产物，或者分享一次 Agent Loop 复盘；\n5. 从使用和复盘中开始训练自己的技术直觉。\n\n技术直觉不是听出来的，而是用出来的。产品直觉也不是背方法论背出来的，而是在真实用户、真实任务和真实失败里长出来的。\n\n【插图：slide_29.png | 总结与作业：开箱即用、Agentic AI、技术直觉、产品素养和 6D 路线】\n\n【插图：slide_30.png | Q&A：课堂问题与延伸讨论】",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q10",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 439,
+      "routing_heading": "七、6D 方法论：从能力到流程",
+      "routing_status": "resolved"
+    }
+  ]
+}

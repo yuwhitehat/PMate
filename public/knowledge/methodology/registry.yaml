@@ -1,0 +1,30 @@
+schema_version: aipm.knowledge.methodology/v1
+domain_id: methodology
+version: 22.0.0
+status: published
+authority: method_truth
+method_index_ref: methods/6d/index.yaml
+technique_index_ref: methods/6d/techniques.yaml
+topic_map_ref: mappings/topic-method-map.yaml
+alias_map_ref: mappings/alias-map.yaml
+method_source_map_ref: mappings/method-source-map.yaml
+section_index_ref: section-index.json
+checksum_ref: methodology-checksums.sha256
+not_ready_error: knowledge_not_ready
+retrieval:
+  select_by:
+  - method_id
+  - topic_id
+  - alias
+  min_sections: 1
+  max_sections: 3
+  whole_domain_default_load: forbidden
+  other_domain_fallback: forbidden
+scope:
+  published_through: drive-w7s2
+  deferred:
+  - drive-data-flywheel-and-subtractive-governance
+counts:
+  methods_total: 34
+  published_bodies: 33
+  explicit_gaps: 1

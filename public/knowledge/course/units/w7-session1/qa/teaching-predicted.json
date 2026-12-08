@@ -1,0 +1,405 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w7-session1.predicted.q01",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "评测报告建议发布，是不是就等于已经批准上线？",
+      "answer": "不是。发布建议只说明证据支持申请；仍要由有批准权的责任人确认版本和范围。批准后还要把同一版本部署到目标环境，并用真实任务确认结果。候选不是批准，批准也不是上线。",
+      "answer_section_ids": [
+        "section:course.w7-session1.release-snapshot-and-checklist.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P1",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 W7S1 终稿的候选、批准、部署、上线状态合同补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不声称课堂已发生。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "发布快照与上线清单",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q02",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "Release ID 是模型版本号吗？",
+      "answer": "不是。Release ID 是整次发布的唯一编号，用来把完整发布快照、评测证据、批准记录、灰度控制和上线读回串在一起。模型版本只是发布快照中的一项。",
+      "answer_section_ids": [
+        "section:course.w7-session1.release-snapshot-and-checklist.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P2",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据发布清单七问补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不声称课堂已发生。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "发布快照与上线清单",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q03",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "三次读回具体查什么？",
+      "answer": "上线后重新到真实环境查三件事：系统实际加载的版本真身、真实任务是否完成、真实业务结果是否发生。不能只相信部署成功提示或 Agent 自报。",
+      "answer_section_ids": [
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P3",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据三次读回合同补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不声称课堂已发生。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "首发、灰度与回退",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q04",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "第一次上线为什么不能直接给所有用户？",
+      "answer": "因为离线评测不能证明真实环境、权限、状态和外部结果都成立。先让批准范围内的小批用户跑真实任务；达标、兼容且无红线才形成扩大建议，再由有批准权的责任人确认执行。",
+      "answer_section_ids": [
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P4",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据首发 Gate 与责任边界补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不声称课堂已发生。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "首发、灰度与回退",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q05",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "迭代上线为什么不能只切回旧代码？",
+      "answer": "新版可能已经写入旧版读不懂的状态，也可能在外部系统发出消息或创建记录。回退要同时检查能力、状态和外部动作；旧版读不懂当前状态时，要保持兼容并修好新版，不能硬退。",
+      "answer_section_ids": [
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P5",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据迭代上线兼容与补偿边界补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不声称课堂已发生。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "首发、灰度与回退",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q06",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "怎样在本机安装 Codex 并接入国产模型 API？",
+      "answer": "先选路线。课堂 Mac 原生路线在终端安装并验证 Codex，再接入百炼测试密钥；Windows 与 Docker 路线不在宿主机单独安装 Codex，而由安装器把模型配置写入 Space 并在容器内使用。无论哪条路线，密钥都不进入文档、聊天、截图、Workspace 或代码。",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P6",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 macOS 原生与 Docker 双路线教程整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；平台和模型界面变化时以课前最终实测为准。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "本机 Codex、Workspace 与飞书",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q07",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "Windows 上怎样用 Docker 跑通 Workspace 和飞书机器人？",
+      "answer": "先安装并启动 Docker Desktop，再运行课程包中的 install.ps1，让安装器创建 Space、写入模型和飞书测试应用配置并拉取镜像。随后用 manage.ps1 启动和查看状态，最后分别从飞书核对机器人身份、使用方法和 Workspace 路径；不再安装 Windows 原生 Codex，也不进入 WSL2 或 Ubuntu。",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P7",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 Windows Docker Workspace 与飞书教程整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；以课前最终端到端实测为准。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "本机 Codex、Workspace 与飞书",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q08",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "macOS 上还需要 Multipass 或 Docker 吗？",
+      "answer": "课堂原生路线不需要 Docker：Codex、MySQL、Workspace 和 Bot 直接运行在 Mac 上，用 launchd 管理 Bot。课后如果想使用与 Windows 相同的可搬迁环境，也可以改选 macOS Docker 路线；切换前必须先停止旧服务，不能让两条路线同时管理同一个飞书应用。",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P8",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 macOS Workspace 与飞书教程整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；以课前最终端到端实测为准。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "本机 Codex、Workspace 与飞书",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q09",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "本机程序启动了，为什么还不能算验收通过？",
+      "answer": "程序启动或 Docker 显示 ready 只说明进程或 /readyz 端点可访问。还要从飞书测试组织收到这台电脑的真实回复，并核对机器人身份、使用方法和 Workspace 路径。已发布 Workspace 保持只读，不要求 Agent 往 Workspace 副本写测试文件。任一项失败都停在对应段。",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P9",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据课堂演示的成功现象与失败停点整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不等于企业生产上线批准。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "本机 Codex、Workspace 与飞书",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q10",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "怎样在 XiaoPaw 创建开发群？",
+      "answer": "打开「应用开发」，在已开放的课程模板上点「开始开发」。平台会准备 Dev Workspace、飞书开发群和开发沙盒；三项都显示就绪后再点「进入开发群」。创建中不要重复点击，失败就在原入口重试。",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md",
+      "source_question_id": "P10",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 XiaoPaw S22 已交付合同整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；只描述已交付课程模板开发闭环。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "XiaoPaw 开发、发布与使用",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q11",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "什么时候用 AI PM 助手，什么时候进开发群？",
+      "answer": "做课程学习和真实 PM 项目时用 PM 助手；要修改 Skill、Onboarding、记忆策略、工具说明等应用资产时进开发群。简单说：做项目，用 PM 助手；改应用，进开发群。",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md",
+      "source_question_id": "P11",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 XiaoPaw Dev/Use 边界整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不把使用群当开发入口。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "XiaoPaw 开发、发布与使用",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q12",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "什么时候在开发群发送 /publish？",
+      "answer": "只有开发群 Owner 在发布资产、密钥与临时文件边界、关键任务、权限、状态兼容和退路都检查后才发送 /publish。它生成不可变 testing 版本，**不会自动公开**；需要由创建者在 Web 上明确确认 published。",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md",
+      "source_question_id": "P12",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 XiaoPaw S24 已交付合同整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不把 testing 说成公开发布。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "XiaoPaw 开发、发布与使用",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q13",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "什么时候去应用广场并创建使用群？",
+      "answer": "当你要使用已发布应用而不是编辑它时，去应用广场。打开 published 版本详情并选择使用，平台会创建或复用使用群；之后从「我的使用」继续进入。testing 只有创建者能私下试用。",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md",
+      "source_question_id": "P13",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 XiaoPaw S24 已交付合同整理。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；是否可见还取决于企业 Bot 绑定。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "XiaoPaw 开发、发布与使用",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q14",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "现在能在 XiaoPaw 正式创建任意自定义应用吗？",
+      "answer": "不能按正式能力承诺。自定义应用创建与全局发布尚未作为正式能力交付；即使测试环境能看到入口，也不能据此判断所有学员当前可用。正式使用以平台发布说明为准。",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md",
+      "source_question_id": "P14",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 XiaoPaw S42 Test Ready 状态补充边界。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；状态可能变化，需查当前平台通知。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "XiaoPaw 开发、发布与使用",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q15",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "现在能从 XiaoPaw Web 正式导出完整本地运行包吗？",
+      "answer": "不能按正式能力承诺。平台导出运行包尚未作为正式能力交付。本课本机实操使用课程提供的 Workspace 和教程；不要把测试中的导出入口当成稳定交付能力。",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md",
+      "source_question_id": "P15",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 XiaoPaw S43 In Development 状态补充边界。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；状态可能变化，需查当前平台通知。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "XiaoPaw 开发、发布与使用",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q16",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "AI 产品路演是什么时候，去哪里看报名详情？",
+      "answer": "课程已确认的信息只有四项：8 月 30 日、AI 产品路演、报名开启、报名入口与详细通知以课程群正式通知为准。不要自行补二维码、链接、名额或具体时段。",
+      "answer_section_ids": [
+        "section:course.w7-session1.roadshow-notice.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P16",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据课程终稿路演页的确认事实补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；动态详情只服从课程群正式通知。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "AI 产品路演通知",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q17",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "上线设计至少要写哪些内容？",
+      "answer": "至少写清发布对象和 Release ID、目标环境与批准范围、首批用户或稳定分组、进入与退出条件、三次读回、逐批扩大规则、停止条件、退回目标、状态恢复、外部动作补救和责任人。",
+      "answer_section_ids": [
+        "section:course.w7-session1.release-snapshot-and-checklist.s1",
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P17",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据 W7S1 上线清单与灰度回退主线补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；具体审批人和阈值由组织填写。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "上线设计产出",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q18",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "W7S1 和 W7S2 分别解决什么问题？",
+      "answer": "W7S1 解决怎样把正确版本安全发出、验真、逐步扩大并能停止或退回；W7S2 才根据持续采集的线上信号判断发生了什么、问题为什么出现、下一版改哪里。",
+      "answer_section_ids": [
+        "section:course.w7-session1.w7-boundary.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md",
+      "source_question_id": "P18",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据完整稿 v2 的课程边界补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；不得用 W7S1 的发布验收替代持续观测。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "W7S1 与 W7S2 边界",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q19",
+      "course_unit_id": "w7-session1",
+      "qa_type": "teaching_predicted",
+      "question": "同一台机器怎样运行多个 Workspace？",
+      "answer": "每份 Workspace 使用独立飞书企业自建应用、独立 App ID 和 App Secret。Mac 原生路线运行 macos_native_add_workspace.sh；Docker 路线把新 Workspace 加入同一个 Space 后停止并重新启动服务。最后分别向两个机器人提问身份、方法和 Workspace 路径，确认没有串路由。Mac 原生的多 Workspace 仍共享 USER_DIR 和 CODEX_HOME，不等于租户隔离。",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md",
+      "source_question_id": "P19",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据第 4 章双路线与多 Workspace 操作补充。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答；路由隔离不等于企业租户隔离。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "本机 Codex、Workspace 与飞书",
+      "routing_status": "resolved"
+    }
+  ]
+}

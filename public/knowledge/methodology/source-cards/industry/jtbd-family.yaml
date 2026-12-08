@@ -1,0 +1,13 @@
+source_id: src.industry.jtbd-family
+title: Jobs to Be Done method family
+creator: JTBD practitioner community
+source_kind: audit_record
+canonical_url: null
+local_original_ref: cold.audit.methodology-v1
+evidence_level: L3
+language: en
+publication_or_version: source family pending finer cards
+license_or_usage: needs_review
+adopted_by_methods: [6d.discover.1_2, 6d.define.2_1]
+notes: Family-level related reference only; it does not own the Connextra sentence form.
+last_verified_at: 2026-08-10

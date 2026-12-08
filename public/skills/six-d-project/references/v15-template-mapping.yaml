@@ -1,0 +1,16 @@
+schema_version: aipm.skill.v15-template-mapping/v1
+owner_skill: six-d-project
+source_contract: 18_AIPM_V15能力与模板新归属裁决_v3
+compatibility_policy: read_only_alias_no_double_write
+global_parity_status: integration_pending
+scope: {v15_total: 114, six_skill_owner_mapped: 101, integration_pending: 13}
+mappings:
+  - {legacy_skill: pm-onboarding, legacy_template_id: project-index-template, legacy_path: assets/templates/project-index-template.md, decision: merge, target_ref: six-d-project/assets/templates/project-overview.md.tpl, rationale: preserve_project_navigation_without_learning_profile}
+  - {legacy_skill: pm-onboarding, legacy_template_id: project-slice-card, legacy_path: assets/templates/project-slice-card.md, decision: merge, target_ref: six-d-project/assets/templates/project-intake.md.tpl, rationale: preserve_confirmed_project_slice}
+  - {legacy_skill: six-d-project-overview, legacy_template_id: progress-response, legacy_path: assets/templates/progress-response.md, decision: merge, target_ref: six-d-project/assets/templates/project-overview.md.tpl, rationale: unify_project_progress_and_result_navigation}
+  - {legacy_skill: six-d-project-overview, legacy_template_id: project, legacy_path: assets/templates/project.md, decision: merge, target_ref: six-d-project/assets/templates/project-overview.md.tpl, rationale: unify_project_progress_and_result_navigation}
+  - {legacy_skill: six-d-project-overview, legacy_template_id: stage-completion-report, legacy_path: assets/templates/stage-completion-report.md, decision: preserve_and_migrate, target_ref: six-d-project/assets/templates/stage-transition.md.tpl, rationale: preserve_owner_confirmed_transition_evidence}
+  - {legacy_skill: six-d-project-overview, legacy_template_id: stage-index, legacy_path: assets/templates/stage-index.md, decision: preserve_and_migrate, target_ref: six-d-project/assets/templates/project-stage-index.md.tpl, rationale: keep_one_shared_stage_index_truth}
+  - {legacy_skill: discover-stage-guide, legacy_template_id: stage-index, legacy_path: assets/templates/stage-index.md.tpl, decision: move_to_shared_project, target_ref: six-d-project/assets/templates/project-stage-index.md.tpl, rationale: remove_duplicate_stage_navigation}
+  - {legacy_skill: define-stage-guide, legacy_template_id: define-overview, legacy_path: assets/templates/define-overview.md.tpl, decision: move_to_shared_project, target_ref: six-d-project/assets/templates/project-stage-index.md.tpl, rationale: remove_duplicate_stage_navigation}
+  - {legacy_skill: demo-stage-guide, legacy_template_id: demo-stage-index, legacy_path: assets/templates/demo-stage-index.md.tpl, decision: move_to_shared_project, target_ref: six-d-project/assets/templates/project-stage-index.md.tpl, rationale: remove_duplicate_stage_navigation}

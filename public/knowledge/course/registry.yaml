@@ -1,0 +1,94 @@
+schema_version: aipm.knowledge.course/v1
+domain_id: course
+version: 22.0.0
+status: published
+authority: method_explanation
+not_ready_error: knowledge_not_ready
+counts:
+  units_total: 14
+  published: 14
+  research_only: 0
+unit_schema_ref: schemas/unit.schema.yaml
+qa_schema_ref: schemas/qa-record.schema.yaml
+course_progress_ref: course-progress.yaml
+course_method_map_ref: mappings/course-method-map.yaml
+topic_map_ref: mappings/topic-course-map.yaml
+section_index_ref: section-index.json
+qa_route_index_ref: qa-route-index.json
+checksum_ref: course-checksums.sha256
+retrieval:
+  intent_gate: course_qa
+  route_priority:
+  - exact_or_normalized_qa_question
+  - exact_topic_user_query_variant
+  - bounded_topic_keyword_score
+  select_exactly_one_unit: true
+  select_exactly_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  case_dependency: forbidden
+  project_gate_write: forbidden
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+units:
+- course_unit_id: w1-session1
+  title: 开箱即用的 Agentic AI：从产品机会到 6D 开发流程
+  status: published
+  manifest_ref: units/w1-session1/manifest.yaml
+- course_unit_id: w1-session2
+  title: 用 PM AI 助手走读 6D 产品证据链
+  status: published
+  manifest_ref: units/w1-session2/manifest.yaml
+- course_unit_id: w2-session1
+  title: Discover：从用户与业务证据找到值得做的 AI 机会
+  status: published
+  manifest_ref: units/w2-session1/manifest.yaml
+- course_unit_id: w2-session2
+  title: Define：把机会收敛成可交付的 P0 产品合同
+  status: published
+  manifest_ref: units/w2-session2/manifest.yaml
+- course_unit_id: w3-session1
+  title: Design：从用户旅程到 PRD v0.7
+  status: published
+  manifest_ref: units/w3-session1/manifest.yaml
+- course_unit_id: w3-session2
+  title: 从 P0 PRD 到 AI 产品设计包
+  status: published
+  manifest_ref: units/w3-session2/manifest.yaml
+- course_unit_id: w4-session1
+  title: Demo：把产品合同装进可运行 Workspace
+  status: published
+  manifest_ref: units/w4-session1/manifest.yaml
+- course_unit_id: w4-session2
+  title: Demo：可恢复、会停下、可证明的长流程 Skill
+  status: published
+  manifest_ref: units/w4-session2/manifest.yaml
+- course_unit_id: w5-session1
+  title: 企业 AI PMO：6D、MCP、Skill 与测试证据
+  status: published
+  manifest_ref: units/w5-session1/manifest.yaml
+- course_unit_id: w5-session2
+  title: 综合 Agent：主责 Skill、Subagent 与五道 Gate
+  status: published
+  manifest_ref: units/w5-session2/manifest.yaml
+- course_unit_id: w6-session1
+  title: Detect：从评测标准到未评分执行证据
+  status: published
+  manifest_ref: units/w6-session1/manifest.yaml
+- course_unit_id: w6-session2
+  title: Detect：从证据到发布建议
+  status: published
+  manifest_ref: units/w6-session2/manifest.yaml
+- course_unit_id: w7-session1
+  title: Drive：Agent 安全上线与 Workspace 跨平台运行
+  status: published
+  manifest_ref: units/w7-session1/manifest.yaml
+- course_unit_id: w7-session2
+  title: Drive：上线后可观测与证据驱动迭代
+  status: published
+  manifest_ref: units/w7-session2/manifest.yaml

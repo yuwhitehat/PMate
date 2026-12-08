@@ -1,0 +1,24 @@
+source_id: src.internal.detect-scoring-summary-contract-v1
+title: Detect scoring review summary contract
+creator: AIPM methodology maintainers
+source_kind: internal_practice
+canonical_url: null
+local_original_ref: internal.detect-scoring-summary-contract-v1
+evidence_level: L4
+language: mixed
+license_or_usage: internal_only
+adopted_by_methods: [6d.detect.5_4, 6d.detect.5_5]
+last_verified_at: 2026-08-13
+status: published
+authority: methodology
+origin_type: self_authored
+summary: Per-criterion scoring, calibration, human review, valid-result aggregation, bad-case attribution and bounded decision recommendation.
+adopted_points:
+  - dimension_criterion_protocol_scale_rubric_grader_chain
+  - evidence_first_blocked_semantics
+  - human_review_preserves_original_judgment
+  - hard_gates_before_averages
+  - recommendation_is_not_authorization
+limitations:
+  - does_not_authorize_external_action
+  - does_not_replace_real_business_outcome_validation

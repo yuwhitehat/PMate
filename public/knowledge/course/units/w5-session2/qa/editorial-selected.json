@@ -1,0 +1,239 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w5-session2.editorial.q1",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "35 个 Use Case 是第一次就出来的吗？",
+      "answer": "不是。最初候选更碎，接近一百条；产品经理根据 Story、Journey、用户事实和能力研究，反复检查哪些只是步骤、哪些能独立验收、哪些混了多个 Owner，才聚类成 35 条主 Use Case。35 不是神奇数字；方向变化时要做影响分析，维护 Story、Flow、Use Case 和 GT 的 current/superseded 关系。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q1",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q1",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 166,
+      "routing_heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q2",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "Trace 是怎么做出来的？用了哪些 ID？",
+      "answer": "课堂案例从底层事件流和模型调用代理收集可观察事件，在数据库保存结构化记录，再用请求和线程关联键串起时间线。关键不是存下所有原文，而是能回答：哪个任务、哪个版本、哪个主 Skill、何时调用什么工具或角色、输入版本和返回工件是什么、主 Agent 怎样处理、最终发生什么状态或外部动作。\n\n关联键、原始请求、账户材料和子线程都可能含敏感信息。必须先定义用途、授权、最小字段、访问控制、脱敏、保留和删除。W5S2 的前台演示 CSV 没有完整 Tool 事件，所以只能证明用户看见的问答与 Bad Case，不能证明后台调用和写入。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q2",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q2",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 351,
+      "routing_heading": "第八章｜测试与迭代：用五道 Gate 把失败送回正确资产",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q3",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "这个 Trace 与项目助手、陪伴助手是同一套技术方案吗？",
+      "answer": "事件关联、基础设施和通用 Schema 可以复用，但业务合同不能照搬。不同应用保存什么、谁能确认、哪些工具可用、哪些外部动作允许、风险/隐私等级和 GT 完成线都可能不同。底层相似不等于权限和成功标准相同。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q3",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q3",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 153,
+      "routing_heading": "第八章｜测试与迭代：用五道 Gate 把失败送回正确资产",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q4",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "为什么没有直接使用 Langfuse？",
+      "answer": "课堂当时调用规模不大，而转换底层事件格式有适配成本，所以先用最小数据库结构验证关联需求。这不表示自建总是更好。进入更大规模时，应比较事件适配、查询与采样、成本、权限、数据驻留、脱敏和长期维护。无论选哪种观测产品，GT 的结果、对话、轨迹、状态和现实动作五个观察面仍需产品团队自己定义。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q4",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q4",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 239,
+      "routing_heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q5",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "课程 PPT 是怎样做出来的？",
+      "answer": "先冻结每页教学目标和文字，再由已有 Skill/SOP 生成视觉候选，逐页人审逻辑、事实和画面，最后装配演示文件并补演讲稿。可迁移的核心是四个合同：页面目标、文字白名单、区域映射、事实与术语合同。图漂亮不等于事实正确，图片写“已上线”也不能替事实台账作证。",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1",
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q5",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q5",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 108,
+      "routing_heading": "第五章｜八个 Skill：一次只走一条主线，需要时才借专业能力",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q6",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "产品方向变了，旧 Story、User Flow 和 Use Case 怎么管理？",
+      "answer": "关键对象保留版本和 current 指针，旧版标为 superseded 而不是删除。方向变化时列出 Story、Flow、Use Case、Skill、GT、数据和权限的影响面，决定哪些立即修、哪些登记债务、哪些废弃。历史用于追溯，不允许运行时继续混用；没时间完整回填也要公开差异。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q6",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q6",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 165,
+      "routing_heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q7",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "Subagent、Agent Team 与 Multi-Agent 是什么关系？",
+      "answer": "- 单 Agent：一个上下文和责任出口，可以调用工具；\n- Subagent：主 Agent 把窄问题交给隔离上下文，结果回主线，父责任不转移；\n- Multi-Agent：多个有独立身份、边界、状态或决策责任的主体，需要专门协调、冲突、恢复与治理。\n\n几个叫 Agent 的流程节点不自动构成 Multi-Agent；一个主 Agent 开多个子线程也可能仍是 Subagent 架构。先把“单 Agent + Skill + Subagent”的责任与证据做稳，再由真实问题决定是否需要多个独立治理主体。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q7",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q7",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 364,
+      "routing_heading": "第四章｜Subagent 不是多一个产品：隔离上下文、独立复核与平台装配",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q8",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "Subagent 必须预先定义吗？由谁触发？",
+      "answer": "由主 Agent 触发，具体 Skill/Use Case 规定必需、可选、禁止条件。一次通用、窄的任务可以使用平台已有通用角色；临时变化的是任务包，不是运行时凭空发明角色与权限。需要稳定专业方法、固定输入输出和长期审计时，应预定义角色。V16 的 5 个项目级角色由 Profile 投影：本机 Codex Profile 使用 `.codex/agents/*.toml`，小炮 Profile 使用根目录 `agents/*.toml`，都必须先完成注册并可发现；历史课堂四角色只用于 Version 39 / V15 追溯。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q8",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q8",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 403,
+      "routing_heading": "第四章｜Subagent 不是多一个产品：隔离上下文、独立复核与平台装配",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q9",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "能否下载完整 Workspace？课程会提供回放吗？",
+      "answer": "课堂现场给过后续提供的口头答复，但这不等于今天已经开放某个入口。以当前课程交付说明为准。若交付 Workspace，要区分设计材料、静态资产、运行依赖、UserDir 模板、真实数据和平台配置；凭据、个人账户材料、内部 Token、生产配置和其他用户目录不能进入交付包。",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q9",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q9",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 161,
+      "routing_heading": "第三章｜把设计装进可运行底座：Workspace、Knowledge、Memory 与 Script",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q10",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "自定义应用消耗谁的 Token？开发一个应用多少钱？",
+      "answer": "课堂历史数字依赖应用复杂度、6D 轮次、模型、推理强度、工具调用、评测数量和当期计费规则，不应当作当前报价。开发前在当前平台核对开发/试用/发布/他人使用分别由谁承担额度、模型与 reasoning、工具和评测是否另计、预算上限与停止条件。大规模评测成本高时，应采用分层抽样、离线 fixture、关键 Case 回归和预算内受控验证，未运行部分标 Not Evaluated。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q10",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q10",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 154,
+      "routing_heading": "第八章｜测试与迭代：用五道 Gate 把失败送回正确资产",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q11",
+      "course_unit_id": "w5-session2",
+      "qa_type": "editorial_selected",
+      "question": "内容太多，先记什么？",
+      "answer": "先记六条：\n\n1. 一个用户任务只有一个当前负责人；\n2. Skill 办完整目标，Subagent 只办窄问题；\n3. 事实、意见、决定、计划、订单、成交和组合现实不能混写；\n4. 确认与授权绑定具体对象、版本和本次动作；\n5. 静态、数据、发布、运行和用户感知五道 Gate 互不替代；\n6. 失败回到正确资产，不能一律补 Prompt。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q11",
+      "derived_from_qa_id": "qa.w5-session2.classroom.q11",
+      "is_verbatim_question": false,
+      "editorial_changes": "由 Owner 11 条课堂真实 Q&A 压缩改写；逐题一对一回链，不冒充逐字问题。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 292,
+      "routing_heading": "第五章｜八个 Skill：一次只走一条主线，需要时才借专业能力",
+      "routing_status": "resolved"
+    }
+  ]
+}

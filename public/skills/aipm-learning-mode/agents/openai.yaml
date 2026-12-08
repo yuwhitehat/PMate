@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIPM 学习模式"
+  short_description: "组织能保存进度的课程预习、理解检查、练习、作业反馈与复盘"
+  default_prompt: "用 $aipm-learning-mode 带领这次有明确范围的 AIPM 课程学习。"

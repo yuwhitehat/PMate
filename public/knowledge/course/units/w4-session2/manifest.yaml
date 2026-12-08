@@ -1,0 +1,107 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w4-session2
+title: Demo：可恢复、会停下、可证明的长流程 Skill
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w4s2
+  source_sha256: 54667834b193d408c14a2805acc80e0724a6ffe5991a5f25cbf4d8db9acf520a
+  runtime_sha256: 717756d3df4c4b80c7d5517f362877f34109b28da901830e4027bacd50da6e47
+  projection_transform:
+    image_links_to_text: 24
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 1
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 15
+  resolved: 15
+  knowledge_not_ready: 0
+projection_patches: []
+topics:
+- topic_id: long-running-main-skill
+  keywords:
+  - 长流程
+  - 主 Skill
+  - 可重入
+  - 确认门
+  method_refs:
+  - 6d.demo.4_3
+  - 6d.design.3_6
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w4-session2.long-running-main-skill.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 48
+- topic_id: knowledge-memory-search
+  keywords:
+  - 搜索
+  - 薄知识
+  - 任务记忆
+  - UserDir
+  method_refs:
+  - 6d.design.3_6
+  - 6d.demo.4_3
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w4-session2.knowledge-memory-search.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 66
+- topic_id: dual-html-and-trial
+  keywords:
+  - HTML
+  - Playwright
+  - Bad Case
+  - Capstone
+  method_refs:
+  - 6d.demo.4_4
+  - 6d.demo.4_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w4-session2.dual-html-and-trial.s1
+  - section:course.w4-session2.dual-html-and-trial.s2
+  - section:course.w4-session2.dual-html-and-trial.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 81
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

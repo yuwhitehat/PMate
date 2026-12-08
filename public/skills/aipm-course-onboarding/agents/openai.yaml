@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIPM 课程入门"
+  short_description: "用最少信息完成课程学习建档、隐私确认与首个入口选择"
+  default_prompt: "用 $aipm-course-onboarding 建立最小课程学习入口。"

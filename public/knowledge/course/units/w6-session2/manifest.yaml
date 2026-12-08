@@ -1,0 +1,153 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w6-session2
+title: Detect：从证据到发布建议
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w6s2
+  source_sha256: 0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a
+  runtime_sha256: 0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 21
+  resolved: 21
+  knowledge_not_ready: 0
+- qa_type: teaching_predicted
+  path: qa/teaching-predicted.json
+  count: 12
+  resolved: 12
+  knowledge_not_ready: 0
+projection_patches: []
+topics:
+- topic_id: scoring-contract
+  keywords:
+  - 独立评分
+  - 对比评分
+  - 维度
+  - 标尺
+  - Rubric
+  method_refs:
+  - 6d.detect.5_4
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session2.scoring-contract.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 80
+- topic_id: grader-selection
+  keywords:
+  - 人工评分
+  - 确定性规则
+  - LLM-as-Judge
+  - Judge
+  - 判断合同
+  method_refs:
+  - 6d.detect.5_4
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session2.grader-selection.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 80
+- topic_id: calibration-and-review
+  keywords:
+  - 校准
+  - 一致性
+  - 置信度
+  - 人审
+  - 有效分
+  method_refs:
+  - 6d.detect.5_4
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session2.calibration-and-review.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 90
+- topic_id: report-and-bad-case
+  keywords:
+  - 评测报告
+  - 有效分母
+  - 硬门
+  - Bad Case
+  - 问题卡
+  method_refs:
+  - 6d.detect.5_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session2.report-and-bad-case.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 90
+- topic_id: release-recommendation
+  keywords:
+  - 发布建议
+  - GO
+  - NO-GO
+  - REVIEW_PENDING
+  - Owner
+  method_refs:
+  - 6d.detect.5_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session2.release-recommendation.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: classroom-qa
+  keywords:
+  - 课堂问答
+  - '241'
+  - 240多道
+  - HTML
+  - Harness
+  method_refs:
+  - 6d.detect.5_4
+  - 6d.detect.5_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session2.classroom-qa.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 1000
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- source_xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

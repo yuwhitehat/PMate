@@ -1,0 +1,10 @@
+schema_version: aipm.skill-templates/v16
+owner_skill: six-d-define
+templates:
+  - {id: p0-card, path: assets/templates/p0-card.md.tpl, purpose: single_p0_commitment, canonical_owner: six-d-define, report_output: true}
+  - {id: story-map, path: assets/templates/story-map.md.tpl, purpose: evidence_linked_candidate_story_map_and_selection_trace, canonical_owner: six-d-define, report_output: true}
+  - {id: mvp-scope, path: assets/templates/mvp-scope.md.tpl, purpose: complete_mvp_and_non_goals, canonical_owner: six-d-define, report_output: true}
+  - {id: responsibility-boundary, path: assets/templates/responsibility-boundary.md.tpl, purpose: ai_system_human_boundary, canonical_owner: six-d-define, report_output: true}
+  - {id: success-standard, path: assets/templates/success-standard.md.tpl, purpose: business_success_and_guardrails, canonical_owner: six-d-define, report_output: true}
+  - {id: scope-standard-map, path: assets/templates/scope-standard-map.md.tpl, purpose: scope_to_metric_guardrail_redline_traceability, canonical_owner: six-d-define, report_output: true}
+  - {id: define-handoff, path: assets/templates/define-handoff.md.tpl, purpose: owner_confirmed_design_handoff, canonical_owner: six-d-define, report_output: true}

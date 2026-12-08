@@ -1,0 +1,19 @@
+schema_version: aipm.core.truth-boundaries/v1
+contract_id: core.runtime.truth-boundaries.v1
+owner: core
+authority: core
+truths:
+  - truth_id: assistant_capability
+    authority: packages/pm-six-stage/capabilities/registry.yaml
+    answers: [available, owner_skill, detail_ref]
+    forbidden_fields: [course_progress, course_publication, result_gate, project_status]
+  - truth_id: course_publication
+    authority: packages/aipm-course/knowledge/course/registry.yaml
+    answers: [published_unit, section_locator, source_version]
+    forbidden_fields: [capability_state, capability_owner, result_gate, project_status]
+  - truth_id: project_stage_result
+    authority: $USER_DIR/projects/{project_id}/{stage}/stage-index.md
+    answers: [status, result_gate, evidence_refs]
+    forbidden_fields: [capability_state, course_publication, published_unit]
+cross_rewrite: forbidden
+on_violation: reject_without_write

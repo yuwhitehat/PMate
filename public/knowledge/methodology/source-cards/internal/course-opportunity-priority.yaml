@@ -1,0 +1,14 @@
+source_id: src.internal.course-opportunity-priority
+title: Course opportunity-priority simplification
+creator: AIPM course maintainers
+source_kind: internal_practice
+canonical_url: null
+local_original_ref: cold.audit.methodology-v1
+evidence_level: L4
+language: zh
+publication_or_version: attribution review required
+license_or_usage: internal_only
+adopted_by_methods: [6d.discover.1_5]
+notes: Kept separate and blocked until its formula and lineage are adjudicated; it is not attributed to OST or ODI.
+last_verified_at: 2026-08-10
+

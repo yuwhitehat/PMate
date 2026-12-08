@@ -1,0 +1,115 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w1-session2
+title: 用 PM AI 助手走读 6D 产品证据链
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w1s2
+  source_sha256: b40122f9769b837901b5c6abc5e4817975aed53f4d77d61004a0404d4c1d5dc5
+  runtime_sha256: b40122f9769b837901b5c6abc5e4817975aed53f4d77d61004a0404d4c1d5dc5
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 13
+  resolved: 5
+  knowledge_not_ready: 8
+projection_patches:
+- patch_id: w1s2-v15-title-intro-detect-and-q7-diff
+  status: bounded_supplement
+  authority: projection_patch
+  path: supplements/projection-patch.md
+  does_not_override_owner: true
+  differences:
+  - title
+  - introduction
+  - detect_terminology
+  - embedded_qa_q7
+topics:
+- topic_id: six-d-evidence-chain
+  keywords:
+  - 证据
+  - 假设
+  - 决定
+  - 交接
+  method_refs:
+  - 6d.discover.1_5
+  - 6d.define.2_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w1-session2.six-d-evidence-chain.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 24
+- topic_id: demo-and-evaluation-boundary
+  keywords:
+  - Demo
+  - Detect
+  - 评测
+  - 原型
+  method_refs:
+  - 6d.demo.4_2
+  - 6d.detect.5_1
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w1-session2.demo-and-evaluation-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 33
+- topic_id: drive-boundary
+  keywords:
+  - Drive
+  - 飞轮
+  - 迭代
+  - 边界
+  method_refs:
+  - 6d.demo.4_5
+  - 6d.drive.6_7
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w1-session2.drive-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 51
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

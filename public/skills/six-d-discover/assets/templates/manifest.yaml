@@ -1,0 +1,7 @@
+schema_version: aipm.skill-templates/v16
+owner_skill: six-d-discover
+templates:
+  - {id: opportunity-brief, path: assets/templates/opportunity-brief.md.tpl, purpose: testable_opportunity_hypothesis, canonical_owner: six-d-discover, report_output: true}
+  - {id: evidence-ledger, path: assets/templates/evidence-ledger.md.tpl, purpose: evidence_and_gap_ledger, canonical_owner: six-d-discover, report_output: true}
+  - {id: ai-gate-review, path: assets/templates/ai-gate-review.md.tpl, purpose: four_ai_gate_review, canonical_owner: six-d-discover, report_output: true}
+  - {id: discover-handoff, path: assets/templates/discover-handoff.md.tpl, purpose: owner_confirmed_define_handoff, canonical_owner: six-d-discover, report_output: true}

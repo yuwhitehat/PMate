@@ -1,0 +1,38 @@
+schema_version: aipm.knowledge.case/v1
+case_id: case.w4s2.research-expert
+title: 调研专家
+status: published
+intent_gate: case_lookup
+not_user_fact_notice: true
+covered_stages: [discover, define, design, demo]
+method_refs: [6d.discover.1_1, 6d.define.2_1, 6d.design.3_6, 6d.demo.4_1, 6d.demo.4_3, 6d.demo.4_4, 6d.demo.4_5]
+canonical_assets:
+  - {asset_id: research-expert.card, role: sanitized_case_card, path: case-card.md, section_refs: [case.w4s2.research-expert.overview]}
+  - {asset_id: research-expert.evidence, role: bounded_evidence_summary, path: artifacts/evidence-summary.md, section_refs: [case.w4s2.research-expert.evidence]}
+topics: [case.research-expert.workflow]
+data_classification: sanitized
+retrieval:
+  intent_gate: case_lookup
+  default_load: summary_only
+  min_sections: 1
+  max_sections: 3
+  max_assets_per_turn: 2
+  historical_fallback: forbidden
+  production_source_fallback: forbidden
+  broken_ref_or_hash_conflict: knowledge_not_ready
+evidence:
+  version: final-implementation-v2.0
+  environment: local_static_snapshot_and_recorded_limited_trial
+  observed_at: 2026-07-26
+  evidence_level: limited_recorded_trial
+  atomic_gt_total: 37
+  full_dynamic_eval_completed: false
+  dual_html_statuses: [Blocked, Not Evaluated]
+  verified_claims: [v2_documents_cover_the_workflow, one_recorded_business_path_exists, static_rules_cover_37_atomic_gt]
+  not_proven: [all_37_gt_dynamic_pass, four_observation_e2e_eval, dual_html_full_interaction_pass]
+exclusions: [gt_answers, oracle_answers, fixture_answers, source_workspace_snapshot, html_runtime_copy, historical_handoff, course_materials]
+governance:
+  owner: course-product-owner
+  projection_policy: sanitized_teaching_summary
+  source_refs: [cold.cases.index-v1, cold.case.research.current-index-v2.0, cold.case.research.trial-audit-v2.0]
+  last_verified_at: 2026-08-10

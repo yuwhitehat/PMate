@@ -1,0 +1,23 @@
+schema_version: aipm.skill-templates/v16
+owner_skill: six-d-project
+templates:
+  - id: project-intake
+    path: assets/templates/project-intake.md.tpl
+    purpose: confirmed_project_slice_and_atomic_initialization_preview
+    canonical_owner: six-d-project
+    report_output: true
+  - id: project-overview
+    path: assets/templates/project-overview.md.tpl
+    purpose: current_project_result_overview
+    canonical_owner: six-d-project
+    report_output: true
+  - id: project-stage-index
+    path: assets/templates/project-stage-index.md.tpl
+    purpose: shared_six_stage_state_result_and_artifact_index
+    canonical_owner: six-d-project
+    report_output: true
+  - id: stage-transition
+    path: assets/templates/stage-transition.md.tpl
+    purpose: owner_confirmed_stage_transition
+    canonical_owner: six-d-project
+    report_output: true

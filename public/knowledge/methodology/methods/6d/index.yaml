@@ -1,0 +1,401 @@
+schema_version: aipm.knowledge.method-index/v1
+version: 22.0.0
+method_count: 34
+published_body_count: 33
+gap_count: 1
+methods:
+- method_id: 6d.discover.1_1
+  method_name: 场景扫描与机会识别
+  stage: discover
+  status: published
+  method_body_ref: methods/6d/discover/6d.discover.1_1.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D V4 and current course synthesis
+  checksum_ref: methodology-checksums.sha256#methods/6d/discover/6d.discover.1_1.md
+  version: v1
+- method_id: 6d.discover.1_2
+  method_name: 用户或员工痛点发掘
+  stage: discover
+  status: published
+  method_body_ref: methods/6d/discover/6d.discover.1_2.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  - src.industry.jtbd-family
+  internal_lineage: 6D problem-evidence workflow
+  checksum_ref: methodology-checksums.sha256#methods/6d/discover/6d.discover.1_2.md
+  version: v1
+- method_id: 6d.discover.1_3
+  method_name: 竞争环境分析
+  stage: discover
+  status: published
+  method_body_ref: methods/6d/discover/6d.discover.1_3.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D competitive-evidence workflow
+  checksum_ref: methodology-checksums.sha256#methods/6d/discover/6d.discover.1_3.md
+  version: v1
+- method_id: 6d.discover.1_4
+  method_name: AI 适用性评估
+  stage: discover
+  status: published
+  method_body_ref: methods/6d/discover/6d.discover.1_4.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D two-layer suitability gate
+  checksum_ref: methodology-checksums.sha256#methods/6d/discover/6d.discover.1_4.md
+  version: v1
+- method_id: 6d.discover.1_5
+  method_name: 机会优先级与推进决策
+  stage: discover
+  status: published
+  method_body_ref: methods/6d/discover/6d.discover.1_5.md
+  origin_type: course_adaptation
+  source_refs:
+  - src.industry.teresa-torres-ost
+  - src.industry.strategyn-odi-opportunity-algorithm
+  - src.industry.dan-olsen-opportunity-score
+  - src.internal.course-opportunity-priority
+  internal_lineage: null
+  checksum_ref: methodology-checksums.sha256#methods/6d/discover/6d.discover.1_5.md
+  version: v1
+- method_id: 6d.define.2_1
+  method_name: 业务需求澄清
+  stage: define
+  status: published
+  method_body_ref: methods/6d/define/6d.define.2_1.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  - src.industry.jtbd-family
+  internal_lineage: 6D evidence-to-P0 contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/define/6d.define.2_1.md
+  version: v1
+- method_id: 6d.define.2_2
+  method_name: 产品范围定义
+  stage: define
+  status: published
+  method_body_ref: methods/6d/define/6d.define.2_2.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D shortest complete responsibility chain
+  checksum_ref: methodology-checksums.sha256#methods/6d/define/6d.define.2_2.md
+  version: v1
+- method_id: 6d.define.2_3
+  method_name: 业务成功标准
+  stage: define
+  status: published
+  method_body_ref: methods/6d/define/6d.define.2_3.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D three-level metric contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/define/6d.define.2_3.md
+  version: v1
+- method_id: 6d.define.2_4
+  method_name: 安全与合规前置评估
+  stage: define
+  status: published
+  method_body_ref: methods/6d/define/6d.define.2_4.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D consequence-first responsibility gates
+  checksum_ref: methodology-checksums.sha256#methods/6d/define/6d.define.2_4.md
+  version: v1
+- method_id: 6d.define.2_5
+  method_name: 干系人对齐
+  stage: define
+  status: published
+  method_body_ref: methods/6d/define/6d.define.2_5.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D decision and reopen contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/define/6d.define.2_5.md
+  version: v1
+- method_id: 6d.design.3_1
+  method_name: 用户故事与场景定义
+  stage: design
+  status: published
+  method_body_ref: methods/6d/design/6d.design.3_1.md
+  origin_type: course_adaptation
+  source_refs:
+  - src.industry.connextra-user-story
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: null
+  checksum_ref: methodology-checksums.sha256#methods/6d/design/6d.design.3_1.md
+  version: v1
+- method_id: 6d.design.3_2
+  method_name: 产品形态与技术路线选型
+  stage: design
+  status: published
+  method_body_ref: methods/6d/design/6d.design.3_2.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D product-form map and minimum technical POC
+  checksum_ref: methodology-checksums.sha256#methods/6d/design/6d.design.3_2.md
+  version: v1
+- method_id: 6d.design.3_3
+  method_name: I/O 规格与行为边界
+  stage: design
+  status: published
+  method_body_ref: methods/6d/design/6d.design.3_3.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D CUI response and state contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/design/6d.design.3_3.md
+  version: v1
+- method_id: 6d.design.3_4
+  method_name: 交互设计与用户体验
+  stage: design
+  status: published
+  method_body_ref: methods/6d/design/6d.design.3_4.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D behavior-first prototype workflow
+  checksum_ref: methodology-checksums.sha256#methods/6d/design/6d.design.3_4.md
+  version: v1
+- method_id: 6d.design.3_5
+  method_name: 产品级指标
+  stage: design
+  status: published
+  method_body_ref: methods/6d/design/6d.design.3_5.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D use-case result-process-trust standards
+  checksum_ref: methodology-checksums.sha256#methods/6d/design/6d.design.3_5.md
+  version: v1
+- method_id: 6d.design.3_6
+  method_name: Agentic 产品专项设计
+  stage: design
+  status: published
+  method_body_ref: methods/6d/design/6d.design.3_6.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D capability and control specification
+  checksum_ref: methodology-checksums.sha256#methods/6d/design/6d.design.3_6.md
+  version: v1
+- method_id: 6d.design.3_7
+  method_name: 三视角并行评审
+  stage: design
+  status: published
+  method_body_ref: methods/6d/design/6d.design.3_7.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D engineering-business-user review gate
+  checksum_ref: methodology-checksums.sha256#methods/6d/design/6d.design.3_7.md
+  version: v1
+- method_id: 6d.demo.4_1
+  method_name: GT 数据设计与采集
+  stage: demo
+  status: published
+  method_body_ref: methods/6d/demo/6d.demo.4_1.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D atomic GT and test-journey contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/demo/6d.demo.4_1.md
+  version: v1
+- method_id: 6d.demo.4_2
+  method_name: Function Demo vs Production Demo
+  stage: demo
+  status: published
+  method_body_ref: methods/6d/demo/6d.demo.4_2.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D functional-versus-operational evidence split
+  checksum_ref: methodology-checksums.sha256#methods/6d/demo/6d.demo.4_2.md
+  version: v1
+- method_id: 6d.demo.4_3
+  method_name: Demo 构建
+  stage: demo
+  status: published
+  method_body_ref: methods/6d/demo/6d.demo.4_3.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D workspace build and readback workflow
+  checksum_ref: methodology-checksums.sha256#methods/6d/demo/6d.demo.4_3.md
+  version: v1
+- method_id: 6d.demo.4_4
+  method_name: 用户原型测试
+  stage: demo
+  status: published
+  method_body_ref: methods/6d/demo/6d.demo.4_4.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: PM AI assistant practice synthesis
+  checksum_ref: methodology-checksums.sha256#methods/6d/demo/6d.demo.4_4.md
+  version: v1
+- method_id: 6d.demo.4_5
+  method_name: 原型迭代决策
+  stage: demo
+  status: published
+  method_body_ref: methods/6d/demo/6d.demo.4_5.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  internal_lineage: 6D continue-revise-pivot and regression contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/demo/6d.demo.4_5.md
+  version: v1
+- method_id: 6d.detect.5_1
+  method_name: 按任务类型评测框架
+  stage: detect
+  status: published
+  method_body_ref: methods/6d/detect/6d.detect.5_1.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  - src.internal.detect-execution-contract-v1
+  internal_lineage: 6D three-level standard and snapshot contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/detect/6d.detect.5_1.md
+  published_scope: detect_execution
+  version: v1
+- method_id: 6d.detect.5_2
+  method_name: 评测 Case 设计
+  stage: detect
+  status: published
+  method_body_ref: methods/6d/detect/6d.detect.5_2.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  - src.internal.detect-execution-contract-v1
+  internal_lineage: 6D dataset-case-GT snapshot contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/detect/6d.detect.5_2.md
+  published_scope: detect_execution
+  version: v1
+- method_id: 6d.detect.5_3
+  method_name: 功能执行与未评分证据
+  stage: detect
+  status: published
+  method_body_ref: methods/6d/detect/6d.detect.5_3.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.6d-methodology-audit-v1
+  - src.internal.detect-execution-contract-v1
+  internal_lineage: 6D execution engines and Result Evidence Package
+  checksum_ref: methodology-checksums.sha256#methods/6d/detect/6d.detect.5_3.md
+  published_scope: detect_execution
+  version: v1
+- method_id: 6d.detect.5_4
+  method_name: 评分器、标尺与人工复核
+  stage: detect
+  status: published
+  method_body_ref: methods/6d/detect/6d.detect.5_4.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.detect-scoring-summary-contract-v1
+  internal_lineage: 6D grader-rubric-review contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/detect/6d.detect.5_4.md
+  published_scope: detect_scoring_review
+  version: v1
+- method_id: 6d.detect.5_5
+  method_name: 评测汇总、Bad Case 与决策建议
+  stage: detect
+  status: published
+  method_body_ref: methods/6d/detect/6d.detect.5_5.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.detect-scoring-summary-contract-v1
+  internal_lineage: 6D valid-result-summary and decision-boundary contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/detect/6d.detect.5_5.md
+  published_scope: detect_summary_decision
+  version: v1
+- method_id: 6d.drive.6_1
+  method_name: Agent 上线清单与版本身份
+  stage: drive
+  status: published
+  method_body_ref: methods/6d/drive/6d.drive.6_1.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.drive-release-contract-v1
+  internal_lineage: 6D immutable release identity and approval scope contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/drive/6d.drive.6_1.md
+  published_scope: drive_release_checklist
+  version: v1
+- method_id: 6d.drive.6_2
+  method_name: 首发、灰度与回退设计
+  stage: drive
+  status: published
+  method_body_ref: methods/6d/drive/6d.drive.6_2.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.drive-release-contract-v1
+  internal_lineage: 6D controlled rollout, readback, recovery and compensation contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/drive/6d.drive.6_2.md
+  published_scope: drive_rollout_recovery
+  version: v1
+- method_id: 6d.drive.6_3
+  method_name: 线上观测与证据地图
+  stage: drive
+  status: published
+  method_body_ref: methods/6d/drive/6d.drive.6_3.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.drive-observability-iteration-contract-v1
+  internal_lineage: two-layer observability, evidence state and metric contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/drive/6d.drive.6_3.md
+  published_scope: drive_observability_evidence
+  version: v1
+- method_id: 6d.drive.6_4
+  method_name: 问题线索、抽样与 Bad Case 准入
+  stage: drive
+  status: published
+  method_body_ref: methods/6d/drive/6d.drive.6_4.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.drive-observability-iteration-contract-v1
+  internal_lineage: two-route candidate selection and Bad Case admission contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/drive/6d.drive.6_4.md
+  published_scope: drive_bad_case_admission
+  version: v1
+- method_id: 6d.drive.6_5
+  method_name: Bad Case 根因假设与修复验证
+  stage: drive
+  status: published
+  method_body_ref: methods/6d/drive/6d.drive.6_5.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.drive-observability-iteration-contract-v1
+  internal_lineage: testable root-cause hypothesis and three-part validation contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/drive/6d.drive.6_5.md
+  published_scope: drive_root_cause_validation
+  version: v1
+- method_id: 6d.drive.6_6
+  method_name: 证据化迭代决策与变更包
+  stage: drive
+  status: published
+  method_body_ref: methods/6d/drive/6d.drive.6_6.md
+  origin_type: self_authored
+  source_refs:
+  - src.internal.drive-observability-iteration-contract-v1
+  internal_lineage: evidence-bound change package and human iteration decision contract
+  checksum_ref: methodology-checksums.sha256#methods/6d/drive/6d.drive.6_6.md
+  published_scope: drive_iteration_decision
+  version: v1
+- method_id: 6d.drive.6_7
+  method_name: 数据飞轮与减法治理
+  stage: drive
+  status: gap
+  method_body_ref: null
+  origin_type: uncertain
+  source_refs: []
+  internal_lineage: null
+  checksum_ref: null
+  gap_reason: No approved method body for data flywheel or subtractive governance
+  publish_block: future_drive_data_flywheel_and_subtractive_governance
+  version: v1

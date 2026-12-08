@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶推进法 洞察（机会发现）"
+  short_description: "发现真实产品机会、验证关键假设并形成有证据的推进决定"
+  default_prompt: "用 $six-d-discover 调查这个产品机会，并决定下一步需要哪些证据。"

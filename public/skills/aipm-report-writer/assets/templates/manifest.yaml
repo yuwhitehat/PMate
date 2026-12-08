@@ -1,0 +1,21 @@
+schema_version: aipm.presentation-assets/v1
+owner: aipm-report-writer
+business_template_authority: none
+business_schema_authority: none
+templates:
+  - id: report-presentation-request
+    path: assets/templates/report-presentation-request.json.tpl
+    purpose: presentation_wrapper_only
+    report_output: false
+  - id: roadshow-report-data
+    path: assets/templates/roadshow-report-data.json.tpl
+    purpose: reviewed_six_stage_roadshow_presentation_contract
+    report_output: false
+  - id: roadshow-report-html
+    path: assets/templates/roadshow-report.html.tpl
+    purpose: deterministic_offline_single_file_roadshow_renderer
+    report_output: false
+  - id: roadshow-notice
+    path: assets/templates/roadshow-notice.md.tpl
+    purpose: confirmed_course_roadshow_notice_without_dynamic_details
+    report_output: false

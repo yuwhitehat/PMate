@@ -1,0 +1,7 @@
+schema_version: "aipm.skill-templates/v1"
+owner_skill: "aipm-course-wiki"
+templates:
+  - id: "course-locator"
+    path: "assets/templates/course-locator.md.tpl"
+    purpose: "locate_published_course_sections_without_answering_or_writing_memory"
+

@@ -1,0 +1,147 @@
+schema_version: aipm.knowledge.topic-method-map/v1
+topics:
+- topic_id: opportunity.discovery
+  keywords:
+  - 场景
+  - 痛点
+  - 机会
+  method_refs:
+  - 6d.discover.1_1
+  - 6d.discover.1_2
+  - 6d.discover.1_5
+- topic_id: ai.suitability
+  keywords:
+  - AI适用性
+  - 容错
+  - 合规
+  method_refs:
+  - 6d.discover.1_4
+- topic_id: scope.commitment
+  keywords:
+  - P0
+  - MVP
+  - 责任
+  method_refs:
+  - 6d.define.2_1
+  - 6d.define.2_2
+  - 6d.define.2_4
+- topic_id: success.and.alignment
+  keywords:
+  - 指标
+  - 对齐
+  - 重开
+  method_refs:
+  - 6d.define.2_3
+  - 6d.define.2_5
+- topic_id: product.behavior
+  keywords:
+  - User Story
+  - I/O
+  - 原型
+  method_refs:
+  - 6d.design.3_1
+  - 6d.design.3_3
+  - 6d.design.3_4
+- topic_id: agent.product
+  keywords:
+  - Agent
+  - Skill
+  - 能力
+  method_refs:
+  - 6d.design.3_2
+  - 6d.design.3_6
+  - 6d.design.3_7
+- topic_id: demo.evidence
+  keywords:
+  - GT
+  - Demo
+  - 测试
+  method_refs:
+  - 6d.demo.4_1
+  - 6d.demo.4_2
+  - 6d.demo.4_4
+- topic_id: workspace.build
+  keywords:
+  - Workspace
+  - 构建
+  - 迭代
+  method_refs:
+  - 6d.demo.4_3
+  - 6d.demo.4_5
+- topic_id: detect.execution
+  keywords:
+  - 评测
+  - Dataset
+  - Case
+  - GT
+  - 证据
+  method_refs:
+  - 6d.detect.5_1
+  - 6d.detect.5_2
+  - 6d.detect.5_3
+- topic_id: detect.scoring-summary
+  keywords:
+  - 评分器
+  - Rubric
+  - 人工复核
+  - Bad Case
+  - 发布建议
+  method_refs:
+  - 6d.detect.5_4
+  - 6d.detect.5_5
+- topic_id: drive.release-checklist
+  keywords:
+  - 发布快照
+  - 上线清单
+  - Release ID
+  - 批准范围
+  - 三次读回
+  method_refs:
+  - 6d.drive.6_1
+- topic_id: drive.rollout-recovery
+  keywords:
+  - 第一次上线
+  - 用户级灰度
+  - 逐批扩大
+  - 回退
+  - 状态恢复
+  - 外部动作补救
+  method_refs:
+  - 6d.drive.6_2
+- topic_id: drive.observability-evidence
+  keywords:
+  - 可观测
+  - Trace
+  - Metric
+  - 业务指标
+  - 产品判定
+  - 证据不足
+  method_refs:
+  - 6d.drive.6_3
+- topic_id: drive.bad-case-admission
+  keywords:
+  - 用户反馈
+  - 规则筛选
+  - 随机抽样
+  - Bad Case
+  - 待确认池
+  method_refs:
+  - 6d.drive.6_4
+- topic_id: drive.root-cause-validation
+  keywords:
+  - 根因假设
+  - 更新提案
+  - 修复集
+  - 保留集
+  - 安全集
+  method_refs:
+  - 6d.drive.6_5
+- topic_id: drive.iteration-decision
+  keywords:
+  - 变更包
+  - 受控观察
+  - 人工裁决
+  - 停止条件
+  - 下一版
+  method_refs:
+  - 6d.drive.6_6

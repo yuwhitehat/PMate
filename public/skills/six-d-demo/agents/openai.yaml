@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶推进法 原型（可运行验证）"
+  short_description: "设计并真实构建可发布工作区（Workspace），跑通最小闭环并取得证据"
+  default_prompt: "用 $six-d-demo 构建经验证的可发布工作区（Workspace），并测试这个 AI 产品的最小可运行闭环。"

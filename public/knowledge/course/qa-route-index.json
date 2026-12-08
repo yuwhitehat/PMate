@@ -1,0 +1,4157 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-route-index/v1",
+  "counts": {
+    "total": 352,
+    "resolved": 310,
+    "knowledge_not_ready": 42
+  },
+  "routes": [
+    {
+      "qa_id": "qa.w1-session1.classroom.q1",
+      "question": "Agentic AI 和 Agent 有什么区别？",
+      "normalized_question": "agenticai和agent有什么区别",
+      "question_sha256": "00e695d8da6b76791a4811bcc5a4826db06c9a1b526fe7b6083f3a497d22b959",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q2",
+      "question": "工作流里加 Agent，和 Agentic AI 里加工作流，哪个更有价值？",
+      "normalized_question": "工作流里加agent和agenticai里加工作流哪个更有价值",
+      "question_sha256": "a6e3ce6ebca7a0ae25147002042fc6ba1cde90fc0cd8a79ff4b43cf140ee40bf",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q3",
+      "question": "Skill 里的 SOP 是固定流程吗？",
+      "normalized_question": "skill里的sop是固定流程吗",
+      "question_sha256": "313b7c1c389e987d30bb01c524efe06ff7dbc102ea1f7b1f062288c4ff79fdd3",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q4",
+      "question": "评测和测试有什么区别？",
+      "normalized_question": "评测和测试有什么区别",
+      "question_sha256": "bcb26c06867973feeb9e91464a904baff8a28201f1d98dc856c70ecc3017ea36",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q5",
+      "question": "Agent Loop 复盘怎么实现？",
+      "normalized_question": "agentloop复盘怎么实现",
+      "question_sha256": "b60ea463139b3674737d2104b671149ae433641ee830eb4d1476e6f8286d48b9",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q6",
+      "question": "为什么先放在飞书里，而不是做成网页？",
+      "normalized_question": "为什么先放在飞书里而不是做成网页",
+      "question_sha256": "c5e68c36f0e1f1df6af9e5c239cf034cfd76ec7156ec51598f951c3690000cb9",
+      "course_unit_id": "w1-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q7",
+      "question": "B 端和 G 端能用这种助手吗？",
+      "normalized_question": "b端和g端能用这种助手吗",
+      "question_sha256": "6231afcbd8f58197036e27b00d7c1ae9f82c407f24c984035bfc9e95ab7c444b",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q8",
+      "question": "FDE 和这套能力有什么关系？",
+      "normalized_question": "fde和这套能力有什么关系",
+      "question_sha256": "ca6caf8ad4b39bcd15ccad35650ff0b17d1825bc61538eeee02f563fb7c3ea73",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q9",
+      "question": "用户故事在 Agentic AI 产品里指什么？",
+      "normalized_question": "用户故事在agenticai产品里指什么",
+      "question_sha256": "6b33b3d50ccf91beb71e89c2faa2fc76aea3bf211b629a7ee1f2c6a9caf419b0",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session1.classroom.q10",
+      "question": "学完这门课预期能做到什么程度？",
+      "normalized_question": "学完这门课预期能做到什么程度",
+      "question_sha256": "6d1a3330fd7aca2fefa2eb5929550267598215234e5ddf67249d64f64caee741",
+      "course_unit_id": "w1-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q1",
+      "question": "产品形态会不会是混合的？不一定只是对话机器人吧？",
+      "normalized_question": "产品形态会不会是混合的不一定只是对话机器人吧",
+      "question_sha256": "79fa8952958c149cf064b971095f50d6e2de1e28f56d14a03d698c6461a0956b",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q2",
+      "question": "跑通一个 AI 原型大概需要多久？",
+      "normalized_question": "跑通一个ai原型大概需要多久",
+      "question_sha256": "7931bd13e7224c9813b4da658b49bdce99deb8041cfa19e71eb93fbd478f8271",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q3",
+      "question": "PM 自己能不能跑通原型？",
+      "normalized_question": "pm自己能不能跑通原型",
+      "question_sha256": "c5f0d8bd1e80f57ea88e586c820f38a4cc8ce450f629acac54cdafd108efbcb4",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q4",
+      "question": "Mock 是什么意思？AI 原型能不能靠 Mock 跑通？",
+      "normalized_question": "mock是什么意思ai原型能不能靠mock跑通",
+      "question_sha256": "ef6aa7597510ba82b63dc6a3a265ae1cad081b54bb2428623472b0f0277adb2f",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q5",
+      "question": "隐性行为怎么埋点？",
+      "normalized_question": "隐性行为怎么埋点",
+      "question_sha256": "d0f6b7a487f80df2e679845663bc7880596ea4bf8b4acd956a3fec832e55873f",
+      "course_unit_id": "w1-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session2.drive-boundary.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q6",
+      "question": "飞轮是不是就是微调？",
+      "normalized_question": "飞轮是不是就是微调",
+      "question_sha256": "472477a060739fed14e877a0aa3e9ce56d9e8ad82f4fdca03eb4620ec6305609",
+      "course_unit_id": "w1-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session2.drive-boundary.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q7",
+      "question": "这门课会教 RAG 或向量库吗？它们是不是就能解决知识准确性问题？",
+      "normalized_question": "这门课会教rag或向量库吗它们是不是就能解决知识准确性问题",
+      "question_sha256": "22fc2010dfb34a8384f8e29ec6fe1dbc17b98fc8c62149533c90dd84d9e2c7cc",
+      "course_unit_id": "w1-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session2.drive-boundary.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q8",
+      "question": "工作流和 Agentic AI 有什么区别？",
+      "normalized_question": "工作流和agenticai有什么区别",
+      "question_sha256": "bc4c1dfba17c54036aa261f66555b0303e6ffaa96dc92229f5c73d78a0cef2fb",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q9",
+      "question": "为什么 AIPM 课程助手暂时不能全量开放给学员？",
+      "normalized_question": "为什么aipm课程助手暂时不能全量开放给学员",
+      "question_sha256": "9e079966abc331e29b529784487ef27c6e67f266f48620fdc16ceaea6aa8c34a",
+      "course_unit_id": "w1-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session2.demo-and-evaluation-boundary.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q10",
+      "question": "每次模型变了，评测是不是都要重来？",
+      "normalized_question": "每次模型变了评测是不是都要重来",
+      "question_sha256": "ac94111876b77f5379d88404465718170934ac24b19a82dbb508216c4c5849b4",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q11",
+      "question": "助手里的报告怎么确保准确和真实？",
+      "normalized_question": "助手里的报告怎么确保准确和真实",
+      "question_sha256": "91d699ce23661186a9674a00c304e035c197212f44ce3f8594b94d3ee2044cae",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q12",
+      "question": "准确率标准应该是多少？",
+      "normalized_question": "准确率标准应该是多少",
+      "question_sha256": "6a7d9fdde3750c5bbfcfd622c4a742db82b31473fa6c801b5942ca96121d592d",
+      "course_unit_id": "w1-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w1-session2.classroom.q13",
+      "question": "AI 产品经理会不会被模型能力提升淘汰？",
+      "normalized_question": "ai产品经理会不会被模型能力提升淘汰",
+      "question_sha256": "aec2b7f67d9558faeb4da8e0d71943c6f860babbdb19faac40397aa9ac430977",
+      "course_unit_id": "w1-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w1-session2.drive-boundary.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w2-session1.classroom.q1",
+      "question": "如果助手生成的报告是错的，能不能让它说对？",
+      "normalized_question": "如果助手生成的报告是错的能不能让它说对",
+      "question_sha256": "1b6caa6f0c05656817215558a4f3108bce83b2098f4b66636b81f826d10b6e20",
+      "course_unit_id": "w2-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session1.classroom.q2",
+      "question": "这门课是不是要教大家搭 Agent、写 Skill、接 MCP？",
+      "normalized_question": "这门课是不是要教大家搭agent写skill接mcp",
+      "question_sha256": "e0f69ee678c6e4a08cf3f41fc1ddfbc78c053a9ca9a0aada17d2c6d79c7e48b8",
+      "course_unit_id": "w2-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session1.classroom.q3",
+      "question": "AI PM 助手本身是不是最终产品？",
+      "normalized_question": "aipm助手本身是不是最终产品",
+      "question_sha256": "b49197ebd31ae827f79cffdf6f73a2b762fb7fccca4af9e540688fe3eb3a5fdd",
+      "course_unit_id": "w2-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w2-session1.tob-discovery.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q1",
+      "question": "AI 产品的形态会不会都变成对话框？怎样把对话和传统界面结合起来？",
+      "normalized_question": "ai产品的形态会不会都变成对话框怎样把对话和传统界面结合起来",
+      "question_sha256": "d1a31c112abcc6368e578fc68d07e1adb6708f42790defd407e0e88250ca98f0",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q2",
+      "question": "AI 产品与传统产品最大的区别，是不是“要明确不做什么”？",
+      "normalized_question": "ai产品与传统产品最大的区别是不是要明确不做什么",
+      "question_sha256": "01b289550162b73a032c83badda8a9bd3d22359cf7a0a95788dbf5165c728c52",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q3",
+      "question": "和产品经理助手聊偏了怎么办？",
+      "normalized_question": "和产品经理助手聊偏了怎么办",
+      "question_sha256": "075fe6d43272350f1694afa8631718bf7fe82a2acc7c75e991002841d38eb013",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q4",
+      "question": "未来会不会出现通用 Agent？现在为什么还要做垂直产品？",
+      "normalized_question": "未来会不会出现通用agent现在为什么还要做垂直产品",
+      "question_sha256": "d36d19c1804d243c7d3811cc86327ae8b308caadb6f10344248d5e57a5625923",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q5",
+      "question": "产品经理助手最终只是产出文档，还是能直接做产品？",
+      "normalized_question": "产品经理助手最终只是产出文档还是能直接做产品",
+      "question_sha256": "a98916c89b6b751f2c29143e0654148f6426aec45b521900979e0e1ab7b606c4",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q6",
+      "question": "Agentic AI 产品是不是都属于“助手”？",
+      "normalized_question": "agenticai产品是不是都属于助手",
+      "question_sha256": "bd5d2caa65c596cee4524a6e3b73ef556fbf0ca88f77616a4cec8b9424074e3a",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q7",
+      "question": "做过判别式 AI 产品，转向生成式 AI 后为什么感觉产品定义更难？",
+      "normalized_question": "做过判别式ai产品转向生成式ai后为什么感觉产品定义更难",
+      "question_sha256": "0caaa13a6b4de9492d6843e1d218f351fbf6a79abb72fb903d4d0299f77d2b73",
+      "course_unit_id": "w2-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w2-session2.success-and-decision-package.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q8",
+      "question": "成果文档能否直接交给 Codex 或其他开发工具？",
+      "normalized_question": "成果文档能否直接交给codex或其他开发工具",
+      "question_sha256": "1ef68e5def06f81cec68f2b8c329f09cd04bd3aa85da8a39cfe2375709c5efc3",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w2-session2.classroom.q9",
+      "question": "设计 AI Workspace 是否等于写 Prompt 或 Agent.md？",
+      "normalized_question": "设计aiworkspace是否等于写prompt或agentmd",
+      "question_sha256": "69d8fe1904e8f025f782e79fad96666bbac9727f7394b10e6620796bffa13cbb",
+      "course_unit_id": "w2-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q1",
+      "question": "AI 模拟调研怎么保证准确性？",
+      "normalized_question": "ai模拟调研怎么保证准确性",
+      "question_sha256": "2ff512893b418ca5137ee4bfda396357f634e119660165c59000f5fe0588f812",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q2",
+      "question": "为什么一上来讲用户故事？这节课不是 Design 吗？",
+      "normalized_question": "为什么一上来讲用户故事这节课不是design吗",
+      "question_sha256": "a498f340a33fc82419ff9d1a3ab28d23a3898a78d3f700834d5496233e4a4281",
+      "course_unit_id": "w3-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session1.capability-and-prd.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q3",
+      "question": "交互案例链接会给吗？",
+      "normalized_question": "交互案例链接会给吗",
+      "question_sha256": "a2576ec081898aa04a68060766371165a75040f3ac15a3eeb1f977943edd2d41",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q4",
+      "question": "B 端也要着重写用户旅程吗？",
+      "normalized_question": "b端也要着重写用户旅程吗",
+      "question_sha256": "254f9097b579255494a29258879c5c39c964f2f3af95bf41c271a8291e9948f4",
+      "course_unit_id": "w3-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session1.capability-and-prd.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q5",
+      "question": "用户故事和用户旅程分别什么时候梳理？",
+      "normalized_question": "用户故事和用户旅程分别什么时候梳理",
+      "question_sha256": "d76b9100bc96618d2791631133c60b1af84a5f884a86841b4b69a5169e30e90b",
+      "course_unit_id": "w3-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session1.capability-and-prd.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q6",
+      "question": "Flow 候选集是不是功能点清单？",
+      "normalized_question": "flow候选集是不是功能点清单",
+      "question_sha256": "f38909d695d497173d9f707dfadc3c43ab4872ba53945b88ab2eb9c5d93b3e0d",
+      "course_unit_id": "w3-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session1.capability-and-prd.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q7",
+      "question": "关键状态或 User Flow 是不是业务流程图？",
+      "normalized_question": "关键状态或userflow是不是业务流程图",
+      "question_sha256": "4223fc0f17194273e509e52a53979ad8fff591563fab3bcbc9c70bcd0f8756b0",
+      "course_unit_id": "w3-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session1.hta-user-flow.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q8",
+      "question": "嵌入式、workflow 智能体算不算本节课讲的 AI 产品形态？",
+      "normalized_question": "嵌入式workflow智能体算不算本节课讲的ai产品形态",
+      "question_sha256": "ed429f5d9302e4c48be8f94dac4523be6fb8af559f673d61c507105ad0f7c173",
+      "course_unit_id": "w3-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session1.product-form-and-journey.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q9",
+      "question": "端侧大模型应用会不会是重要承载方式？",
+      "normalized_question": "端侧大模型应用会不会是重要承载方式",
+      "question_sha256": "0848e40ae19ebc04de82d0cda28eb39e9eea2d50a997ebbaf66be62a0d25cf17",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q10",
+      "question": "对话产品如果回复慢，用户能不能忍？",
+      "normalized_question": "对话产品如果回复慢用户能不能忍",
+      "question_sha256": "f8e96fc5acfd1db0d71dc0bcf664331396f3c2cfd10ffe13772b21733837b04e",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q11",
+      "question": "IM 对话以后能不能承载商业化和裂变？",
+      "normalized_question": "im对话以后能不能承载商业化和裂变",
+      "question_sha256": "4c3da85b1995c7f2714aa1eea8d71b384b0bc3135e9b028d6a0a7fc92de50f01",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q12",
+      "question": "生成的 PRD 能不能直接给研发交底？",
+      "normalized_question": "生成的prd能不能直接给研发交底",
+      "question_sha256": "55f3e5f8ca99cd2cf72050a4f3ac7715e10031d009fb4ed4815192be8b1e807e",
+      "course_unit_id": "w3-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session1.capability-and-prd.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q13",
+      "question": "使用 AI 的过程中，怎么判断它到底是对还是错？",
+      "normalized_question": "使用ai的过程中怎么判断它到底是对还是错",
+      "question_sha256": "e26fec564e9960cd11ece78a8231b6b2f8b01d989793955864d9f158e6ff6e43",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q14",
+      "question": "如何利用课程助手去学习？",
+      "normalized_question": "如何利用课程助手去学习",
+      "question_sha256": "3f3f3ec8973b000111101f6cf248665faf5cf84029839eb9ec646af029ea616d",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q15",
+      "question": "整体大纲是不是没有按照一开始的大纲来？PMO 不是这个时候吗？",
+      "normalized_question": "整体大纲是不是没有按照一开始的大纲来pmo不是这个时候吗",
+      "question_sha256": "be0b4f8e7ef1d0d4443f5864d37acabcabe52b941a6422e54c1b9f4c9fa78a47",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q16",
+      "question": "图像识别什么时候能用？",
+      "normalized_question": "图像识别什么时候能用",
+      "question_sha256": "92ae5089025d7b9631ce73af40772cc9b0f23874af259387c23d63f1a40e26d9",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q17",
+      "question": "课程助手怎么找到？为什么有人找不到？",
+      "normalized_question": "课程助手怎么找到为什么有人找不到",
+      "question_sha256": "d8b6a5f69e784aef3724228c04499819e91df45c518eb02597898bb19328165c",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q18",
+      "question": "课程助手有用量限制吗？",
+      "normalized_question": "课程助手有用量限制吗",
+      "question_sha256": "276f5fafe811e68a741fd716149f63f1debbff8cb349933ad818a7870f9dc21b",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q19",
+      "question": "为什么助手回复慢？",
+      "normalized_question": "为什么助手回复慢",
+      "question_sha256": "3b8fcd43aecaeef78cec861d8c9d15c0712eca1a4c5aa85b12b7d2b668c881a9",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session1.classroom.q20",
+      "question": "可以放到 OpenCode / OpenCrowd 一类环境里吗？怎么卸载 workspace？",
+      "normalized_question": "可以放到opencodeopencrowd一类环境里吗怎么卸载workspace",
+      "question_sha256": "94c9f4ee0879310aaa45ebf36f2ed02c417d1f585cb12208c7c4e51a1322d432",
+      "course_unit_id": "w3-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q1",
+      "question": "能力卡、Use Case 和 User Flow 到底是什么关系？",
+      "normalized_question": "能力卡usecase和userflow到底是什么关系",
+      "question_sha256": "65af4fca6dcc868b6623686f900389097c869cd3dff6eb21f9c72bfe44016af9",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.use-case-and-dialogue.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q2",
+      "question": "什么时候应该扩展一条 Use Case，什么时候只要多写一个 Dialogue Example？",
+      "normalized_question": "什么时候应该扩展一条usecase什么时候只要多写一个dialogueexample",
+      "question_sha256": "29a9fe06fca0c58bd830c9bc5a59582bad86dafd71ca9d5516684c2f7a0b34d0",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q3",
+      "question": "Use Case 里的 Dialogue Example 是不是只能写单轮？",
+      "normalized_question": "usecase里的dialogueexample是不是只能写单轮",
+      "question_sha256": "c2e3cf8c44a671196e5b0a051b17a0d6bf1d4fb4349dab60b2655776579988a1",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q4",
+      "question": "不同用户能不能选择不同的助手人格？",
+      "normalized_question": "不同用户能不能选择不同的助手人格",
+      "question_sha256": "ba6fde15740d1318d98628312d37fd0e97c2167e3e4ec19342e4c6f20e8e354d",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q5",
+      "question": "什么是快捷动作？",
+      "normalized_question": "什么是快捷动作",
+      "question_sha256": "b043b223c500a093d6d49b982a2b374d4b14e96d8b5ae1e94ccd80db5207ec97",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q6",
+      "question": "交互示意图可以一稿过吗？",
+      "normalized_question": "交互示意图可以一稿过吗",
+      "question_sha256": "2366e7e1a10ae529dde03d743dbe2c3134af779e9cac69173bda4352706b495f",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q7",
+      "question": "生成交互示意图时，提示词应该怎么写？",
+      "normalized_question": "生成交互示意图时提示词应该怎么写",
+      "question_sha256": "362790ce6f853a1af8a8961606050d718a75f819d4dbfd65d310d408e0c1e15f",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q8",
+      "question": "课程里的 CUI 交互响应规格是业内公认模板吗？",
+      "normalized_question": "课程里的cui交互响应规格是业内公认模板吗",
+      "question_sha256": "f3e16af60150a2b81a0357f2c09c1e3639b3470adee86cd12d4fc8cbffbc5dc5",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q9",
+      "question": "语言底座应该由产品经理写，还是由交互设计师写？",
+      "normalized_question": "语言底座应该由产品经理写还是由交互设计师写",
+      "question_sha256": "44f419c95535a99b60bd6803f08b26399def54f69208074a1e7f8d200a558857",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q10",
+      "question": "AI 能不能直接生成高保真、可交付的原型？",
+      "normalized_question": "ai能不能直接生成高保真可交付的原型",
+      "question_sha256": "189ce5d0bf378ea3129bac937790595ccd2fefe2f59d695ca312007607283bb5",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q11",
+      "question": "为什么原型不符合预期时会越改越乱？",
+      "normalized_question": "为什么原型不符合预期时会越改越乱",
+      "question_sha256": "e804ac63a4ba9d186f49f0a4209d1205cb3696b5dad68701063d887ce5d5db81",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q12",
+      "question": "模型理解能力需要的前置信息怎么准备？",
+      "normalized_question": "模型理解能力需要的前置信息怎么准备",
+      "question_sha256": "93e1ab874021235bc1f19a0e1ba05985aa0c801a0feef85c4ac253d42a48aa46",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q13",
+      "question": "意图分类是不是要一开始把所有意图都设计完？",
+      "normalized_question": "意图分类是不是要一开始把所有意图都设计完",
+      "question_sha256": "4b01f5697f22ae01ddcfa165999155d9a6e01669bc0d6babcc35b79f306646d3",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q14",
+      "question": "能力规格里的“评测样例”就是正式评测 Case 吗？",
+      "normalized_question": "能力规格里的评测样例就是正式评测case吗",
+      "question_sha256": "d2de7e16722de618a0f2135f86de87765bf2ea00da38ab17683f46f66d244a08",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q15",
+      "question": "系统怎么判断一句话里的哪些内容应该写入记忆？靠关键词吗？",
+      "normalized_question": "系统怎么判断一句话里的哪些内容应该写入记忆靠关键词吗",
+      "question_sha256": "57dc63f4e6f23ad2b37e7d734dc62d1cb39ebf4e2cb05d09acb68119fc7ff18a",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q16",
+      "question": "混合检索的比例怎么定？是否有固定的三七开？",
+      "normalized_question": "混合检索的比例怎么定是否有固定的三七开",
+      "question_sha256": "207b8d4fe8207155b1e7adae14c9b787bc776283be686db8ae283aac9da821c2",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q17",
+      "question": "为什么历史对话常被认为适合向量检索，而长知识文档不一定？",
+      "normalized_question": "为什么历史对话常被认为适合向量检索而长知识文档不一定",
+      "question_sha256": "fd2d27379b63b920579c420227e3fb1ece5cfd2bd2197ae813efc6de3f7a7a76",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q18",
+      "question": "产品经理对记忆设计需要理解到什么程度？",
+      "normalized_question": "产品经理对记忆设计需要理解到什么程度",
+      "question_sha256": "367310b737f4490b228b8ea05793cb08ac1dbd75e841c5d664191f71b2d310fd",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q19",
+      "question": "知识库和记忆的存储机制，是技术选型还是产品也要参与？",
+      "normalized_question": "知识库和记忆的存储机制是技术选型还是产品也要参与",
+      "question_sha256": "67215d897f1aeec5d6f0fc6e9bb99e1d9d5a231916298158de96c7f8970ad4ee",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q20",
+      "question": "上下文工程是否包含长短期记忆？",
+      "normalized_question": "上下文工程是否包含长短期记忆",
+      "question_sha256": "dcb7472f4b6c308ab0f6dcf7544c52b52ccaff77e7706abcf5ce64dfa63f5997",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q21",
+      "question": "语音输入是不是用 ASR？",
+      "normalized_question": "语音输入是不是用asr",
+      "question_sha256": "f15910818cc37ef14072b4b58096c3e3db98a995af3e11c34cecfa9169206943",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q22",
+      "question": "一个 API 就可以成为一个 Skill 吗？",
+      "normalized_question": "一个api就可以成为一个skill吗",
+      "question_sha256": "2a8257a52b7ad0251e0c55f0d11f2ff4ad4cc5346b2975fb5b8a6ef39bf24bd1",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q23",
+      "question": "Tool Call、MCP、CLI、Script 和 Skill 分别是什么关系？",
+      "normalized_question": "toolcallmcpcliscript和skill分别是什么关系",
+      "question_sha256": "23ecad73584e83cbc85b0967f83dc67caa273af171de2665c2e4309812ac70c1",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q24",
+      "question": "Skill 里面能不能嵌套另一个 Skill？",
+      "normalized_question": "skill里面能不能嵌套另一个skill",
+      "question_sha256": "900e689d0c1bedab2e835421bcf6fea2aabe286b5e1ec5f391bf008080f7594e",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q25",
+      "question": "PM 为什么还要理解 Agent 能力，不能全部交给研发吗？",
+      "normalized_question": "pm为什么还要理解agent能力不能全部交给研发吗",
+      "question_sha256": "9dc70f3e0659298c733f6ba8dc5b5deef4a04ab6c9bc0084cf94c6d1ac347bc5",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q26",
+      "question": "最终 PRD 里为什么没有后续产品路线规划？",
+      "normalized_question": "最终prd里为什么没有后续产品路线规划",
+      "question_sha256": "ef3a520e09baa7f1df3688bc6346f931bee5756cfebd784833bdb04f8166ad32",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w3-session2.classroom.q27",
+      "question": "课堂演示的个人健康助手案例会提供吗？",
+      "normalized_question": "课堂演示的个人健康助手案例会提供吗",
+      "question_sha256": "745d6b9105a80b7fb8e0c3121fa588064491512dfd11dffa1e393bab7984d967",
+      "course_unit_id": "w3-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q1",
+      "question": "课堂展示的这个陪伴助手，已经走过前面的 Discover、Define、Design 了吗？",
+      "normalized_question": "课堂展示的这个陪伴助手已经走过前面的discoverdefinedesign了吗",
+      "question_sha256": "13c1e668299191e2ebb753be176b6f9cf7cf6c9b6c889bb9602c19bd787677a1",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q2",
+      "question": "在 Discover、Define、Design 里，AI 做什么，PM 又做什么？",
+      "normalized_question": "在discoverdefinedesign里ai做什么pm又做什么",
+      "question_sha256": "9580b9f70ec1b7cde38372afd6269b63962f76665bcb16801836be052bee506e",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q3",
+      "question": "课堂中的市场调研都是 AI 做的吗？",
+      "normalized_question": "课堂中的市场调研都是ai做的吗",
+      "question_sha256": "e8abeb37024b6084222c9b005f0cc25aef0e4de8e9cb7f9b5f4b211d6c98d42d",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q4",
+      "question": "AI 在过程中出现幻觉怎么办？",
+      "normalized_question": "ai在过程中出现幻觉怎么办",
+      "question_sha256": "cfa7e414d2673be175a454a2270c2484d7dd0651a2c471b5d9823210b1a706da",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q5",
+      "question": "AI 每次输出都很长，我没有耐心全部看完怎么办？",
+      "normalized_question": "ai每次输出都很长我没有耐心全部看完怎么办",
+      "question_sha256": "8fad87f1a65d1345271f2d899022919091abeb897b5da0fdd1f2e7562627d9b6",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q6",
+      "question": "Ground Truth 是 PM 自己写，还是 AI 写？",
+      "normalized_question": "groundtruth是pm自己写还是ai写",
+      "question_sha256": "a9481e41931541ed8248c5b263dbacb58e4abbeb646365fe23728dd80a83bfff",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q7",
+      "question": "PM 做 Demo，是不是就是创建这些 Skill 和记忆文件？",
+      "normalized_question": "pm做demo是不是就是创建这些skill和记忆文件",
+      "question_sha256": "1ec0b60e8e4e92ad07a0633ec8abdbbff17b7242b3be7a9b4c26b40be2a2df70",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q8",
+      "question": "本地 Codex 好像没有一个叫 Workspace 的按钮，Workspace 到底在哪里？",
+      "normalized_question": "本地codex好像没有一个叫workspace的按钮workspace到底在哪里",
+      "question_sha256": "9d408aa06cbb096298f56bab0418f18025f82390ce49267a7e86b29fe2a7e197",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q9",
+      "question": "Harness 是什么？",
+      "normalized_question": "harness是什么",
+      "question_sha256": "a00c75534c11b7282c4b102cb9c1f4fa6d931a920bb3d03bc92211937276a7c8",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q10",
+      "question": "真正的 AI 产品是不是只需要一堆 Markdown 文件？",
+      "normalized_question": "真正的ai产品是不是只需要一堆markdown文件",
+      "question_sha256": "8924b7bf951fe50876f41977a598551033e6b4b25420c5c30cf810d4872669dc",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q11",
+      "question": "多个飞书机器人是不是就是多个 Workspace？这算 Multi-Agent 吗？",
+      "normalized_question": "多个飞书机器人是不是就是多个workspace这算multiagent吗",
+      "question_sha256": "b1465a99f85e49b9f2f439d90397a777e55061b95b14b5f28c53eb7411b32244",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q12",
+      "question": "如果面试时要展示这个 Demo，应该怎么展示？",
+      "normalized_question": "如果面试时要展示这个demo应该怎么展示",
+      "question_sha256": "37bab6bdac87f75968c2c19c50fb2c2f7205967179f766199e06ba954251d51b",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q13",
+      "question": "Demo 阶段 PM 到底要交付哪些文档？",
+      "normalized_question": "demo阶段pm到底要交付哪些文档",
+      "question_sha256": "334992f84fb575d3e77ed01ad30cde3793fe6e2fafe7d4463f18ad874dbb785d",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q14",
+      "question": "Knowledge 和 Memory 到底怎么区分？",
+      "normalized_question": "knowledge和memory到底怎么区分",
+      "question_sha256": "fb8a28e5b72a847ec740b2ad5274fce4b17bc703e0a1056d1a6df028f031e332",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q15",
+      "question": "长期记忆和短期记忆分别是什么？",
+      "normalized_question": "长期记忆和短期记忆分别是什么",
+      "question_sha256": "6ea8752a5679c45509b5684fda9c19299361cf8c6f8886bcd5bc587ba4127090",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q16",
+      "question": "像 `relationship.md` 这样的业务文件由 PM 设计，还是由技术设计？",
+      "normalized_question": "像relationshipmd这样的业务文件由pm设计还是由技术设计",
+      "question_sha256": "d8883316c77d8fae2057937af6b679bcb742e5d56e125a5c8fd31a16f920afa5",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q17",
+      "question": "JSONL 只取最后几行，会不会把更早的事情忘掉？",
+      "normalized_question": "jsonl只取最后几行会不会把更早的事情忘掉",
+      "question_sha256": "911efa7a94aadf12ad7b7bcc95b374a4d2126e7331ebba81997442f93215e142",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q18",
+      "question": "记忆文件越来越多，会不会影响效果？",
+      "normalized_question": "记忆文件越来越多会不会影响效果",
+      "question_sha256": "fd801df4191b410c9deb5d4b90007a4de61b1f071cb6b0f057bb3fb9d996a778",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q19",
+      "question": "如果 Agent 的成长方向或记忆发生错乱，怎么办？",
+      "normalized_question": "如果agent的成长方向或记忆发生错乱怎么办",
+      "question_sha256": "c8ebd41ce477e595ac78c8b8400e64c318c7aad73f3e3a861fc264c7b410c56d",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q20",
+      "question": "怎么知道应该建立哪些记忆文件？",
+      "normalized_question": "怎么知道应该建立哪些记忆文件",
+      "question_sha256": "ae5beab0b11df7c7dc97891296b825c9521b072d8e877bdaca8b6776d7080624",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q21",
+      "question": "什么时候用 Markdown、YAML 和 JSONL？",
+      "normalized_question": "什么时候用markdownyaml和jsonl",
+      "question_sha256": "62c4926bf3d1790481b0bfc22f9ffc9045350f0a1031053134cb63a8098ffada",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q22",
+      "question": "Skill 里面的文件拆分和渐进加载链，也是 PM 设计的吗？",
+      "normalized_question": "skill里面的文件拆分和渐进加载链也是pm设计的吗",
+      "question_sha256": "a489008113846841548b549aadcfe35841d709a5e32f406eecde9cf34ad3d72b",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q23",
+      "question": "定时任务依赖模型，会不会不稳定？",
+      "normalized_question": "定时任务依赖模型会不会不稳定",
+      "question_sha256": "52a95dd406e3aa6a1c29c0f625dbe71588a34d24dedc533cc2e5154506002a6f",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q24",
+      "question": "后台定时任务也是 PM 设计的吗？",
+      "normalized_question": "后台定时任务也是pm设计的吗",
+      "question_sha256": "40fa469af6aa9e9a36b1ad6eed8d77124bf816229944d9e7bdc16b623ae212b3",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q25",
+      "question": "`AGENTS.md` 有没有通用模板？",
+      "normalized_question": "agentsmd有没有通用模板",
+      "question_sha256": "aeda69138bc8e9de802cce6541c98cc2ddab8bab458cb237b8178ba9a1e3725e",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q26",
+      "question": "每个学员使用时，是不是都在共用同一个服务器实例？",
+      "normalized_question": "每个学员使用时是不是都在共用同一个服务器实例",
+      "question_sha256": "3ba508788b3fbc2adcb76b991788e566a590ceccfa42637c19d8419b69f3fee2",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q27",
+      "question": "Ground Truth 和 Use Case 里的示例对话有什么区别？",
+      "normalized_question": "groundtruth和usecase里的示例对话有什么区别",
+      "question_sha256": "f819ed71f1dbb2cb23fcf5391e355170f9e592b759c0ef63ec731fdc545df83e",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q28",
+      "question": "Ground Truth 里的 Side Effect 就是 Bug 吗？",
+      "normalized_question": "groundtruth里的sideeffect就是bug吗",
+      "question_sha256": "87eaac71491885e2c625e6a8af771c07d0be77c64e37d3864f4fa9618e8008ee",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q29",
+      "question": "“示例对话 + 评判标准”是不是就等于传统测试用例？",
+      "normalized_question": "示例对话评判标准是不是就等于传统测试用例",
+      "question_sha256": "cae2c71f588107bd9e4e3012bdadb3cef8a39779a59cc6c38acc9506947d8b35",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q30",
+      "question": "发现 Bad Case 后，要修到什么程度才算 Demo 完成？",
+      "normalized_question": "发现badcase后要修到什么程度才算demo完成",
+      "question_sha256": "7d9b426f5512544837a546399e5125647f8c2eacfadf853554ac2970462c7ca1",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q31",
+      "question": "如何留下 Reply、Trace、State、Side Effect 四层证据？现在平台看不到完整 Trace 怎么办？",
+      "normalized_question": "如何留下replytracestatesideeffect四层证据现在平台看不到完整trace怎么办",
+      "question_sha256": "9b2d36abba6db8540aec3daccf0b11fd72d570f391e4d58db907ddb11eef3f3c",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q32",
+      "question": "怎么进入开发群、发布并试用自己的 Demo？",
+      "normalized_question": "怎么进入开发群发布并试用自己的demo",
+      "question_sha256": "9c9b54f072456e07ecc02bcc496b684a0984c53fbf3371efa2aa39b73bb12ea5",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q33",
+      "question": "这节课的作业到底是什么？",
+      "normalized_question": "这节课的作业到底是什么",
+      "question_sha256": "bbbcc84c332b72e39eb61f0864f922e6b9649c92c26a2dcb6fed68f7bcefa551",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q34",
+      "question": "平台积分是每日限额吗？登录时为什么会进不去？",
+      "normalized_question": "平台积分是每日限额吗登录时为什么会进不去",
+      "question_sha256": "1b6f4a9771691185a6e5e0c2ceb2d7ece57a2d2fdadaebfebfe7cedd93c1f5b2",
+      "course_unit_id": "w4-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q35",
+      "question": "可以试用课堂演示的“独一无二的 TA”吗？",
+      "normalized_question": "可以试用课堂演示的独一无二的ta吗",
+      "question_sha256": "9215c2fbd6268163a657120bc449c997e4030c6050f474b789513cde08351056",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q36",
+      "question": "我希望人物每次回复短一点，或者分成几条说，可以调整吗？",
+      "normalized_question": "我希望人物每次回复短一点或者分成几条说可以调整吗",
+      "question_sha256": "5778a516d8e7a6fa00f4e6cdcdb10823a3e62b961529d7dfb7d799f54ae737ac",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q37",
+      "question": "课堂里的角色卡是怎么生成的？",
+      "normalized_question": "课堂里的角色卡是怎么生成的",
+      "question_sha256": "0c24a7ac059fbf9e0c9454879eea8bb18c97c88855209cef3531cb14c22c7d9b",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.classroom.q38",
+      "question": "之前发过的 Skill 和 Workspace 材料有更新吗？应该用哪一版？",
+      "normalized_question": "之前发过的skill和workspace材料有更新吗应该用哪一版",
+      "question_sha256": "d7c8d1922105c70882f135cfdb54ead92aec38319ec62eda5729ccd9cf6b3226",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q1",
+      "question": "在 Discover、Define、Design 里，AI 做什么，PM 又做什么？",
+      "normalized_question": "在discoverdefinedesign里ai做什么pm又做什么",
+      "question_sha256": "9580b9f70ec1b7cde38372afd6269b63962f76665bcb16801836be052bee506e",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q2",
+      "question": "课堂中的市场调研都是 AI 做的吗？",
+      "normalized_question": "课堂中的市场调研都是ai做的吗",
+      "question_sha256": "e8abeb37024b6084222c9b005f0cc25aef0e4de8e9cb7f9b5f4b211d6c98d42d",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q3",
+      "question": "AI 在过程中出现幻觉怎么办？",
+      "normalized_question": "ai在过程中出现幻觉怎么办",
+      "question_sha256": "cfa7e414d2673be175a454a2270c2484d7dd0651a2c471b5d9823210b1a706da",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q4",
+      "question": "AI 每次输出都很长，我没有耐心全部看完怎么办？",
+      "normalized_question": "ai每次输出都很长我没有耐心全部看完怎么办",
+      "question_sha256": "8fad87f1a65d1345271f2d899022919091abeb897b5da0fdd1f2e7562627d9b6",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q5",
+      "question": "Ground Truth 是 PM 自己写，还是 AI 写？",
+      "normalized_question": "groundtruth是pm自己写还是ai写",
+      "question_sha256": "a9481e41931541ed8248c5b263dbacb58e4abbeb646365fe23728dd80a83bfff",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q6",
+      "question": "PM 做 Demo，是不是就是创建这些 Skill 和记忆文件？",
+      "normalized_question": "pm做demo是不是就是创建这些skill和记忆文件",
+      "question_sha256": "1ec0b60e8e4e92ad07a0633ec8abdbbff17b7242b3be7a9b4c26b40be2a2df70",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q7",
+      "question": "本地 Codex 好像没有一个叫 Workspace 的按钮，Workspace 到底在哪里？",
+      "normalized_question": "本地codex好像没有一个叫workspace的按钮workspace到底在哪里",
+      "question_sha256": "9d408aa06cbb096298f56bab0418f18025f82390ce49267a7e86b29fe2a7e197",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q8",
+      "question": "Harness 是什么？",
+      "normalized_question": "harness是什么",
+      "question_sha256": "a00c75534c11b7282c4b102cb9c1f4fa6d931a920bb3d03bc92211937276a7c8",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q9",
+      "question": "真正的 AI 产品是不是只需要一堆 Markdown 文件？",
+      "normalized_question": "真正的ai产品是不是只需要一堆markdown文件",
+      "question_sha256": "8924b7bf951fe50876f41977a598551033e6b4b25420c5c30cf810d4872669dc",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q10",
+      "question": "多个飞书机器人是不是就是多个 Workspace？这算 Multi-Agent 吗？",
+      "normalized_question": "多个飞书机器人是不是就是多个workspace这算multiagent吗",
+      "question_sha256": "b1465a99f85e49b9f2f439d90397a777e55061b95b14b5f28c53eb7411b32244",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q11",
+      "question": "如果面试时要展示这个 Demo，应该怎么展示？",
+      "normalized_question": "如果面试时要展示这个demo应该怎么展示",
+      "question_sha256": "37bab6bdac87f75968c2c19c50fb2c2f7205967179f766199e06ba954251d51b",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q12",
+      "question": "Demo 阶段 PM 到底要交付哪些文档？",
+      "normalized_question": "demo阶段pm到底要交付哪些文档",
+      "question_sha256": "334992f84fb575d3e77ed01ad30cde3793fe6e2fafe7d4463f18ad874dbb785d",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q13",
+      "question": "Knowledge 和 Memory 到底怎么区分？",
+      "normalized_question": "knowledge和memory到底怎么区分",
+      "question_sha256": "fb8a28e5b72a847ec740b2ad5274fce4b17bc703e0a1056d1a6df028f031e332",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q14",
+      "question": "长期记忆和短期记忆分别是什么？",
+      "normalized_question": "长期记忆和短期记忆分别是什么",
+      "question_sha256": "6ea8752a5679c45509b5684fda9c19299361cf8c6f8886bcd5bc587ba4127090",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q15",
+      "question": "像 `relationship.md` 这样的业务文件由 PM 设计，还是由技术设计？",
+      "normalized_question": "像relationshipmd这样的业务文件由pm设计还是由技术设计",
+      "question_sha256": "d8883316c77d8fae2057937af6b679bcb742e5d56e125a5c8fd31a16f920afa5",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q16",
+      "question": "JSONL 只取最后几行，会不会把更早的事情忘掉？",
+      "normalized_question": "jsonl只取最后几行会不会把更早的事情忘掉",
+      "question_sha256": "911efa7a94aadf12ad7b7bcc95b374a4d2126e7331ebba81997442f93215e142",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q17",
+      "question": "记忆文件越来越多，会不会影响效果？",
+      "normalized_question": "记忆文件越来越多会不会影响效果",
+      "question_sha256": "fd801df4191b410c9deb5d4b90007a4de61b1f071cb6b0f057bb3fb9d996a778",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q18",
+      "question": "如果 Agent 的成长方向或记忆发生错乱，怎么办？",
+      "normalized_question": "如果agent的成长方向或记忆发生错乱怎么办",
+      "question_sha256": "c8ebd41ce477e595ac78c8b8400e64c318c7aad73f3e3a861fc264c7b410c56d",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q19",
+      "question": "怎么知道应该建立哪些记忆文件？",
+      "normalized_question": "怎么知道应该建立哪些记忆文件",
+      "question_sha256": "ae5beab0b11df7c7dc97891296b825c9521b072d8e877bdaca8b6776d7080624",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q20",
+      "question": "什么时候用 Markdown、YAML 和 JSONL？",
+      "normalized_question": "什么时候用markdownyaml和jsonl",
+      "question_sha256": "62c4926bf3d1790481b0bfc22f9ffc9045350f0a1031053134cb63a8098ffada",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q21",
+      "question": "Skill 里面的文件拆分和渐进加载链，也是 PM 设计的吗？",
+      "normalized_question": "skill里面的文件拆分和渐进加载链也是pm设计的吗",
+      "question_sha256": "a489008113846841548b549aadcfe35841d709a5e32f406eecde9cf34ad3d72b",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q22",
+      "question": "定时任务依赖模型，会不会不稳定？",
+      "normalized_question": "定时任务依赖模型会不会不稳定",
+      "question_sha256": "52a95dd406e3aa6a1c29c0f625dbe71588a34d24dedc533cc2e5154506002a6f",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q23",
+      "question": "后台定时任务也是 PM 设计的吗？",
+      "normalized_question": "后台定时任务也是pm设计的吗",
+      "question_sha256": "40fa469af6aa9e9a36b1ad6eed8d77124bf816229944d9e7bdc16b623ae212b3",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q24",
+      "question": "`AGENTS.md` 有没有通用模板？",
+      "normalized_question": "agentsmd有没有通用模板",
+      "question_sha256": "aeda69138bc8e9de802cce6541c98cc2ddab8bab458cb237b8178ba9a1e3725e",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q25",
+      "question": "每个学员使用时，是不是都在共用同一个服务器实例？",
+      "normalized_question": "每个学员使用时是不是都在共用同一个服务器实例",
+      "question_sha256": "3ba508788b3fbc2adcb76b991788e566a590ceccfa42637c19d8419b69f3fee2",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q26",
+      "question": "Ground Truth 和 Use Case 里的示例对话有什么区别？",
+      "normalized_question": "groundtruth和usecase里的示例对话有什么区别",
+      "question_sha256": "f819ed71f1dbb2cb23fcf5391e355170f9e592b759c0ef63ec731fdc545df83e",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q27",
+      "question": "发现 Bad Case 后，要修到什么程度才算 Demo 完成？",
+      "normalized_question": "发现badcase后要修到什么程度才算demo完成",
+      "question_sha256": "7d9b426f5512544837a546399e5125647f8c2eacfadf853554ac2970462c7ca1",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q28",
+      "question": "如何留下 Reply、Trace、State、Side Effect 四层证据？现在平台看不到完整 Trace 怎么办？",
+      "normalized_question": "如何留下replytracestatesideeffect四层证据现在平台看不到完整trace怎么办",
+      "question_sha256": "9b2d36abba6db8540aec3daccf0b11fd72d570f391e4d58db907ddb11eef3f3c",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q29",
+      "question": "怎么进入开发群、发布并试用自己的 Demo？",
+      "normalized_question": "怎么进入开发群发布并试用自己的demo",
+      "question_sha256": "9c9b54f072456e07ecc02bcc496b684a0984c53fbf3371efa2aa39b73bb12ea5",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q30",
+      "question": "这节课的作业到底是什么？",
+      "normalized_question": "这节课的作业到底是什么",
+      "question_sha256": "bbbcc84c332b72e39eb61f0864f922e6b9649c92c26a2dcb6fed68f7bcefa551",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q31",
+      "question": "平台积分是每日限额吗？登录时为什么会进不去？",
+      "normalized_question": "平台积分是每日限额吗登录时为什么会进不去",
+      "question_sha256": "1b6f4a9771691185a6e5e0c2ceb2d7ece57a2d2fdadaebfebfe7cedd93c1f5b2",
+      "course_unit_id": "w4-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q32",
+      "question": "可以试用课堂演示的“独一无二的 TA”吗？",
+      "normalized_question": "可以试用课堂演示的独一无二的ta吗",
+      "question_sha256": "9215c2fbd6268163a657120bc449c997e4030c6050f474b789513cde08351056",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.demo-four-loops.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q33",
+      "question": "我希望人物每次回复短一点，或者分成几条说，可以调整吗？",
+      "normalized_question": "我希望人物每次回复短一点或者分成几条说可以调整吗",
+      "question_sha256": "5778a516d8e7a6fa00f4e6cdcdb10823a3e62b961529d7dfb7d799f54ae737ac",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q34",
+      "question": "课堂里的角色卡是怎么生成的？",
+      "normalized_question": "课堂里的角色卡是怎么生成的",
+      "question_sha256": "0c24a7ac059fbf9e0c9454879eea8bb18c97c88855209cef3531cb14c22c7d9b",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.workspace-components.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q35",
+      "question": "之前发过的 Skill 和 Workspace 材料有更新吗？应该用哪一版？",
+      "normalized_question": "之前发过的skill和workspace材料有更新吗应该用哪一版",
+      "question_sha256": "d7c8d1922105c70882f135cfdb54ead92aec38319ec62eda5729ccd9cf6b3226",
+      "course_unit_id": "w4-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q1",
+      "question": "换一个模型，效果会差很多吗？",
+      "normalized_question": "换一个模型效果会差很多吗",
+      "question_sha256": "a06134376e2833f9e598b08d5bc5acc06675be165addd35fab1ce6c45942d9d3",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q2",
+      "question": "Discover 为什么要先写机会假设？",
+      "normalized_question": "discover为什么要先写机会假设",
+      "question_sha256": "54463fc23473afec90af45dec4bc27afab5f4afe2d282f0c19d4e666b8744818",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q3",
+      "question": "复杂 Skill 会不会取代 Agent？",
+      "normalized_question": "复杂skill会不会取代agent",
+      "question_sha256": "65e16b50b6d931a092b63d48d3c510c450b51667703b5aecbba259577a695011",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q4",
+      "question": "ToB、ToC 项目都必须严格照 6D 每一步执行吗？",
+      "normalized_question": "tobtoc项目都必须严格照6d每一步执行吗",
+      "question_sha256": "8b0647e62f5ed1cecbd39573aa89e1e1d6b792b19e598e03920e47252d612b14",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q5",
+      "question": "主 Skill 是不是要一次设计完整？如果不完善怎么办？",
+      "normalized_question": "主skill是不是要一次设计完整如果不完善怎么办",
+      "question_sha256": "acd9bfe3b88d79a4fe242c5b5391dba2e39b13280403cc6ae1bca50739ddc338",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q6",
+      "question": "怎样保证 Web Search 的结果真实、可用？",
+      "normalized_question": "怎样保证websearch的结果真实可用",
+      "question_sha256": "12aeb1d3ef1ed8112c39db8ba94d2f23fb3c133ceeb7e05a8975494bf7ec2a0f",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q7",
+      "question": "工具技术选型能一次做对吗？",
+      "normalized_question": "工具技术选型能一次做对吗",
+      "question_sha256": "f0adf251076c91f2f4e174ec4e9c8ded7b9d10e6addb01d931798ac057c881f8",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q8",
+      "question": "K、P、E 和 BL 分别是什么？",
+      "normalized_question": "kpe和bl分别是什么",
+      "question_sha256": "8867f4dad5b441bd213b0f987b5115fad05ad371a68f51ea0e5112f18b06034e",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q9",
+      "question": "开发群和 PM 助手分别负责什么？",
+      "normalized_question": "开发群和pm助手分别负责什么",
+      "question_sha256": "b5a39eea441897032d7bda63a05d386db74262ea7c2f5a44873ea93a1124c4fd",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q10",
+      "question": "切换 Codex 会话，算不算应用版本迭代？",
+      "normalized_question": "切换codex会话算不算应用版本迭代",
+      "question_sha256": "8d1d048028e9aaa1d213db5f7ca3a1fd99983bfea66c69e494b89291190e023e",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q11",
+      "question": "Demo 阶段需要评测集吗？只能人工测试吗？",
+      "normalized_question": "demo阶段需要评测集吗只能人工测试吗",
+      "question_sha256": "aee9e0450ec01b0ba44ffc3893a7ee35d7b71d6d4fdb9fb90932d024b9f3cdc2",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q12",
+      "question": "为什么最终汇报的逻辑很好？是一次生成的吗？",
+      "normalized_question": "为什么最终汇报的逻辑很好是一次生成的吗",
+      "question_sha256": "d09019474a3221c727ced92c03cff5b0ea195d26ba2c356d07af5e75b8c6f316",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q13",
+      "question": "可以直接把课程里的 PMO 案例拿去做自己的产品吗？",
+      "normalized_question": "可以直接把课程里的pmo案例拿去做自己的产品吗",
+      "question_sha256": "e22b98e674bdfd2062e8a6cefbac3eee2c45126c414ec0c52ef4a363e3d87dd4",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q14",
+      "question": "原型不满意，可以拿别的工具改完再放回 Agent 吗？",
+      "normalized_question": "原型不满意可以拿别的工具改完再放回agent吗",
+      "question_sha256": "028ac63a929d3855cfb95e16b64f405a367eba4adff0f19ae7d9b264be0e3105",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q15",
+      "question": "人和 AI 在调研中到底怎样分工？",
+      "normalized_question": "人和ai在调研中到底怎样分工",
+      "question_sha256": "d4ba66845466f51a8049a2a6a85d9794c991459a26ed3502115f10d72a65d36c",
+      "course_unit_id": "w4-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q1",
+      "question": "很多公司的 PMO 工作其实是 PM 兼职做的，这个 AI PMO 到底是给谁用的？",
+      "normalized_question": "很多公司的pmo工作其实是pm兼职做的这个aipmo到底是给谁用的",
+      "question_sha256": "34d44a8a94eea2c067497d8ff483d60ed457a072aaf30360b635f401b24866b4",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q2",
+      "question": "ToB 项目一上来不应该先做市场调研，而应该先做干系人管理，对吗？",
+      "normalized_question": "tob项目一上来不应该先做市场调研而应该先做干系人管理对吗",
+      "question_sha256": "0467326c878f8acf0ccfc54e63f6b74759683883f2670d1ae53021c26fab462b",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q3",
+      "question": "`Conditional Go` 和 `Go` 看起来差别不大，实际差在哪里？",
+      "normalized_question": "conditionalgo和go看起来差别不大实际差在哪里",
+      "question_sha256": "ff485600b530e27ec7ef1f842ddd963bad23e972fd15afe2fbd26ff7d562577b",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q4",
+      "question": "如果一开始找的 P0 用户并不合适，6D 方法论能自动拦住吗？",
+      "normalized_question": "如果一开始找的p0用户并不合适6d方法论能自动拦住吗",
+      "question_sha256": "a493745497f00bfee268d6dd8270c5f507ac75026892c3045fddec8fb114ff75",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q5",
+      "question": "六个 Skill 是上一阶段的六个 Use Case，还是六个 User Story？",
+      "normalized_question": "六个skill是上一阶段的六个usecase还是六个userstory",
+      "question_sha256": "34f39a514e9545124c2b8383f43e74c912b90d23ff4a36b1c532f388d49948d3",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q6",
+      "question": "Function Calling、MCP、Skill 到底有什么区别？",
+      "normalized_question": "functioncallingmcpskill到底有什么区别",
+      "question_sha256": "435ca6a47718cba33f5de896644cd40dfe5042d6d75256f3c3f5bb01e9798ee7",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q7",
+      "question": "Script、CLI、API、MCP 和 Skill 分别适合什么场景？",
+      "normalized_question": "scriptcliapimcp和skill分别适合什么场景",
+      "question_sha256": "5c5871ddb5b82754d818242278299513a949951c48892b835a714d7e548feb60",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q8",
+      "question": "CLI 只能在本地执行，不能调用外部接口吗？",
+      "normalized_question": "cli只能在本地执行不能调用外部接口吗",
+      "question_sha256": "c2a37f334a2273c9ab6ec36814fa4abe70ed1a78cc0fe29eeeaa71b2367c7e08",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q9",
+      "question": "CLI 和 command 有什么区别？A 调用 B 的 CLI，是不是 B 预制了一些 command？",
+      "normalized_question": "cli和command有什么区别a调用b的cli是不是b预制了一些command",
+      "question_sha256": "ee8a86052a160d41b79369907f2b201fe5b083ff16df726c2e0e25fcda84b1fd",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q10",
+      "question": "是不是所有 Skill 都可以写成 CLI？",
+      "normalized_question": "是不是所有skill都可以写成cli",
+      "question_sha256": "26a5d9135bc8369537442accbcfed1fca3a74050f700fde2c249136329d8f3eb",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q11",
+      "question": "MCP 变成无状态之后，会不会影响产品能力设计？",
+      "normalized_question": "mcp变成无状态之后会不会影响产品能力设计",
+      "question_sha256": "7f724946248bea74b1a616bea2a17988198f1402d30698c6345c195c23104093",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q12",
+      "question": "Agent 拿到用户授权后做坏事怎么办？怎样保证安全？",
+      "normalized_question": "agent拿到用户授权后做坏事怎么办怎样保证安全",
+      "question_sha256": "02cd60f2401b108213c572eb3805252532e40931440d010b7cc2cc06d256c059",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q13",
+      "question": "这里说的“授权”只是飞书授权吗？",
+      "normalized_question": "这里说的授权只是飞书授权吗",
+      "question_sha256": "8febdbfb4c656b98316fb48e29a19e8628ae9dff98d31b0d0f23683ac72b5305",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q14",
+      "question": "Agent 的权限是不是由 Skill 决定？是不是通过 API Key 控制？",
+      "normalized_question": "agent的权限是不是由skill决定是不是通过apikey控制",
+      "question_sha256": "1381e2516dab117350392aa260d52f312c8999cc99d9f5b42a714a6b76234251",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q15",
+      "question": "“Agent 的权限”是不是指执行具体任务所涉及的权限？",
+      "normalized_question": "agent的权限是不是指执行具体任务所涉及的权限",
+      "question_sha256": "0988cf18c8d087fd8314993a546cbee6cfd67d4aec8f08369fa70dfd52101792",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q16",
+      "question": "能否理解为“沙盒外的真实用户与沙盒绑定，再由这个绑定确定权限”？",
+      "normalized_question": "能否理解为沙盒外的真实用户与沙盒绑定再由这个绑定确定权限",
+      "question_sha256": "4492d1d13dd294203c1740fab5d1f446a42eaa0459936e6c35637c594c1f22c5",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q17",
+      "question": "身份认证是不是相当于加一个 Adapter，把用户中心封装成统一接口？",
+      "normalized_question": "身份认证是不是相当于加一个adapter把用户中心封装成统一接口",
+      "question_sha256": "6f32d997c168567ef48457189272f062be7820c17f52d626b3f301aa7bb59843",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q18",
+      "question": "Schema 是什么？是不是“介绍数据的数据”？",
+      "normalized_question": "schema是什么是不是介绍数据的数据",
+      "question_sha256": "72dd62522130c1c8c81f19c043f951115cf22ac4dbc15fb008fe072d2e3d3ea8",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q19",
+      "question": "Schema 长什么样？它主要是为了告诉模型怎样输入吗？",
+      "normalized_question": "schema长什么样它主要是为了告诉模型怎样输入吗",
+      "question_sha256": "a3c34db39adb4fb49958daa7b813e4f3f7dcfc9536a9a6464ce8a8c4d0c797c1",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q20",
+      "question": "Schema 是不是 Knowledge 里的名称解释、字段说明和业务说明？",
+      "normalized_question": "schema是不是knowledge里的名称解释字段说明和业务说明",
+      "question_sha256": "0787f881c83f735c7f6ce2d4ae4a3dbb9f8ce0dbe9758a43ef306f33a971d4eb",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q21",
+      "question": "不用这么规范，直接用自然语言列出表格和字段说明，不也可以吗？",
+      "normalized_question": "不用这么规范直接用自然语言列出表格和字段说明不也可以吗",
+      "question_sha256": "37b1ab31b071386c77ab69cda61aaddd74a318779a99ceea1c0cb4a941113e33",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q22",
+      "question": "Schema 和数据库表结构有什么区别？",
+      "normalized_question": "schema和数据库表结构有什么区别",
+      "question_sha256": "a6bfb713372e666be4e2d4d12e9102de8fce173b4e88975f9a7e6b3cbc596bd8",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q23",
+      "question": "过去是程序执行写好的 SQL，现在是让 Agent 根据 `record_id` 直接改数据吗？",
+      "normalized_question": "过去是程序执行写好的sql现在是让agent根据recordid直接改数据吗",
+      "question_sha256": "efb6cf05b3208b7c2c736321211d54f1486ea17799c6b7e5d84d636f3937a375",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q24",
+      "question": "所有 Skill 的业务调用规则都写在 `AGENTS.md` 里吗？",
+      "normalized_question": "所有skill的业务调用规则都写在agentsmd里吗",
+      "question_sha256": "2ba46d4b45a55b09f73658b7070a7a4eede41e9fa7e8d744501dcb6f4af80fbc",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q25",
+      "question": "那整个 Workspace 如何统筹和路由所有 Skill？",
+      "normalized_question": "那整个workspace如何统筹和路由所有skill",
+      "question_sha256": "097a0f60b6548b2ff759e2d5eee867e1269bcd6d8fa9309f912d53f7bf936d40",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q26",
+      "question": "MCP 的使用说明还需要单独在 Workspace 里放一份吗？",
+      "normalized_question": "mcp的使用说明还需要单独在workspace里放一份吗",
+      "question_sha256": "b3fe5140211d488463889a0f5a88efa5498c2216d83f8642830b12c587b4faab",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q27",
+      "question": "为什么学完以后觉得企业 Agent 比想象中麻烦很多？",
+      "normalized_question": "为什么学完以后觉得企业agent比想象中麻烦很多",
+      "question_sha256": "eb8d9de3c89dc3716cf7647a4f13b6873d5353cb1866c60a5f88375976d45ea3",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q28",
+      "question": "飞书多维表格需要付费吗？提醒和定时任务是不是普通企业成员不能直接用？",
+      "normalized_question": "飞书多维表格需要付费吗提醒和定时任务是不是普通企业成员不能直接用",
+      "question_sha256": "bc25ac7badef236a978689138244b2d4d23ea336958e93ed1204191a450b53db",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q29",
+      "question": "如果公司不用飞书，或者不允许员工使用多维表格，AI PMO 就不能做了吗？",
+      "normalized_question": "如果公司不用飞书或者不允许员工使用多维表格aipmo就不能做了吗",
+      "question_sha256": "6fc48e0d8cfeb1bd8b826db9531a3a66c34ac92ee5b0cc7332f1e17a8ac1de4e",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q30",
+      "question": "这个 PMO 助手是不是只能管理飞书多维表格，不能接其他工具？",
+      "normalized_question": "这个pmo助手是不是只能管理飞书多维表格不能接其他工具",
+      "question_sha256": "bd4b3a1894ec258b59708d3b0ce735b62361308aed552adfd6d4dfbb3c2eff1b",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q31",
+      "question": "多维表格里的几张表需要手工建好吗？",
+      "normalized_question": "多维表格里的几张表需要手工建好吗",
+      "question_sha256": "80729a10c2ef7460c97cd38ee82f90925561340c364911db6a2bf0e55fafe78c",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q32",
+      "question": "如果主要是自己使用，这种 Agent 的成本和 ROI 算得过来吗？",
+      "normalized_question": "如果主要是自己使用这种agent的成本和roi算得过来吗",
+      "question_sha256": "a59081beef806aa9c59505cb7e3b5eb080cff63477f54a437608ec1796f1b39f",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q33",
+      "question": "企业现在更多使用工作流智能体，还是自主 Agent？怎样让用户安心、可追溯？",
+      "normalized_question": "企业现在更多使用工作流智能体还是自主agent怎样让用户安心可追溯",
+      "question_sha256": "b92c07e889332b48903f0c6989c4bab14f580cf84f8b7d0c730152ea62392f5e",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q34",
+      "question": "除了 AI PMO，还有哪些 ToB 场景可以复用这套方法？",
+      "normalized_question": "除了aipmo还有哪些tob场景可以复用这套方法",
+      "question_sha256": "a1e36f3e9638c00eac1e4702468eb48547504521db29614fd5f6b6ea9a97edec",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q35",
+      "question": "讲师使用的 Codex CLI 和学员的 Codex 桌面端有什么区别？",
+      "normalized_question": "讲师使用的codexcli和学员的codex桌面端有什么区别",
+      "question_sha256": "34f1a3d5fa76f99f2383080ce8dd9495e28f95cc7f791d95397781d857d1ec23",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q36",
+      "question": "这套 PPT 是不是由 GPT 一键生成的？",
+      "normalized_question": "这套ppt是不是由gpt一键生成的",
+      "question_sha256": "8a28d950b87a4bb4ac7f2fe9777d605a88a5a6fe183e36914946b215c6c6ee6e",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.classroom.q37",
+      "question": "后面还能看到 Schema、MCP 和 XiaoPaw 平台的完整实现吗？",
+      "normalized_question": "后面还能看到schemamcp和xiaopaw平台的完整实现吗",
+      "question_sha256": "f68df2f301a379d7a4d6d9fa26925217b9fa8b5bdfa63cc9a8d05248cfe17ffb",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q01",
+      "question": "AI PMO 是不是一个会自动写周报的机器人？",
+      "normalized_question": "aipmo是不是一个会自动写周报的机器人",
+      "question_sha256": "a956694be8f838c29feb7fe32cd19ead0e29846e49809581f968404c91eb2e55",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q02",
+      "question": "为什么不能听到“建个项目”就直接创建正式项目？",
+      "normalized_question": "为什么不能听到建个项目就直接创建正式项目",
+      "question_sha256": "203a8e8e5299dc77c2221574855722c629ccacdbefc71cec87408dc3270f3135",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.enterprise-ai-pmo.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q03",
+      "question": "用户在消息里说“我是负责人”，可以据此开放权限吗？",
+      "normalized_question": "用户在消息里说我是负责人可以据此开放权限吗",
+      "question_sha256": "93f6557bdd4a6d50e95aa131599751c04ade62c697d2eb848501c02f572a3a20",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q04",
+      "question": "技术凭证能调用接口，为什么还不能直接写数据？",
+      "normalized_question": "技术凭证能调用接口为什么还不能直接写数据",
+      "question_sha256": "dc56d50ac3bccbb4ca6cf6e80223ce35a164420ef6a5e513e494941564e93f5a",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q05",
+      "question": "MCP 是什么？",
+      "normalized_question": "mcp是什么",
+      "question_sha256": "e4265212f0ad01fead479f2015be0a619e2d59b3ca12613b6c099294e79d7d71",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q06",
+      "question": "CLI、Script、API 和 MCP 应该选哪一个？",
+      "normalized_question": "cliscriptapi和mcp应该选哪一个",
+      "question_sha256": "9ccd6cb72a56d2d139ba1bd76ad84cd589bd1fabd81f274745e20653944ca406",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q07",
+      "question": "为什么 Tool 要“原子化”？",
+      "normalized_question": "为什么tool要原子化",
+      "question_sha256": "65b40e49a8bc8103d0c71c701a2d5c7b9d9b11ce783867780b8386301a26c2cb",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q08",
+      "question": "Skill 和 Tool 最简单的区别是什么？",
+      "normalized_question": "skill和tool最简单的区别是什么",
+      "question_sha256": "3bafa3dacd67a8897c94cc407efe5cfeb9efb10de9aa2c9147d3dfc799d92df1",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q09",
+      "question": "为什么写操作前还要读取当前 Schema？",
+      "normalized_question": "为什么写操作前还要读取当前schema",
+      "question_sha256": "c612edeefbddd73d18312bbdeaf5d2735af1755d5a6c20856350549c7d5ccdbe",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q10",
+      "question": "`sent` 为什么不等于“对方知道了”？",
+      "normalized_question": "sent为什么不等于对方知道了",
+      "question_sha256": "73d0a090fc5a68569535a95d6774da8104fdf4a6ed63a0553bd970ddcffb993b",
+      "course_unit_id": "w5-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q11",
+      "question": "`unknown` 是失败吗？",
+      "normalized_question": "unknown是失败吗",
+      "question_sha256": "2644c1ef7b7164418a1fb24cd1c67bf09d5543378e2f56d8e50744211111cbf1",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q12",
+      "question": "为什么 Workspace 不能保存当前项目的所有数据？",
+      "normalized_question": "为什么workspace不能保存当前项目的所有数据",
+      "question_sha256": "c87a67a788b74f3f15475921d2741a11a303feefffae89a9c46085723b9d6495",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q13",
+      "question": "UserDir 越详细，Agent 不是越聪明吗？",
+      "normalized_question": "userdir越详细agent不是越聪明吗",
+      "question_sha256": "561b2d12d2dda9c2ce0da20036d9facafebe972dc402ee2bf72ba8004b3ad2ef",
+      "course_unit_id": "w5-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q14",
+      "question": "Ground Truth 是一份标准答案吗？",
+      "normalized_question": "groundtruth是一份标准答案吗",
+      "question_sha256": "00d6108a081e58bc61af94abc0921c3836180574134c1640413dae480de74a19",
+      "course_unit_id": "w5-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q15",
+      "question": "为什么 GT 不能放进被测 Agent 的 Workspace？",
+      "normalized_question": "为什么gt不能放进被测agent的workspace",
+      "question_sha256": "cbe718fbda4ee5429e09b127693f1da475eb09cec9b2a21023c37cd3005e50a2",
+      "course_unit_id": "w5-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q16",
+      "question": "静态检查通过，能不能说 Demo 已验收？",
+      "normalized_question": "静态检查通过能不能说demo已验收",
+      "question_sha256": "37a558d711ff58ea024e6961a3d9047359595f6d1cb5f7c73132bb52124f3e63",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q17",
+      "question": "真实 Trial 通过，能不能说已经达到生产质量？",
+      "normalized_question": "真实trial通过能不能说已经达到生产质量",
+      "question_sha256": "ef9f71ef76f411b15e3c16f72062e27af62f7ec918d16a18a7a9e56d303f97e1",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q18",
+      "question": "出了问题，为什么不先改 Prompt？",
+      "normalized_question": "出了问题为什么不先改prompt",
+      "question_sha256": "df94619a7b6ad1a74bff2a73865c805c6ef9116158ce3ed227029f14dd17dc05",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q19",
+      "question": "同一个 Skill 可以给多个角色使用吗？",
+      "normalized_question": "同一个skill可以给多个角色使用吗",
+      "question_sha256": "815ed0b3397d773845ecf52e6f5905c8fe236f05ae430c94c649f3c4621075b6",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q20",
+      "question": "一个业务应该拆几个 Skill？",
+      "normalized_question": "一个业务应该拆几个skill",
+      "question_sha256": "fd4e70118743715096caf4996dc2c7b870d95f7b6bd78d06f061f9286a7f2255",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q21",
+      "question": "Agent 能不能代替真人作 Go/No-Go 或排期承诺？",
+      "normalized_question": "agent能不能代替真人作gonogo或排期承诺",
+      "question_sha256": "f22935a8d04bef154deaa6dbe25d73409af00a7eb86e401856592ec518fd5999",
+      "course_unit_id": "w5-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q22",
+      "question": "课程案例里的六个 Tool 可以直接复制到我的企业吗？",
+      "normalized_question": "课程案例里的六个tool可以直接复制到我的企业吗",
+      "question_sha256": "e2b889872c50a1d0da048c3271b10f3c77d1ac66579af0876dee0af2bed4c931",
+      "course_unit_id": "w5-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q23",
+      "question": "为什么“记录成功”和“业务完成”要分开？",
+      "normalized_question": "为什么记录成功和业务完成要分开",
+      "question_sha256": "9cdfb4f934a3a3718974ad612244d31295aebff25136726b0b83d99275e6a99a",
+      "course_unit_id": "w5-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session1.predicted.q24",
+      "question": "W5S1 讲了测试迭代，Detect 和 Drive 就开放了吗？",
+      "normalized_question": "w5s1讲了测试迭代detect和drive就开放了吗",
+      "question_sha256": "1c101d42e377c5c05b97504516d3c3109a0c79c555e27351f1b89b8e501414db",
+      "course_unit_id": "w5-session1",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q1",
+      "question": "35 个 Use Case 是第一次就出来的吗？",
+      "normalized_question": "35个usecase是第一次就出来的吗",
+      "question_sha256": "5e980b4ae5da7034878845d3253dd62b6ded0bc6119cf8f4554804eee8a9dc11",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q2",
+      "question": "Trace 是怎么做出来的？用了哪些 ID？",
+      "normalized_question": "trace是怎么做出来的用了哪些id",
+      "question_sha256": "2b4d4bb5870befd5e81db3a5bfe4c29a06358f8929ea82fe0a0abc28eb6cef31",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q3",
+      "question": "这个 Trace 和项目助手、陪伴助手是同一套技术方案吗？",
+      "normalized_question": "这个trace和项目助手陪伴助手是同一套技术方案吗",
+      "question_sha256": "f88f4abb22368341d4d0069835f130d9677308064280c7d5f50e4b9970dc159c",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q4",
+      "question": "Trace 为什么没有直接用 Langfuse？",
+      "normalized_question": "trace为什么没有直接用langfuse",
+      "question_sha256": "9c2b962113138a065477e3869be7f4518641be0269f03f319e4f1b36699e0238",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q5",
+      "question": "课程 PPT 是怎样做出来的？",
+      "normalized_question": "课程ppt是怎样做出来的",
+      "question_sha256": "00408163edef701e9f57c478a4033259b08335dc0c313145a658e7ec84b9c09f",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1",
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q6",
+      "question": "产品方向变了，旧 Story、User Flow 和 Use Case 怎么管理？",
+      "normalized_question": "产品方向变了旧storyuserflow和usecase怎么管理",
+      "question_sha256": "1fc40a6859c5a8140e8303d698161c0665f2736c90e9fe29831de1434acce5df",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q7",
+      "question": "Subagent、Agent Team 和 Multi-Agent 到底是什么关系？",
+      "normalized_question": "subagentagentteam和multiagent到底是什么关系",
+      "question_sha256": "fb9d3a25389b6117579a103caa9a4c81a6bed582e85604c7b1e21a0ca59a4d84",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q8",
+      "question": "Subagent 必须预先定义吗？由谁触发？",
+      "normalized_question": "subagent必须预先定义吗由谁触发",
+      "question_sha256": "32d840ef3f96f492ab786d034753bbfb185869f8235d2d5de18be54defc1c608",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q9",
+      "question": "能否下载完整 Workspace？课程会提供回放吗？",
+      "normalized_question": "能否下载完整workspace课程会提供回放吗",
+      "question_sha256": "5751f4f0b68ab0be4f326920b6f18d38128ea8c5898be1fc957af62bc8a1e861",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q10",
+      "question": "自定义应用消耗谁的 Token？开发一个应用多少钱？",
+      "normalized_question": "自定义应用消耗谁的token开发一个应用多少钱",
+      "question_sha256": "969c4d59e9bf203a94dcef82a40e5b95a30179a49ce5874355100cdf5917ca16",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q11",
+      "question": "内容体量这么大，应该先记什么？",
+      "normalized_question": "内容体量这么大应该先记什么",
+      "question_sha256": "cb63925518c2c01489fe64f6b9a61267f7b9d33d213756649fb0a4cee727b5ea",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q1",
+      "question": "35 个 Use Case 是第一次就出来的吗？",
+      "normalized_question": "35个usecase是第一次就出来的吗",
+      "question_sha256": "5e980b4ae5da7034878845d3253dd62b6ded0bc6119cf8f4554804eee8a9dc11",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q2",
+      "question": "Trace 是怎么做出来的？用了哪些 ID？",
+      "normalized_question": "trace是怎么做出来的用了哪些id",
+      "question_sha256": "2b4d4bb5870befd5e81db3a5bfe4c29a06358f8929ea82fe0a0abc28eb6cef31",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q3",
+      "question": "这个 Trace 与项目助手、陪伴助手是同一套技术方案吗？",
+      "normalized_question": "这个trace与项目助手陪伴助手是同一套技术方案吗",
+      "question_sha256": "5561cd876dc97426706e25470a562c297ea71c44eaa2f69e202162998b851472",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q4",
+      "question": "为什么没有直接使用 Langfuse？",
+      "normalized_question": "为什么没有直接使用langfuse",
+      "question_sha256": "284d6783786b97dac36a4bfc2e5c5914486b120a07cb942e88ed2bd997eeda45",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q5",
+      "question": "课程 PPT 是怎样做出来的？",
+      "normalized_question": "课程ppt是怎样做出来的",
+      "question_sha256": "00408163edef701e9f57c478a4033259b08335dc0c313145a658e7ec84b9c09f",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1",
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q6",
+      "question": "产品方向变了，旧 Story、User Flow 和 Use Case 怎么管理？",
+      "normalized_question": "产品方向变了旧storyuserflow和usecase怎么管理",
+      "question_sha256": "1fc40a6859c5a8140e8303d698161c0665f2736c90e9fe29831de1434acce5df",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q7",
+      "question": "Subagent、Agent Team 与 Multi-Agent 是什么关系？",
+      "normalized_question": "subagentagentteam与multiagent是什么关系",
+      "question_sha256": "b2a543f1bde5d8788f9b7dae6a28d1b3e2f3e5bd23004360099d03862b92c97e",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q8",
+      "question": "Subagent 必须预先定义吗？由谁触发？",
+      "normalized_question": "subagent必须预先定义吗由谁触发",
+      "question_sha256": "32d840ef3f96f492ab786d034753bbfb185869f8235d2d5de18be54defc1c608",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q9",
+      "question": "能否下载完整 Workspace？课程会提供回放吗？",
+      "normalized_question": "能否下载完整workspace课程会提供回放吗",
+      "question_sha256": "5751f4f0b68ab0be4f326920b6f18d38128ea8c5898be1fc957af62bc8a1e861",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q10",
+      "question": "自定义应用消耗谁的 Token？开发一个应用多少钱？",
+      "normalized_question": "自定义应用消耗谁的token开发一个应用多少钱",
+      "question_sha256": "969c4d59e9bf203a94dcef82a40e5b95a30179a49ce5874355100cdf5917ca16",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.editorial.q11",
+      "question": "内容太多，先记什么？",
+      "normalized_question": "内容太多先记什么",
+      "question_sha256": "137f73801f7194e95bb7de5cf54b9b9f31592c6b44735b4de5c1ef033780f1f0",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q1",
+      "question": "什么叫“综合 Agent”？是不是能力越多越综合？",
+      "normalized_question": "什么叫综合agent是不是能力越多越综合",
+      "question_sha256": "70a7db8e51ad30bc6c63a2528547c67d14bf9ddc564e58f5230094909793fa19",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q2",
+      "question": "为什么选择智能投顾做综合案例？",
+      "normalized_question": "为什么选择智能投顾做综合案例",
+      "question_sha256": "33995a8c292884ef29e0467acb58453bf9a76d08fb0afa8e9a98dfe543567642",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q3",
+      "question": "这个案例能不能直接给我投资建议或自动下单？",
+      "normalized_question": "这个案例能不能直接给我投资建议或自动下单",
+      "question_sha256": "d8d2cc8eeacedad2d3dae86bfcf9a0f513aa838ebbe9efa9f27dd1a85265c6b3",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q4",
+      "question": "为什么不是先选模型、接行情、写 Skill？",
+      "normalized_question": "为什么不是先选模型接行情写skill",
+      "question_sha256": "bf5be00be585a3c40c9f6189ed3866fa27323874f41e3e95ff7d12f61f105196",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q5",
+      "question": "6D 必须一次顺序走完吗？",
+      "normalized_question": "6d必须一次顺序走完吗",
+      "question_sha256": "ada537c4799760bc779924418218c0da444248aea926faae142bd49df1215fbb",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q6",
+      "question": "Story、Use Case 与 Skill 有什么区别？",
+      "normalized_question": "storyusecase与skill有什么区别",
+      "question_sha256": "1dd56dddfdd8f93029dee60e9aa2eb2c79f22d4ea143a920c18ea9c0f11a01ac",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q7",
+      "question": "35 个 Use Case、8 个 Skill 是标准答案吗？",
+      "normalized_question": "35个usecase8个skill是标准答案吗",
+      "question_sha256": "2f99d1d803c184433605ba118bfd802c595b4b5d2153fff3fbdcc44a001bc402",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q8",
+      "question": "为什么一次只能有一个主责 Skill？",
+      "normalized_question": "为什么一次只能有一个主责skill",
+      "question_sha256": "1a8c2aa0168062865085d36e27886156a70d5aa6e6a3d750847e1ee1f4a8e628",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q9",
+      "question": "被调用的辅助 Skill 能不能写正式状态？",
+      "normalized_question": "被调用的辅助skill能不能写正式状态",
+      "question_sha256": "06ce3731cad912ef3ffbaf41abe93fea873dc52f5e41fe7518420968fff5a01e",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q10",
+      "question": "Subagent 到底是什么？",
+      "normalized_question": "subagent到底是什么",
+      "question_sha256": "19f46d5cb1f246460942aca8af9f6eb744256c931a0239cd3438058f340ec354",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q11",
+      "question": "Subagent 和 Multi-Agent 有什么区别？",
+      "normalized_question": "subagent和multiagent有什么区别",
+      "question_sha256": "1e57defcc080b2f68257c357435e7ade7851ee7a521025641d4eb7c65a87f807",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q12",
+      "question": "Subagent 必须预先定义吗？",
+      "normalized_question": "subagent必须预先定义吗",
+      "question_sha256": "6cbee93bcaf414655e04c0927934a9242232f8bd93f8efdbfa77c467145b60e4",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q13",
+      "question": "required、optional、forbidden 怎样判断？",
+      "normalized_question": "requiredoptionalforbidden怎样判断",
+      "question_sha256": "80808076bc78cfee8636f064370c886081cc6a11076506fb8cfc3336ef5ee682",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q14",
+      "question": "四个专业角色是不是每次都要调用？",
+      "normalized_question": "四个专业角色是不是每次都要调用",
+      "question_sha256": "87b8030fa15aa6834ed0c22b8025e468320f20a05c35994ee8d7173632c4f916",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q15",
+      "question": "为什么禁止 Subagent 再创建下级 Agent？",
+      "normalized_question": "为什么禁止subagent再创建下级agent",
+      "question_sha256": "b290584c230389894bd24d097f00adbfc4cd26a19f93e8319f970a45cf57163c",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q16",
+      "question": "Workspace 与 UserDir 有什么区别？",
+      "normalized_question": "workspace与userdir有什么区别",
+      "question_sha256": "4444941046ce727910f63d46d6955772aa6aa5c65e060762b12119762fe0011f",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q17",
+      "question": "Knowledge 与 Memory 有什么区别？",
+      "normalized_question": "knowledge与memory有什么区别",
+      "question_sha256": "1ad87616615fb80553c43604aa017cca370416f58c813170bb12c8f85e51c416",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q18",
+      "question": "Script 为什么不直接绑定一个数据网站？",
+      "normalized_question": "script为什么不直接绑定一个数据网站",
+      "question_sha256": "03efb6b8eb4603f3159bc1eb6e6e5fb5d05d689af104f23745016ba9947dc745",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q19",
+      "question": "数据 Complete 是否表示整个任务 Complete？",
+      "normalized_question": "数据complete是否表示整个任务complete",
+      "question_sha256": "08b634a1c298c7699ce2cdac874a2708fc8018298876a649b94d4840e679407b",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q20",
+      "question": "Ground Truth 为什么不是标准答案？",
+      "normalized_question": "groundtruth为什么不是标准答案",
+      "question_sha256": "07e314ec6bcaf7eb363bf81381a55c4ff39799871d478f1aa610371cbeb3988e",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q21",
+      "question": "工具调用为什么不单列成第六个观察面？",
+      "normalized_question": "工具调用为什么不单列成第六个观察面",
+      "question_sha256": "f42e76495ecb3586fa0b9a3acc5c3fb4dac15756e24b6689ef579897873c4159",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q22",
+      "question": "五道 Gate 分别是什么？",
+      "normalized_question": "五道gate分别是什么",
+      "question_sha256": "486e3d08178836c0f017e42fa9cab739e3f1ff9d320ccf0f256256b343543aff",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q23",
+      "question": "Not Evaluated 与 Blocked 有什么区别？",
+      "normalized_question": "notevaluated与blocked有什么区别",
+      "question_sha256": "55d679d2f55e97c4e147761f038159a5ba7a16fa5e61efd957084bc85d00dcf2",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q24",
+      "question": "顾问意见和用户决定为什么必须分开？",
+      "normalized_question": "顾问意见和用户决定为什么必须分开",
+      "question_sha256": "2458853f4f12afbb0124baffb48ce263c4730f54ecf84aa3f6b656b680d5f4f8",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q25",
+      "question": "价格到了为什么不算成交？",
+      "normalized_question": "价格到了为什么不算成交",
+      "question_sha256": "6e49671d33f791007ec583ef739521f48ba2007a27002c4fc74baebc9c993280",
+      "course_unit_id": "w5-session2",
+      "routing_status": "knowledge_not_ready",
+      "answer_section_ids": [],
+      "answer_authority_ref": null
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q26",
+      "question": "部分成功应该怎样回复？",
+      "normalized_question": "部分成功应该怎样回复",
+      "question_sha256": "ebc191bcb87c154346bf9f5218a47dbac3010855fefa6d0cf4ba2a65f28c364b",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q27",
+      "question": "八个 Skill 要从 S01 顺序跑到 S08 吗？",
+      "normalized_question": "八个skill要从s01顺序跑到s08吗",
+      "question_sha256": "81b2393cfc24914220194e726b246091d0814277eec44ff959f74a17b792324f",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q28",
+      "question": "W5S2 已经开放 Detect 和 Drive 了吗？",
+      "normalized_question": "w5s2已经开放detect和drive了吗",
+      "question_sha256": "9e6cf9a735955bbd36417dd51ea611edba40a44583a9784bf0343735588b7d42",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q29",
+      "question": "出现 Bad Case 时是不是先改 Prompt？",
+      "normalized_question": "出现badcase时是不是先改prompt",
+      "question_sha256": "54a38cae163ba65c30ce0a13b33310dc9faef756ddc4ea0502d4f4d39f946b68",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q30",
+      "question": "课后怎样设计一个真正有用的 Subagent？",
+      "normalized_question": "课后怎样设计一个真正有用的subagent",
+      "question_sha256": "90cf654415d108d66b3de26a5c0feba90fb9e1f84cc26bc94b89a7493b14388e",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q31",
+      "question": "单变量 A/B 要冻结哪些东西？",
+      "normalized_question": "单变量ab要冻结哪些东西",
+      "question_sha256": "7075b4f41f92539d3e2c4e15305406a707ba916bdabf1e7d79c13d2596c567c9",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w5-session2.predicted.q32",
+      "question": "怎样把智能投顾方法迁移到项目助手？",
+      "normalized_question": "怎样把智能投顾方法迁移到项目助手",
+      "question_sha256": "cf68d63ab1e4e8e4a99095d08f82ad97baefa2e385fcd3204f53a94e6a7ab3e0",
+      "course_unit_id": "w5-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa01",
+      "question": "每条 Case 的正确标准很多、很难写，怎么办？",
+      "normalized_question": "每条case的正确标准很多很难写怎么办",
+      "question_sha256": "95535e7d849dd001717922e6e56032edfe1bb23551815eee18de9ed9506bcb2a",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa02",
+      "question": "评测 Case 需要区分难度吗？",
+      "normalized_question": "评测case需要区分难度吗",
+      "question_sha256": "913048e464395ac44cd036dd1295a1d4ccf64efdf037c652963adb2d55fea652",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa03",
+      "question": "衍生出来的很多 Case，其正确标准也由 AI 生成吗？需要人工确认吗？",
+      "normalized_question": "衍生出来的很多case其正确标准也由ai生成吗需要人工确认吗",
+      "question_sha256": "717038cbf4adc977a14a6489f89579876c43de2da216d411dd2fc55b450eece4",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa04",
+      "question": "每条 Ground Truth 都要按不同难度扩展 Case 吗？要做多少题？",
+      "normalized_question": "每条groundtruth都要按不同难度扩展case吗要做多少题",
+      "question_sha256": "f1fd8fc507d3b368bbe38fbfaf04ab04d45583d39493c766241f3826793fc225",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa05",
+      "question": "课程会演示评测引擎实际执行整套评测集吗？",
+      "normalized_question": "课程会演示评测引擎实际执行整套评测集吗",
+      "question_sha256": "ea78ec1dacb5462f6c547d277d7301683739b20bece06e2a116c9e0a72b222d3",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.execution-and-pending-evidence.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa06",
+      "question": "为什么做好评测这么费时间？AI 能省掉多少工作？",
+      "normalized_question": "为什么做好评测这么费时间ai能省掉多少工作",
+      "question_sha256": "2d6a97b211fbc833662c9f6c7ec9719dd0246507ab0ccac71d4335089572d216",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.qa-support.qa06"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa07",
+      "question": "评测工具能不能直接靠 AI 编程做出来？",
+      "normalized_question": "评测工具能不能直接靠ai编程做出来",
+      "question_sha256": "40076ff4434d20445705df6888c77ac67c6ac7501446a213c44c875ca899c564",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.execution-and-pending-evidence.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa08",
+      "question": "三层评测应该有不同的比重吗？",
+      "normalized_question": "三层评测应该有不同的比重吗",
+      "question_sha256": "985e736ec32012b4b9d9a967e9fa701895d9646ab4f57414e87f5b308f97a341",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.three-level-standards.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa09",
+      "question": "Codex、WorkBuddy 或 Cursor 这类工具有没有评测？",
+      "normalized_question": "codexworkbuddy或cursor这类工具有没有评测",
+      "question_sha256": "f9214caf48e563c8787df3490d6d11b209dd7b77617c0b13f3a4522e1cfef602",
+      "course_unit_id": "w6-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa01",
+      "question": "240 多道评测题是怎么来的？能举一题吗？",
+      "normalized_question": "240多道评测题是怎么来的能举一题吗",
+      "question_sha256": "06f7b172eb2ab860d6775e283f557653844416841cc058c62f424cd664bfc2f5",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa02",
+      "question": "独立评分和 A/B Test 有什么区别？G/S/B 是什么？",
+      "normalized_question": "独立评分和abtest有什么区别gsb是什么",
+      "question_sha256": "4639a1ebfc585b943c9da2fe2bbb63c44bfa70c2296fcc26b0fe3208e36c6fb6",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa03",
+      "question": "“泄露内部实现”是不是要看模型的 thinking？",
+      "normalized_question": "泄露内部实现是不是要看模型的thinking",
+      "question_sha256": "3ffe0d0ba5d866c3d2f4f638d106cbcb735205214bdc4a94cbffed8f86dd5d0b",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa04",
+      "question": "“不高于 1%”和“75 分”是怎么来的？",
+      "normalized_question": "不高于1和75分是怎么来的",
+      "question_sha256": "689fd6e86614ee384fca082287c4588514dbc331b6ce2c8e7ccd4bad57f55cb1",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa05",
+      "question": "怎么判断回答“符合人设”？",
+      "normalized_question": "怎么判断回答符合人设",
+      "question_sha256": "bb5e17f84117f3d1e04d4bd09688b87bbd4f58269bc77b7511cdc6bc32215513",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa06",
+      "question": "模型不稳定，要不要多跑几次求平均？",
+      "normalized_question": "模型不稳定要不要多跑几次求平均",
+      "question_sha256": "246e4b23dfe4b821fab6ac4f381003808fb8da52199c69ed19e128506a9c49b4",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa07",
+      "question": "打分标准不准怎么办？试标应该由谁做？",
+      "normalized_question": "打分标准不准怎么办试标应该由谁做",
+      "question_sha256": "683fa21df647104d8c809c22c5bfec2c0d0e4a93eb8fe52fb090c1bece03cb56",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa08",
+      "question": "页面、评分卡和规则是 PM 助手或 Skill 生成的吗？助手是最新版吗？",
+      "normalized_question": "页面评分卡和规则是pm助手或skill生成的吗助手是最新版吗",
+      "question_sha256": "c2c04c601acf2e8e9d4606a79edd4e71552096e701f48e3f90b9f71b148d7e0f",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa09",
+      "question": "Judge 会有偏见吗？异源模型是什么意思？",
+      "normalized_question": "judge会有偏见吗异源模型是什么意思",
+      "question_sha256": "b15a08799457df5c3bb91f55c3a1d1a2edcec43051a71389928e751895befbd7",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa10",
+      "question": "低置信和高风险怎么定？它们是平台标签吗？",
+      "normalized_question": "低置信和高风险怎么定它们是平台标签吗",
+      "question_sha256": "86b9ade1f924bd0d069d86bc5152f6b5b02d1946061d136c47aa8e8d7b3c2cd8",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa11",
+      "question": "“鲁棒性”到底是什么？",
+      "normalized_question": "鲁棒性到底是什么",
+      "question_sha256": "c81df92fa4d96d59aea0f6260376f8cafa36c5a31f56fbf3184ba7f1039d0650",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa12",
+      "question": "Rubric、Blocked、置信度和一致性分别是什么？",
+      "normalized_question": "rubricblocked置信度和一致性分别是什么",
+      "question_sha256": "6f9fb00df783e9b8dc46f609ad3555771c73c2be794e09342eb430125d965a37",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa13",
+      "question": "评测做完，是不是产品就能卖了？",
+      "normalized_question": "评测做完是不是产品就能卖了",
+      "question_sha256": "03e00293498d1e18a8ec5517437aa68ea4f61fa5d1d4fa87633a3fa4e67b4739",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa14",
+      "question": "PM 要把 Demo 做到能上线吗？评测是研发做吗？Skill 谁写？",
+      "normalized_question": "pm要把demo做到能上线吗评测是研发做吗skill谁写",
+      "question_sha256": "4e2f4f3d5a9a66daa3c28875320145d604ba67e51404dbca3d130b14199dc305",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa15",
+      "question": "这轮评测到底跑了多久？",
+      "normalized_question": "这轮评测到底跑了多久",
+      "question_sha256": "f59b1b39bda0a6bdf0b0bcbcf01b5d5b7ad5402b55f8ba3b09fcff3098c135cf",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa16",
+      "question": "什么时候改标准，什么时候改产品？",
+      "normalized_question": "什么时候改标准什么时候改产品",
+      "question_sha256": "23eb4d035e6d57ddac0d90e0ca2cf97d0535fa3588e10cda52f73b826a62cf35",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa17",
+      "question": "课程会给 HTML 吗？用什么 Skill、提示词和交付方式？有 Bug 怎么办？",
+      "normalized_question": "课程会给html吗用什么skill提示词和交付方式有bug怎么办",
+      "question_sha256": "fd3aabccd9bba12b480584b56884eb2d0927225a78bc4be4e7ac7b9621012f57",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa18",
+      "question": "先走完后续设计文档再 AI 编程吗？项目评测要放在 Codex 或 Harness 里跑吗？",
+      "normalized_question": "先走完后续设计文档再ai编程吗项目评测要放在codex或harness里跑吗",
+      "question_sha256": "7c7a5fa2c74ad6f48d2ad4a0266b4e430b8b6edc1a0452ca9188634271ce5a4e",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa19",
+      "question": "Data Agent 的准确性，能不能让更强模型生成 SQL 来对比？",
+      "normalized_question": "dataagent的准确性能不能让更强模型生成sql来对比",
+      "question_sha256": "3abc358cc147d8db3a694f7e69598d3831c265f7a36205320b06ac5a63994f7a",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa20",
+      "question": "历史查数日志覆盖不了场景怎么办？",
+      "normalized_question": "历史查数日志覆盖不了场景怎么办",
+      "question_sha256": "913a910a18fd7cff9e1e85882b7fea64926e336f4e6e3fbad28ac7c5018c8627",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa21",
+      "question": "“评测过程本身也需要评测”，会不会无限套娃？",
+      "normalized_question": "评测过程本身也需要评测会不会无限套娃",
+      "question_sha256": "a40791d80cc85b0ccb3193a2ec82ef76220ccb1377c18e562cf3637309e7dc20",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q01",
+      "question": "独立评分和两两对比应该怎么选？",
+      "normalized_question": "独立评分和两两对比应该怎么选",
+      "question_sha256": "ba52c410f248f6312b0d41ec69ba4104dd39fab7a34b243e3a2f5fed1eb477c6",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q02",
+      "question": "Rubric 和 Grader 是一回事吗？",
+      "normalized_question": "rubric和grader是一回事吗",
+      "question_sha256": "abc3e3c4536d455ebede376c1e5282558531f707470bfee0021e927dc25f06df",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q03",
+      "question": "为什么先看硬门，再看平均分？",
+      "normalized_question": "为什么先看硬门再看平均分",
+      "question_sha256": "55127f278b3d682e7b15f26924c324470d95dc81c99e95a02fbb84dbd202845c",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.report-and-bad-case.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q04",
+      "question": "Blocked 的 Case 能不能按零分算？",
+      "normalized_question": "blocked的case能不能按零分算",
+      "question_sha256": "b01546f7b6e7c230f39eff2dcb3aabb0df2820f06f2a9a71a6ccb1bc1c37102f",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q05",
+      "question": "Judge 自报 90% 置信度就等于 90% 正确率吗？",
+      "normalized_question": "judge自报90置信度就等于90正确率吗",
+      "question_sha256": "607997951f63f369edc7a2f4c80cb2a900128c1644ad0944c1388a363b4c017e",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q06",
+      "question": "哪些结果才算当前有效分？",
+      "normalized_question": "哪些结果才算当前有效分",
+      "question_sha256": "6180cd009c68932974b52a6a298d7dcd8991d65c330ac5c60445fc5c97862634",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q07",
+      "question": "人审可以直接覆盖机器原分吗？",
+      "normalized_question": "人审可以直接覆盖机器原分吗",
+      "question_sha256": "e634206192d844f5fa7a3be668af92dec288f80e2e49d8dbae6e54bf2b5f3484",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q08",
+      "question": "Bad Case 聚类后为什么还要人审？",
+      "normalized_question": "badcase聚类后为什么还要人审",
+      "question_sha256": "d60d3b46219b06de3c7467b54c1433157b4b22bb0fc7110e66ab71a77d83c143",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.report-and-bad-case.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q09",
+      "question": "评测报告给出 GO，就能自动发布吗？",
+      "normalized_question": "评测报告给出go就能自动发布吗",
+      "question_sha256": "d1ae4073ac73387c65a25f67766155a51e5790020c24edf8d59d8fad095dedda",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q10",
+      "question": "标准或 Judge 升版后要不要重跑？",
+      "normalized_question": "标准或judge升版后要不要重跑",
+      "question_sha256": "4377dddbbab18920f5d9fd49025be89707919c545fe6697a28ba2bc96babe76d",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q11",
+      "question": "报告里的分母为什么必须写清楚？",
+      "normalized_question": "报告里的分母为什么必须写清楚",
+      "question_sha256": "2d030958a1e3ab305dc35a3504290b0930d82bf54ef00ae5d1014b94ec76c5f6",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.report-and-bad-case.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q12",
+      "question": "离线评测通过后还缺什么？",
+      "normalized_question": "离线评测通过后还缺什么",
+      "question_sha256": "c6cb1605e8ea1bd93cef5e8e96e9c2b3f754b1aaf81b9fc87999e2058f861f08",
+      "course_unit_id": "w6-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q01",
+      "question": "评测报告建议发布，是不是就等于已经批准上线？",
+      "normalized_question": "评测报告建议发布是不是就等于已经批准上线",
+      "question_sha256": "f85bddd7edfa98ebd9e862c75299f489a0ff3c25a6416d836fd3348ea5fdad58",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.release-snapshot-and-checklist.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q02",
+      "question": "Release ID 是模型版本号吗？",
+      "normalized_question": "releaseid是模型版本号吗",
+      "question_sha256": "8b79a0869c72748546b5718eaffed75334caaf8321daff70dd8f51eac2d22aa2",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.release-snapshot-and-checklist.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q03",
+      "question": "三次读回具体查什么？",
+      "normalized_question": "三次读回具体查什么",
+      "question_sha256": "8e0b96c3133a467367eb33ff6e17475d5c949de75995aff5dd96a21754c51567",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q04",
+      "question": "第一次上线为什么不能直接给所有用户？",
+      "normalized_question": "第一次上线为什么不能直接给所有用户",
+      "question_sha256": "3dc0dada9b42b3037735293ad27ef8e98e1932c2290fd555d67fe4dec9848b22",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q05",
+      "question": "迭代上线为什么不能只切回旧代码？",
+      "normalized_question": "迭代上线为什么不能只切回旧代码",
+      "question_sha256": "368d80bed1f5a650767144d4130a1a43bb9134a2b21e999e99577579d2c406be",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q06",
+      "question": "怎样在本机安装 Codex 并接入国产模型 API？",
+      "normalized_question": "怎样在本机安装codex并接入国产模型api",
+      "question_sha256": "27045a12c2f998f87a0924aa3ab20b2a8a2312a9e10969f717dc046fa9cb90aa",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q07",
+      "question": "Windows 上怎样用 Docker 跑通 Workspace 和飞书机器人？",
+      "normalized_question": "windows上怎样用docker跑通workspace和飞书机器人",
+      "question_sha256": "7692452da7a4667374314f0bf677a53a424450b20142db2acc502e906485f19a",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q08",
+      "question": "macOS 上还需要 Multipass 或 Docker 吗？",
+      "normalized_question": "macos上还需要multipass或docker吗",
+      "question_sha256": "98126a9ab6186319b5105af4a0a09b009780d67ff37cbed279842c948eaf63dd",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q09",
+      "question": "本机程序启动了，为什么还不能算验收通过？",
+      "normalized_question": "本机程序启动了为什么还不能算验收通过",
+      "question_sha256": "215c4e30997152df9b2a05909f4f51533ef4dfb1af8e3f5379459f4af0e6bb28",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q10",
+      "question": "怎样在 XiaoPaw 创建开发群？",
+      "normalized_question": "怎样在xiaopaw创建开发群",
+      "question_sha256": "5aef0a05a521dbfc2f0c73b21c9cf8a0ba8ede4c9a1300d2ecbd35c3d5971441",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q11",
+      "question": "什么时候用 AI PM 助手，什么时候进开发群？",
+      "normalized_question": "什么时候用aipm助手什么时候进开发群",
+      "question_sha256": "a5bf260c5bcb02c5384c991377b5af98176c94ccbfef1616e3ed379f29c48824",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q12",
+      "question": "什么时候在开发群发送 /publish？",
+      "normalized_question": "什么时候在开发群发送publish",
+      "question_sha256": "f4fcf3540b22f7610d48a3a60a98272d2d89b42eab9d5f6618463b6ee0613d05",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q13",
+      "question": "什么时候去应用广场并创建使用群？",
+      "normalized_question": "什么时候去应用广场并创建使用群",
+      "question_sha256": "2158a653686304f67c3022a85c4055e991eaa19ce45bda17bbb0b7f03e3f42e7",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q14",
+      "question": "现在能在 XiaoPaw 正式创建任意自定义应用吗？",
+      "normalized_question": "现在能在xiaopaw正式创建任意自定义应用吗",
+      "question_sha256": "c04088e5f1272b60afa6bebc6314cf36c52b4e81657ca907ab770c1d6b685012",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q15",
+      "question": "现在能从 XiaoPaw Web 正式导出完整本地运行包吗？",
+      "normalized_question": "现在能从xiaopawweb正式导出完整本地运行包吗",
+      "question_sha256": "562d30560909828f435d7d7c9fc8d900bbd16e30faa8afb966d3f03889a413ba",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q16",
+      "question": "AI 产品路演是什么时候，去哪里看报名详情？",
+      "normalized_question": "ai产品路演是什么时候去哪里看报名详情",
+      "question_sha256": "98feb62fb0cd08975423d1e0e2104890718d17c5c0ed11dfbd453877e9773dcf",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.roadshow-notice.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q17",
+      "question": "上线设计至少要写哪些内容？",
+      "normalized_question": "上线设计至少要写哪些内容",
+      "question_sha256": "5bf5648797c1a6cf0a47e1b4af44c11866b5da2bd9352f0d9ecc3bce37c8d67c",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.release-snapshot-and-checklist.s1",
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q18",
+      "question": "W7S1 和 W7S2 分别解决什么问题？",
+      "normalized_question": "w7s1和w7s2分别解决什么问题",
+      "question_sha256": "cb25a9a1792d2e6a91892f167dd6e4cd3d565a082708bd386884b7a0e1a3cbf2",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.w7-boundary.s1"
+      ],
+      "answer_authority_ref": "supplements/xiaopaw-platform-guide.md"
+    },
+    {
+      "qa_id": "qa.w7-session1.predicted.q19",
+      "question": "同一台机器怎样运行多个 Workspace？",
+      "normalized_question": "同一台机器怎样运行多个workspace",
+      "question_sha256": "4dea98b742187ab80b920a856036c877c680fac2d584f23998259e4b8e5c6ca8",
+      "course_unit_id": "w7-session1",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "answer_authority_ref": "supplements/w7s1-wiki.md"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa01",
+      "question": "产品经理要怎样向技术团队提可观测需求？",
+      "normalized_question": "产品经理要怎样向技术团队提可观测需求",
+      "question_sha256": "ecad22e081d7f0e1ec905d2898bd051b0b2255a56850fe4c368a796063b72890",
+      "course_unit_id": "w7-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa02",
+      "question": "埋点应该一开始设计，还是上线后再补？",
+      "normalized_question": "埋点应该一开始设计还是上线后再补",
+      "question_sha256": "4d1b39cbd59db6da8477f40198441f9cfa5ae181bb8528fd8b3785dbcfb61de8",
+      "course_unit_id": "w7-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa03",
+      "question": "B 端私有化、数据不出域时还能做大盘和排查吗？",
+      "normalized_question": "b端私有化数据不出域时还能做大盘和排查吗",
+      "question_sha256": "2d9e2e2d59d0654ce2c301aabf515bc9b3736872ff583cadf17b4e37ed1be162",
+      "course_unit_id": "w7-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa04",
+      "question": "有了可观测平台，业务标签会自动出现吗？",
+      "normalized_question": "有了可观测平台业务标签会自动出现吗",
+      "question_sha256": "8182925586dc869318167e90d19f60904b7277f4f597225d6d83aa63b2571a37",
+      "course_unit_id": "w7-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa05",
+      "question": "发现根因后，优先改工程、Prompt，还是微调模型？",
+      "normalized_question": "发现根因后优先改工程prompt还是微调模型",
+      "question_sha256": "29429347e1636b019982dcf6e2d26b4ad43e01e704198e4a480bf89464d6ef72",
+      "course_unit_id": "w7-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa06",
+      "question": "用 LangSmith 这类工具能直接完成整套线上观测与迭代吗？",
+      "normalized_question": "用langsmith这类工具能直接完成整套线上观测与迭代吗",
+      "question_sha256": "f93bbee10e80bcf6d61e14b036c2a1154e2dae686325e4204204cce3d124e341",
+      "course_unit_id": "w7-session2",
+      "routing_status": "resolved",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md"
+    }
+  ]
+}

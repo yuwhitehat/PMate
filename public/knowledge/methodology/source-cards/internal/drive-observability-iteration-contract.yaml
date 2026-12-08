@@ -1,0 +1,13 @@
+source_id: src.internal.drive-observability-iteration-contract-v1
+title: Agent 线上观测、Bad Case 与证据化迭代稳定合同
+creator: AIPM methodology maintainers
+source_kind: internal_practice
+canonical_url: null
+local_original_ref: internal.drive-observability-iteration-contract-v1
+evidence_level: L4
+language: zh
+publication_or_version: v1
+license_or_usage: internal_only
+adopted_by_methods: [6d.drive.6_3, 6d.drive.6_4, 6d.drive.6_5, 6d.drive.6_6]
+notes: Defines two-layer observability, task state aggregation, sampling and Bad Case admission, testable root-cause hypotheses, three-part validation, and human-controlled iteration decisions.
+last_verified_at: 2026-08-20

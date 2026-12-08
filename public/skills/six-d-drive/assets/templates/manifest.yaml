@@ -1,0 +1,11 @@
+schema_version: aipm.skill-templates/v18
+owner_skill: six-d-drive
+templates:
+  - {id: agent-observability-plan, path: assets/templates/agent-observability-plan.md.tpl, format: markdown, purpose: online_observability_evidence_map_state_and_metric_contract, canonical_owner: six-d-drive, report_output: true}
+  - {id: agent-bad-case-evidence, path: assets/templates/agent-bad-case-evidence.md.tpl, format: markdown, purpose: candidate_review_state_and_bad_case_admission_record, canonical_owner: six-d-drive, report_output: true}
+  - {id: agent-iteration-proposal, path: assets/templates/agent-iteration-proposal.md.tpl, format: markdown, purpose: testable_root_cause_change_and_three_part_validation_proposal, canonical_owner: six-d-drive, report_output: true}
+  - {id: agent-change-package, path: assets/templates/agent-change-package.md.tpl, format: markdown, purpose: evidence_bound_pre_release_change_package_and_human_decision, canonical_owner: six-d-drive, report_output: true}
+  - {id: agent-release-checklist-markdown, path: assets/templates/agent-release-checklist.md.tpl, format: markdown, purpose: release_identity_evidence_approval_control_and_readback_checklist, canonical_owner: six-d-drive, report_output: true}
+  - {id: agent-release-checklist-html, path: assets/templates/agent-release-checklist.html.tpl, format: html, purpose: standalone_projection_of_release_checklist, canonical_owner: six-d-drive, report_output: false, canonical_source: agent-release-checklist-markdown, requires_current_html_consent: true}
+  - {id: agent-rollout-design-markdown, path: assets/templates/agent-rollout-design.md.tpl, format: markdown, purpose: first_release_gray_rollout_readback_rollback_and_compensation_design, canonical_owner: six-d-drive, report_output: true}
+  - {id: agent-rollout-design-html, path: assets/templates/agent-rollout-design.html.tpl, format: html, purpose: standalone_projection_of_rollout_design, canonical_owner: six-d-drive, report_output: false, canonical_source: agent-rollout-design-markdown, requires_current_html_consent: true}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶推进法 设计（产品设计）"
+  short_description: "把已确认的最小产品范围设计成可实现、可验证的 AI 产品规格"
+  default_prompt: "用 $six-d-design 设计可实现、可测试的 AI 产品行为。"

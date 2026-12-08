@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶推进法 上线（安全上线）"
+  short_description: "固定发布身份，设计首发灰度、三次读回、停止回退与补救"
+  default_prompt: "用 $six-d-drive 形成可审核的 Agent 上线清单或上线设计；建议不等于批准，不执行部署或放量。"

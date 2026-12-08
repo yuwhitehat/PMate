@@ -1,0 +1,22 @@
+{
+  "schema_version": "aipm.knowledge.schema/v1",
+  "id": "course-qa-record",
+  "required": [
+    "qa_id",
+    "course_unit_id",
+    "qa_type",
+    "question",
+    "answer_section_ids",
+    "answer_authority_ref",
+    "source_question_id",
+    "derived_from_qa_id",
+    "is_verbatim_question",
+    "editorial_changes",
+    "course_unit_version",
+    "applicability_notes",
+    "routing_basis",
+    "routing_score",
+    "routing_heading",
+    "routing_status"
+  ]
+}

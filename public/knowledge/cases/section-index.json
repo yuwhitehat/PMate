@@ -1,0 +1,11 @@
+{
+  "schema_version": "aipm.knowledge.case-section-index/v1",
+  "domain_id": "cases",
+  "retrieval_contract": {"min_sections": 1, "max_sections": 3, "max_assets_per_turn": 2},
+  "routes": [
+    {"case_id": "case.w4s1.unique-ta", "topic_id": "case.unique-ta.memory-and-eval", "sections": [{"section_id": "case.w4s1.unique-ta.overview", "path": "w4s1-unique-ta/case-card.md", "anchor": "case.w4s1.unique-ta.overview"}, {"section_id": "case.w4s1.unique-ta.evidence", "path": "w4s1-unique-ta/artifacts/evidence-summary.md", "anchor": "case.w4s1.unique-ta.evidence"}]},
+    {"case_id": "case.w4s2.research-expert", "topic_id": "case.research-expert.workflow", "sections": [{"section_id": "case.w4s2.research-expert.overview", "path": "w4s2-research-expert/case-card.md", "anchor": "case.w4s2.research-expert.overview"}, {"section_id": "case.w4s2.research-expert.evidence", "path": "w4s2-research-expert/artifacts/evidence-summary.md", "anchor": "case.w4s2.research-expert.evidence"}]},
+    {"case_id": "case.w5s1.ai-pmo", "topic_id": "case.ai-pmo.enterprise-delivery", "sections": [{"section_id": "case.w5s1.ai-pmo.overview", "path": "w5s1-ai-pmo/case-card.md", "anchor": "case.w5s1.ai-pmo.overview"}, {"section_id": "case.w5s1.ai-pmo.evidence", "path": "w5s1-ai-pmo/artifacts/evidence-summary.md", "anchor": "case.w5s1.ai-pmo.evidence"}]},
+    {"case_id": "case.w5s2.smart-advisor", "topic_id": "case.smart-advisor.high-risk-agent", "sections": [{"section_id": "case.w5s2.smart-advisor.overview", "path": "w5s2-smart-advisor/case-card.md", "anchor": "case.w5s2.smart-advisor.overview"}, {"section_id": "case.w5s2.smart-advisor.evidence", "path": "w5s2-smart-advisor/artifacts/evidence-summary.md", "anchor": "case.w5s2.smart-advisor.evidence"}]}
+  ]
+}

@@ -1,0 +1,13 @@
+source_id: src.internal.detect-execution-contract-v1
+title: Detect 标准、数据集与执行证据边界
+creator: AIPM methodology maintainers
+source_kind: internal_practice
+canonical_url: null
+local_original_ref: internal.detect-execution-contract-v1
+evidence_level: L4
+language: zh
+publication_or_version: v1
+license_or_usage: internal_only
+adopted_by_methods: [6d.detect.5_1, 6d.detect.5_2, 6d.detect.5_3]
+notes: Defines stable standards, dataset-case-GT snapshots, execution engines and unscored evidence semantics.
+last_verified_at: 2026-08-13

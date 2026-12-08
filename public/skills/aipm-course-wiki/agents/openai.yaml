@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIPM 课程导航"
+  short_description: "定位已发布课程单元、主题、小节与可复查权威来源入口"
+  default_prompt: "用 $aipm-course-wiki 找到与问题相关的已发布 AIPM 课程小节。"

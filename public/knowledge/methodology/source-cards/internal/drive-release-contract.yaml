@@ -1,0 +1,13 @@
+source_id: src.internal.drive-release-contract-v1
+title: Agent 发布身份、灰度与回退稳定合同
+creator: AIPM methodology maintainers
+source_kind: internal_practice
+canonical_url: null
+local_original_ref: internal.drive-release-contract-v1
+evidence_level: L4
+language: zh
+publication_or_version: v1
+license_or_usage: internal_only
+adopted_by_methods: [6d.drive.6_1, 6d.drive.6_2]
+notes: Defines immutable release identity, approval scope, real-environment readback, stable cohort rollout, state compatibility, rollback and compensation boundaries.
+last_verified_at: 2026-08-16

@@ -1,0 +1,112 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w2-session2
+title: Define：把机会收敛成可交付的 P0 产品合同
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w2s2
+  source_sha256: 9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed
+  runtime_sha256: 9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 9
+  resolved: 1
+  knowledge_not_ready: 8
+projection_patches: []
+topics:
+- topic_id: p0-jtbd-dmu
+  keywords:
+  - P0
+  - JTBD
+  - DMU
+  - 输入回执
+  method_refs:
+  - 6d.define.2_1
+  - 6d.define.2_2
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w2-session2.p0-jtbd-dmu.s1
+  - section:course.w2-session2.p0-jtbd-dmu.s2
+  - section:course.w2-session2.p0-jtbd-dmu.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 45
+- topic_id: story-map-and-mvp
+  keywords:
+  - Story Map
+  - MVP
+  - 范围
+  - 边界
+  method_refs:
+  - 6d.define.2_2
+  - 6d.design.3_1
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w2-session2.story-map-and-mvp.s1
+  - section:course.w2-session2.story-map-and-mvp.s2
+  - section:course.w2-session2.story-map-and-mvp.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 93
+- topic_id: success-and-decision-package
+  keywords:
+  - 成功标准
+  - 决策包
+  - 安全
+  - 对齐
+  method_refs:
+  - 6d.define.2_3
+  - 6d.define.2_4
+  - 6d.define.2_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w2-session2.success-and-decision-package.s1
+  - section:course.w2-session2.success-and-decision-package.s2
+  - section:course.w2-session2.success-and-decision-package.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 32
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

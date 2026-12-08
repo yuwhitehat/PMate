@@ -1,0 +1,246 @@
+{
+  "schema_version": "aipm.knowledge.section-index/v1",
+  "domain_id": "methodology",
+  "retrieval_contract": {
+    "min_sections": 1,
+    "max_sections": 3
+  },
+  "section_suffixes": [
+    "overview",
+    "workflow",
+    "gate"
+  ],
+  "routes": [
+    {
+      "method_id": "6d.discover.1_1",
+      "path": "methods/6d/discover/6d.discover.1_1.md",
+      "topics": [
+        "opportunity.discovery"
+      ]
+    },
+    {
+      "method_id": "6d.discover.1_2",
+      "path": "methods/6d/discover/6d.discover.1_2.md",
+      "topics": [
+        "opportunity.discovery"
+      ]
+    },
+    {
+      "method_id": "6d.discover.1_3",
+      "path": "methods/6d/discover/6d.discover.1_3.md",
+      "topics": [
+        "opportunity.discovery"
+      ]
+    },
+    {
+      "method_id": "6d.discover.1_4",
+      "path": "methods/6d/discover/6d.discover.1_4.md",
+      "topics": [
+        "ai.suitability"
+      ]
+    },
+    {
+      "method_id": "6d.discover.1_5",
+      "path": "methods/6d/discover/6d.discover.1_5.md",
+      "topics": [
+        "opportunity.discovery"
+      ]
+    },
+    {
+      "method_id": "6d.define.2_1",
+      "path": "methods/6d/define/6d.define.2_1.md",
+      "topics": [
+        "scope.commitment"
+      ]
+    },
+    {
+      "method_id": "6d.define.2_2",
+      "path": "methods/6d/define/6d.define.2_2.md",
+      "topics": [
+        "scope.commitment"
+      ]
+    },
+    {
+      "method_id": "6d.define.2_3",
+      "path": "methods/6d/define/6d.define.2_3.md",
+      "topics": [
+        "success.and.alignment"
+      ]
+    },
+    {
+      "method_id": "6d.define.2_4",
+      "path": "methods/6d/define/6d.define.2_4.md",
+      "topics": [
+        "scope.commitment"
+      ]
+    },
+    {
+      "method_id": "6d.define.2_5",
+      "path": "methods/6d/define/6d.define.2_5.md",
+      "topics": [
+        "success.and.alignment"
+      ]
+    },
+    {
+      "method_id": "6d.design.3_1",
+      "path": "methods/6d/design/6d.design.3_1.md",
+      "topics": [
+        "product.behavior"
+      ]
+    },
+    {
+      "method_id": "6d.design.3_2",
+      "path": "methods/6d/design/6d.design.3_2.md",
+      "topics": [
+        "agent.product"
+      ]
+    },
+    {
+      "method_id": "6d.design.3_3",
+      "path": "methods/6d/design/6d.design.3_3.md",
+      "topics": [
+        "product.behavior"
+      ]
+    },
+    {
+      "method_id": "6d.design.3_4",
+      "path": "methods/6d/design/6d.design.3_4.md",
+      "topics": [
+        "product.behavior"
+      ]
+    },
+    {
+      "method_id": "6d.design.3_5",
+      "path": "methods/6d/design/6d.design.3_5.md",
+      "topics": [
+        "success.and.alignment"
+      ]
+    },
+    {
+      "method_id": "6d.design.3_6",
+      "path": "methods/6d/design/6d.design.3_6.md",
+      "topics": [
+        "agent.product"
+      ]
+    },
+    {
+      "method_id": "6d.design.3_7",
+      "path": "methods/6d/design/6d.design.3_7.md",
+      "topics": [
+        "agent.product"
+      ]
+    },
+    {
+      "method_id": "6d.demo.4_1",
+      "path": "methods/6d/demo/6d.demo.4_1.md",
+      "topics": [
+        "demo.evidence"
+      ]
+    },
+    {
+      "method_id": "6d.demo.4_2",
+      "path": "methods/6d/demo/6d.demo.4_2.md",
+      "topics": [
+        "demo.evidence"
+      ]
+    },
+    {
+      "method_id": "6d.demo.4_3",
+      "path": "methods/6d/demo/6d.demo.4_3.md",
+      "topics": [
+        "workspace.build"
+      ]
+    },
+    {
+      "method_id": "6d.demo.4_4",
+      "path": "methods/6d/demo/6d.demo.4_4.md",
+      "topics": [
+        "demo.evidence"
+      ]
+    },
+    {
+      "method_id": "6d.demo.4_5",
+      "path": "methods/6d/demo/6d.demo.4_5.md",
+      "topics": [
+        "workspace.build"
+      ]
+    },
+    {
+      "method_id": "6d.detect.5_1",
+      "path": "methods/6d/detect/6d.detect.5_1.md",
+      "topics": [
+        "detect.execution"
+      ]
+    },
+    {
+      "method_id": "6d.detect.5_2",
+      "path": "methods/6d/detect/6d.detect.5_2.md",
+      "topics": [
+        "detect.execution"
+      ]
+    },
+    {
+      "method_id": "6d.detect.5_3",
+      "path": "methods/6d/detect/6d.detect.5_3.md",
+      "topics": [
+        "detect.execution"
+      ]
+    },
+    {
+      "method_id": "6d.detect.5_4",
+      "path": "methods/6d/detect/6d.detect.5_4.md",
+      "topics": [
+        "detect.scoring-summary"
+      ]
+    },
+    {
+      "method_id": "6d.detect.5_5",
+      "path": "methods/6d/detect/6d.detect.5_5.md",
+      "topics": [
+        "detect.scoring-summary"
+      ]
+    },
+    {
+      "method_id": "6d.drive.6_1",
+      "path": "methods/6d/drive/6d.drive.6_1.md",
+      "topics": [
+        "drive.release-checklist"
+      ]
+    },
+    {
+      "method_id": "6d.drive.6_2",
+      "path": "methods/6d/drive/6d.drive.6_2.md",
+      "topics": [
+        "drive.rollout-recovery"
+      ]
+    },
+    {
+      "method_id": "6d.drive.6_3",
+      "path": "methods/6d/drive/6d.drive.6_3.md",
+      "topics": [
+        "drive.observability-evidence"
+      ]
+    },
+    {
+      "method_id": "6d.drive.6_4",
+      "path": "methods/6d/drive/6d.drive.6_4.md",
+      "topics": [
+        "drive.bad-case-admission"
+      ]
+    },
+    {
+      "method_id": "6d.drive.6_5",
+      "path": "methods/6d/drive/6d.drive.6_5.md",
+      "topics": [
+        "drive.root-cause-validation"
+      ]
+    },
+    {
+      "method_id": "6d.drive.6_6",
+      "path": "methods/6d/drive/6d.drive.6_6.md",
+      "topics": [
+        "drive.iteration-decision"
+      ]
+    }
+  ]
+}

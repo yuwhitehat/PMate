@@ -1,0 +1,38 @@
+schema_version: aipm.knowledge.case/v1
+case_id: case.w5s1.ai-pmo
+title: AI PMO
+status: published
+intent_gate: case_lookup
+not_user_fact_notice: true
+covered_stages: [discover, define, design, demo]
+method_refs: [6d.define.2_2, 6d.design.3_3, 6d.design.3_6, 6d.demo.4_1, 6d.demo.4_3, 6d.demo.4_4]
+canonical_assets:
+  - {asset_id: ai-pmo.card, role: sanitized_case_card, path: case-card.md, section_refs: [case.w5s1.ai-pmo.overview]}
+  - {asset_id: ai-pmo.evidence, role: bounded_evidence_summary, path: artifacts/evidence-summary.md, section_refs: [case.w5s1.ai-pmo.evidence]}
+topics: [case.ai-pmo.enterprise-delivery]
+data_classification: sanitized
+retrieval:
+  intent_gate: case_lookup
+  default_load: summary_only
+  min_sections: 1
+  max_sections: 3
+  max_assets_per_turn: 2
+  historical_fallback: forbidden
+  production_source_fallback: forbidden
+  broken_ref_or_hash_conflict: knowledge_not_ready
+evidence:
+  version: s38-v2.1-and-workspace-v0.3
+  workspace_version: v0.3
+  environment: local_static_candidate
+  observed_at: 2026-08-02
+  evidence_level: static_candidate_validation
+  static_eval_count: 81
+  runtime_script_count: 0
+  verified_claims: [s38_v2_1_current_document_index_exists, workspace_v0_3_static_candidate_checks_passed, seven_skills_and_six_tool_contracts_are_indexed]
+  not_proven: [workspace_end_to_end_trial, real_mcp_write_readback, test_acceptance, prod_acceptance, demo_ready]
+exclusions: [workspace_source_tree, static_eval_answers, gt_answers, oracle_answers, fixture_answers, production_records, prior_workspace_versions, course_materials]
+governance:
+  owner: course-product-owner
+  projection_policy: sanitized_teaching_summary
+  source_refs: [cold.cases.index-v1, cold.case.ai-pmo.current-index-s38-v2.1, cold.case.ai-pmo.workspace-readme-v0.3, cold.case.ai-pmo.validation-v0.3]
+  last_verified_at: 2026-08-10

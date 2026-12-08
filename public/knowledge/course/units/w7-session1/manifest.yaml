@@ -1,0 +1,289 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w7-session1
+title: Drive：Agent 安全上线与 Workspace 跨平台运行
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/illustrated-blog.md
+  role: illustrated_blog
+  source_id: course_owner_w7s1_illustrated_blog_v2
+  source_sha256: 7d857414a2ff2fae1581e17762747749bca306e128ad15c06df333e7d247f0de
+  runtime_sha256: b8cce7c1e44d5ccc3b85be2a7a2cf80947dab0d895b5de32cd2bc293f39c66a1
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+    internal_runtime_paths_rewritten: 1
+    host_paths_rewritten: 3
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w7s1_script_v3
+  source_sha256: ff931e8a6179c99971e174de6e7556c207db039ceeead4677c4002a25bc79ee9
+  runtime_sha256: ff931e8a6179c99971e174de6e7556c207db039ceeead4677c4002a25bc79ee9
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+- path: supplements/w7s1-wiki.md
+  role: course_wiki
+  source_id: course_owner_w7s1_wiki
+  source_sha256: 0d6a3b73209a6f054485c2fd3abf21cb26914102e1631804caae59457957354f
+  runtime_sha256: 0d6a3b73209a6f054485c2fd3abf21cb26914102e1631804caae59457957354f
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+- path: supplements/macos-native-workspace-feishu-bot.md
+  role: macos_native_tutorial
+  source_id: course_owner_w7s1_macos_native_v2
+  source_sha256: b9f981d575865974a7a342bc9cea209746a9a39f9a96cda26e0b8e5038002c17
+  runtime_sha256: 29a9ce908d5e0aed4506429388120b5f616364bf3e1a558f8440f7509a98e504
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+    internal_runtime_paths_rewritten: 1
+    credential_assignments_rewritten: 1
+    host_paths_rewritten: 3
+- path: supplements/windows-docker-workspace-feishu-bot.md
+  role: windows_docker_tutorial
+  source_id: course_owner_w7s1_windows_docker_v3
+  source_sha256: a3d0ba51cc5416da37d70614fbd28991ea09f4afb88bf7fb68dd33cf91cd1227
+  runtime_sha256: 463977119236d026a55af593abef1fcec4eef0399c74f036c839c5f16da1b54e
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+    internal_runtime_paths_rewritten: 0
+    host_paths_rewritten: 7
+- path: supplements/macos-docker-workspace-feishu-bot.md
+  role: macos_docker_tutorial
+  source_id: course_owner_w7s1_macos_docker_v3
+  source_sha256: 96a2a64ce48d57e136f39809dac90490453534be75eed6e7686c49cd6f372528
+  runtime_sha256: 10bf178dbe050fd85408f5931b371d503a24a521a8efb0ddd79aefffc477fd37
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+    internal_runtime_paths_rewritten: 0
+    host_paths_rewritten: 6
+- path: supplements/xiaopaw-platform-guide.md
+  role: platform_usage_guide
+  source_id: xiaopaw_delivered_contract_20260816
+  source_sha256: 6f11a445e7383a55c4fe9fc0110ea0a9d4533ab48237b1de8ea8548bb18ea3db
+  runtime_sha256: 6f11a445e7383a55c4fe9fc0110ea0a9d4533ab48237b1de8ea8548bb18ea3db
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- illustrated_blog
+- owner_article
+- course_wiki
+- macos_native_tutorial
+- windows_docker_tutorial
+- macos_docker_tutorial
+- platform_usage_guide
+- teaching_predicted
+qa_sets:
+- qa_type: teaching_predicted
+  path: qa/teaching-predicted.json
+  count: 19
+  resolved: 19
+  knowledge_not_ready: 0
+projection_patches: []
+topics:
+- topic_id: release-object-and-identity
+  keywords:
+  - 到底发布什么
+  - 完整发布组合
+  - 发布快照
+  - Release ID
+  - 八类发布对象
+  method_refs:
+  - 6d.drive.6_1
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session1.release-object-and-identity.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: first-release-real-environment
+  keywords:
+  - 第一次上线
+  - 真实环境
+  - 三次读回
+  - 专门验收账号
+  - 首批用户
+  method_refs:
+  - 6d.drive.6_2
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session1.first-release-real-environment.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: iterative-release-continuity
+  keywords:
+  - 迭代上线
+  - 旧用户
+  - 状态兼容
+  - 用户级灰度
+  - 三层回滚
+  method_refs:
+  - 6d.drive.6_2
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session1.iterative-release-continuity.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: local-workspace-cross-platform
+  keywords:
+  - 本机跑起来
+  - macOS 原生
+  - Docker
+  - Space
+  - manage.ps1
+  - manage.sh
+  - 多 Workspace
+  method_refs: []
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session1.local-workspace-cross-platform.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: w7s1-qa-and-troubleshooting
+  keywords:
+  - 课堂真实问题
+  - 课后校正
+  - 服务器
+  - Claude Code
+  - 开发包
+  - 使用包
+  method_refs: []
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session1.w7s1-qa-and-troubleshooting.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: release-snapshot-and-checklist
+  keywords:
+  - 发布快照
+  - 上线清单
+  - Release ID
+  - 批准
+  - 版本身份
+  method_refs:
+  - 6d.drive.6_1
+  primary_source_ref: supplements/w7s1-wiki.md
+  section_refs:
+  - section:course.w7-session1.release-snapshot-and-checklist.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: first-release-and-rollout
+  keywords:
+  - 第一次上线
+  - 用户级灰度
+  - 三次读回
+  - 回退
+  - 补救
+  method_refs:
+  - 6d.drive.6_2
+  primary_source_ref: supplements/w7s1-wiki.md
+  section_refs:
+  - section:course.w7-session1.first-release-and-rollout.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: local-codex-and-feishu
+  keywords:
+  - Codex
+  - 国产模型 API
+  - Workspace
+  - 飞书机器人
+  - Docker
+  - macOS 原生
+  - launchd
+  - 多 Workspace
+  method_refs: []
+  primary_source_ref: supplements/w7s1-wiki.md
+  section_refs:
+  - section:course.w7-session1.local-codex-and-feishu.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: xiaopaw-development-and-use
+  keywords:
+  - XiaoPaw
+  - 开发群
+  - PM 助手
+  - /publish
+  - 应用广场
+  - 使用群
+  method_refs: []
+  primary_source_ref: supplements/xiaopaw-platform-guide.md
+  section_refs:
+  - section:course.w7-session1.xiaopaw-development-and-use.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: roadshow-notice
+  keywords:
+  - 8 月 30 日
+  - AI 产品路演
+  - 报名开启
+  - 课程群
+  method_refs: []
+  primary_source_ref: supplements/w7s1-wiki.md
+  section_refs:
+  - section:course.w7-session1.roadshow-notice.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: w7-boundary
+  keywords:
+  - W7S1
+  - W7S2
+  - 发布验收
+  - 持续线上信号
+  - 下一版
+  method_refs:
+  - 6d.drive.6_1
+  - 6d.drive.6_2
+  primary_source_ref: supplements/xiaopaw-platform-guide.md
+  section_refs:
+  - section:course.w7-session1.w7-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+excluded_assets:
+- images
+- pptx
+- raw_asr
+- internal_review
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

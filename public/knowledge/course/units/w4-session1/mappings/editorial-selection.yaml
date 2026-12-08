@@ -1,0 +1,161 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-selection/v1",
+  "source_count": 38,
+  "selected_count": 35,
+  "mapping": [
+    {
+      "qa_id": "qa.w4-session1.editorial.q1",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q2"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q2",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q3"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q3",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q4"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q4",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q5"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q5",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q6"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q6",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q7"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q7",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q8"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q8",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q9"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q9",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q10"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q10",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q11"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q11",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q12"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q12",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q13"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q13",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q14"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q14",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q15"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q15",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q16"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q16",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q17"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q17",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q18"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q18",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q19"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q19",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q20"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q20",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q21"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q21",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q22"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q22",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q23"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q23",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q24"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q24",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q25"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q25",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q26"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q26",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q27"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q27",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q30"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q28",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q31"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q29",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q32"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q30",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q33"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q31",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q34"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q32",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q35"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q33",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q36"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q34",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q37"
+    },
+    {
+      "qa_id": "qa.w4-session1.editorial.q35",
+      "derived_from_qa_id": "qa.w4-session1.classroom.q38"
+    }
+  ],
+  "excluded": [
+    {
+      "source_question_id": "Q1",
+      "reason": "与正文开场对前三个 D 的交接说明重复，未进入精简发布集；Owner 38 条原集仍保留。"
+    },
+    {
+      "source_question_id": "Q28",
+      "reason": "Side Effect 概念已由 GT 四观察面正文承接，精简集去重；不否定原问题。"
+    },
+    {
+      "source_question_id": "Q29",
+      "reason": "与传统测试用例的比较已由评测合同正文承接，精简集去重；不否定原问题。"
+    }
+  ]
+}

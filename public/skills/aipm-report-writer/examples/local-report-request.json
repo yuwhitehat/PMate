@@ -1,0 +1,15 @@
+{
+  "schema_version": "aipm.report-presentation-request/v1",
+  "global_template_id": "six-d-project:project-overview",
+  "reviewed_markdown_path": "user/project/reports/project-overview__v1.0.md",
+  "owner_review_receipt_path": "user/project/reports/project-overview__v1.0.owner-review.json",
+  "output_root": "user/project/report-packages",
+  "artifact_stem": "six-d-project__project-overview__v1.0",
+  "requested_artifacts": ["markdown"],
+  "html_consent_current_request": false,
+  "delivery_preference": "markdown_default",
+  "feishu_delivery": "only_when_available_and_currently_requested_and_authorized",
+  "business_fields": "from_owner_skill",
+  "business_gate_authority": "none",
+  "external_delivery_authority": "none"
+}

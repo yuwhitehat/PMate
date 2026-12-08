@@ -1,0 +1,14 @@
+source_id: src.industry.teresa-torres-ost
+title: Opportunity Solution Tree
+creator: Teresa Torres
+source_kind: official_method
+canonical_url: https://www.producttalk.org/opportunity-solution-trees/
+local_original_ref: null
+evidence_level: L1
+language: en
+publication_or_version: web reference
+license_or_usage: link_only
+adopted_by_methods: [6d.discover.1_5]
+notes: OST structures outcomes, opportunities, solutions, and assumption tests; it is not the ODI opportunity algorithm.
+last_verified_at: 2026-08-09
+

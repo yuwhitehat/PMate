@@ -1,0 +1,1548 @@
+{
+  "schema_version": "aipm.knowledge.course-section-index/v1",
+  "retrieval_contract": {
+    "select_one_unit": true,
+    "select_one_topic": true,
+    "min_sections": 1,
+    "max_sections": 3
+  },
+  "routes": [
+    {
+      "course_unit_id": "w1-session1",
+      "topic_id": "agent-and-agentic-ai",
+      "section_refs": [
+        "section:course.w1-session1.agent-and-agentic-ai.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w1-session1",
+      "topic_id": "six-d-entry",
+      "section_refs": [
+        "section:course.w1-session1.six-d-entry.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w1-session1",
+      "topic_id": "human-ai-decision-boundary",
+      "section_refs": [
+        "section:course.w1-session1.human-ai-decision-boundary.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w1-session2",
+      "topic_id": "six-d-evidence-chain",
+      "section_refs": [
+        "section:course.w1-session2.six-d-evidence-chain.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w1-session2",
+      "topic_id": "demo-and-evaluation-boundary",
+      "section_refs": [
+        "section:course.w1-session2.demo-and-evaluation-boundary.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w1-session2",
+      "topic_id": "drive-boundary",
+      "section_refs": [
+        "section:course.w1-session2.drive-boundary.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w2-session1",
+      "topic_id": "tob-discovery",
+      "section_refs": [
+        "section:course.w2-session1.tob-discovery.s1",
+        "section:course.w2-session1.tob-discovery.s2",
+        "section:course.w2-session1.tob-discovery.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w2-session1",
+      "topic_id": "toc-discovery",
+      "section_refs": [
+        "section:course.w2-session1.toc-discovery.s1",
+        "section:course.w2-session1.toc-discovery.s2",
+        "section:course.w2-session1.toc-discovery.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w2-session1",
+      "topic_id": "four-opportunity-gates",
+      "section_refs": [
+        "section:course.w2-session1.four-opportunity-gates.s1",
+        "section:course.w2-session1.four-opportunity-gates.s2",
+        "section:course.w2-session1.four-opportunity-gates.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w2-session2",
+      "topic_id": "p0-jtbd-dmu",
+      "section_refs": [
+        "section:course.w2-session2.p0-jtbd-dmu.s1",
+        "section:course.w2-session2.p0-jtbd-dmu.s2",
+        "section:course.w2-session2.p0-jtbd-dmu.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w2-session2",
+      "topic_id": "story-map-and-mvp",
+      "section_refs": [
+        "section:course.w2-session2.story-map-and-mvp.s1",
+        "section:course.w2-session2.story-map-and-mvp.s2",
+        "section:course.w2-session2.story-map-and-mvp.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w2-session2",
+      "topic_id": "success-and-decision-package",
+      "section_refs": [
+        "section:course.w2-session2.success-and-decision-package.s1",
+        "section:course.w2-session2.success-and-decision-package.s2",
+        "section:course.w2-session2.success-and-decision-package.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w3-session1",
+      "topic_id": "product-form-and-journey",
+      "section_refs": [
+        "section:course.w3-session1.product-form-and-journey.s1",
+        "section:course.w3-session1.product-form-and-journey.s2",
+        "section:course.w3-session1.product-form-and-journey.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w3-session1",
+      "topic_id": "hta-user-flow",
+      "section_refs": [
+        "section:course.w3-session1.hta-user-flow.s1",
+        "section:course.w3-session1.hta-user-flow.s2",
+        "section:course.w3-session1.hta-user-flow.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w3-session1",
+      "topic_id": "capability-and-prd",
+      "section_refs": [
+        "section:course.w3-session1.capability-and-prd.s1",
+        "section:course.w3-session1.capability-and-prd.s2",
+        "section:course.w3-session1.capability-and-prd.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w3-session2",
+      "topic_id": "use-case-and-dialogue",
+      "section_refs": [
+        "section:course.w3-session2.use-case-and-dialogue.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w3-session2",
+      "topic_id": "prototype-and-capability",
+      "section_refs": [
+        "section:course.w3-session2.prototype-and-capability.s1",
+        "section:course.w3-session2.prototype-and-capability.s2"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w3-session2",
+      "topic_id": "three-pillar-evaluation",
+      "section_refs": [
+        "section:course.w3-session2.three-pillar-evaluation.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w4-session1",
+      "topic_id": "demo-four-loops",
+      "section_refs": [
+        "section:course.w4-session1.demo-four-loops.s1",
+        "section:course.w4-session1.demo-four-loops.s2"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w4-session1",
+      "topic_id": "workspace-components",
+      "section_refs": [
+        "section:course.w4-session1.workspace-components.s1",
+        "section:course.w4-session1.workspace-components.s2",
+        "section:course.w4-session1.workspace-components.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w4-session1",
+      "topic_id": "bad-case-iteration",
+      "section_refs": [
+        "section:course.w4-session1.bad-case-iteration.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w4-session2",
+      "topic_id": "long-running-main-skill",
+      "section_refs": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w4-session2",
+      "topic_id": "knowledge-memory-search",
+      "section_refs": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w4-session2",
+      "topic_id": "dual-html-and-trial",
+      "section_refs": [
+        "section:course.w4-session2.dual-html-and-trial.s1",
+        "section:course.w4-session2.dual-html-and-trial.s2",
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w5-session1",
+      "topic_id": "enterprise-ai-pmo",
+      "section_refs": [
+        "section:course.w5-session1.enterprise-ai-pmo.s1",
+        "section:course.w5-session1.enterprise-ai-pmo.s2"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w5-session1",
+      "topic_id": "mcp-tool-permission",
+      "section_refs": [
+        "section:course.w5-session1.mcp-tool-permission.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w5-session1",
+      "topic_id": "skill-and-testing",
+      "section_refs": [
+        "section:course.w5-session1.skill-and-testing.s1",
+        "section:course.w5-session1.skill-and-testing.s2"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w5-session2",
+      "topic_id": "composite-agent-foundation",
+      "section_refs": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w5-session2",
+      "topic_id": "subagent-object-chain",
+      "section_refs": [
+        "section:course.w5-session2.subagent-object-chain.s1",
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w5-session2",
+      "topic_id": "five-observations-five-gates",
+      "section_refs": [
+        "section:course.w5-session2.five-observations-five-gates.s1",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session1",
+      "topic_id": "three-level-standards",
+      "section_refs": [
+        "section:course.w6-session1.three-level-standards.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session1",
+      "topic_id": "dataset-case-ground-truth",
+      "section_refs": [
+        "section:course.w6-session1.dataset-case-ground-truth.s1",
+        "section:course.w6-session1.dataset-case-ground-truth.s2",
+        "section:course.w6-session1.dataset-case-ground-truth.s3"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session1",
+      "topic_id": "execution-and-pending-evidence",
+      "section_refs": [
+        "section:course.w6-session1.execution-and-pending-evidence.s1",
+        "section:course.w6-session1.execution-and-pending-evidence.s2"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session2",
+      "topic_id": "scoring-contract",
+      "section_refs": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session2",
+      "topic_id": "grader-selection",
+      "section_refs": [
+        "section:course.w6-session2.grader-selection.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session2",
+      "topic_id": "calibration-and-review",
+      "section_refs": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session2",
+      "topic_id": "report-and-bad-case",
+      "section_refs": [
+        "section:course.w6-session2.report-and-bad-case.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session2",
+      "topic_id": "release-recommendation",
+      "section_refs": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w6-session2",
+      "topic_id": "classroom-qa",
+      "section_refs": [
+        "section:course.w6-session2.classroom-qa.s1"
+      ],
+      "routing_basis": "manual_qa_heading_override"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "release-object-and-identity",
+      "section_refs": [
+        "section:course.w7-session1.release-object-and-identity.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "first-release-real-environment",
+      "section_refs": [
+        "section:course.w7-session1.first-release-real-environment.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "iterative-release-continuity",
+      "section_refs": [
+        "section:course.w7-session1.iterative-release-continuity.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "local-workspace-cross-platform",
+      "section_refs": [
+        "section:course.w7-session1.local-workspace-cross-platform.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "w7s1-qa-and-troubleshooting",
+      "section_refs": [
+        "section:course.w7-session1.w7s1-qa-and-troubleshooting.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "release-snapshot-and-checklist",
+      "section_refs": [
+        "section:course.w7-session1.release-snapshot-and-checklist.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "first-release-and-rollout",
+      "section_refs": [
+        "section:course.w7-session1.first-release-and-rollout.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "local-codex-and-feishu",
+      "section_refs": [
+        "section:course.w7-session1.local-codex-and-feishu.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "xiaopaw-development-and-use",
+      "section_refs": [
+        "section:course.w7-session1.xiaopaw-development-and-use.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "roadshow-notice",
+      "section_refs": [
+        "section:course.w7-session1.roadshow-notice.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session1",
+      "topic_id": "w7-boundary",
+      "section_refs": [
+        "section:course.w7-session1.w7-boundary.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session2",
+      "topic_id": "problem-clues-and-sampling",
+      "section_refs": [
+        "section:course.w7-session2.problem-clues-and-sampling.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session2",
+      "topic_id": "product-and-business-standards",
+      "section_refs": [
+        "section:course.w7-session2.product-and-business-standards.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session2",
+      "topic_id": "trace-evidence-processing",
+      "section_refs": [
+        "section:course.w7-session2.trace-evidence-processing.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session2",
+      "topic_id": "metric-trend-and-trace-case",
+      "section_refs": [
+        "section:course.w7-session2.metric-trend-and-trace-case.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session2",
+      "topic_id": "bad-case-to-controlled-next-version",
+      "section_refs": [
+        "section:course.w7-session2.bad-case-to-controlled-next-version.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    },
+    {
+      "course_unit_id": "w7-session2",
+      "topic_id": "w7s2-classroom-qa",
+      "section_refs": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "routing_basis": "explicit_heading_pattern+keyword_score"
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "section:course.w1-session1.agent-and-agentic-ai.s1",
+      "course_unit_id": "w1-session1",
+      "topic_id": "agent-and-agentic-ai",
+      "path": "units/w1-session1/articles/canonical.md",
+      "heading": "三、Agentic AI 是什么：由模型决策下一步",
+      "start_line": 134,
+      "end_line": 243,
+      "sha256": "1603807efd4934c44bf46cdc4eb9aab099210f90297f7a845ec8c0c2717cdbda",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 54
+    },
+    {
+      "section_id": "section:course.w1-session1.six-d-entry.s1",
+      "course_unit_id": "w1-session1",
+      "topic_id": "six-d-entry",
+      "path": "units/w1-session1/articles/canonical.md",
+      "heading": "七、6D 方法论：从能力到流程",
+      "start_line": 587,
+      "end_line": 684,
+      "sha256": "1603807efd4934c44bf46cdc4eb9aab099210f90297f7a845ec8c0c2717cdbda",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 72
+    },
+    {
+      "section_id": "section:course.w1-session1.human-ai-decision-boundary.s1",
+      "course_unit_id": "w1-session1",
+      "topic_id": "human-ai-decision-boundary",
+      "path": "units/w1-session1/articles/canonical.md",
+      "heading": "六、会用 Agent，不等于会做 AI 产品",
+      "start_line": 520,
+      "end_line": 586,
+      "sha256": "1603807efd4934c44bf46cdc4eb9aab099210f90297f7a845ec8c0c2717cdbda",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w1-session2.six-d-evidence-chain.s1",
+      "course_unit_id": "w1-session2",
+      "topic_id": "six-d-evidence-chain",
+      "path": "units/w1-session2/articles/canonical.md",
+      "heading": "先看全局：6D 是一条证据链",
+      "start_line": 47,
+      "end_line": 69,
+      "sha256": "b40122f9769b837901b5c6abc5e4817975aed53f4d77d61004a0404d4c1d5dc5",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 24
+    },
+    {
+      "section_id": "section:course.w1-session2.demo-and-evaluation-boundary.s1",
+      "course_unit_id": "w1-session2",
+      "topic_id": "demo-and-evaluation-boundary",
+      "path": "units/w1-session2/articles/canonical.md",
+      "heading": "第五阶段：评测验证",
+      "start_line": 358,
+      "end_line": 434,
+      "sha256": "b40122f9769b837901b5c6abc5e4817975aed53f4d77d61004a0404d4c1d5dc5",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 33
+    },
+    {
+      "section_id": "section:course.w1-session2.drive-boundary.s1",
+      "course_unit_id": "w1-session2",
+      "topic_id": "drive-boundary",
+      "path": "units/w1-session2/articles/canonical.md",
+      "heading": "第六阶段：迭代飞轮（方法论交接）",
+      "start_line": 435,
+      "end_line": 535,
+      "sha256": "b40122f9769b837901b5c6abc5e4817975aed53f4d77d61004a0404d4c1d5dc5",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 51
+    },
+    {
+      "section_id": "section:course.w2-session1.tob-discovery.s1",
+      "course_unit_id": "w2-session1",
+      "topic_id": "tob-discovery",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十、ToB 第一问：先别问功能，先问企业里谁说了算",
+      "start_line": 385,
+      "end_line": 440,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 30
+    },
+    {
+      "section_id": "section:course.w2-session1.tob-discovery.s2",
+      "course_unit_id": "w2-session1",
+      "topic_id": "tob-discovery",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十一、知道问谁之后，要问出能决策的证据",
+      "start_line": 441,
+      "end_line": 503,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 21
+    },
+    {
+      "section_id": "section:course.w2-session1.tob-discovery.s3",
+      "course_unit_id": "w2-session1",
+      "topic_id": "tob-discovery",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十二、访谈说的是一回事，真实流程可能是另一回事",
+      "start_line": 504,
+      "end_line": 560,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 33
+    },
+    {
+      "section_id": "section:course.w2-session1.toc-discovery.s1",
+      "course_unit_id": "w2-session1",
+      "topic_id": "toc-discovery",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十三、ToC 第一问：先看用户现在怎么解决",
+      "start_line": 561,
+      "end_line": 621,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 57
+    },
+    {
+      "section_id": "section:course.w2-session1.toc-discovery.s2",
+      "course_unit_id": "w2-session1",
+      "topic_id": "toc-discovery",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十四、别问愿不愿意用，要问过去怎么做",
+      "start_line": 622,
+      "end_line": 686,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 21
+    },
+    {
+      "section_id": "section:course.w2-session1.toc-discovery.s3",
+      "course_unit_id": "w2-session1",
+      "topic_id": "toc-discovery",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十五、定价即生死，价格会反过来决定产品",
+      "start_line": 687,
+      "end_line": 759,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w2-session1.four-opportunity-gates.s1",
+      "course_unit_id": "w2-session1",
+      "topic_id": "four-opportunity-gates",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十六、AI 产品第一道门：承诺能不能稳定交付",
+      "start_line": 760,
+      "end_line": 812,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 15
+    },
+    {
+      "section_id": "section:course.w2-session1.four-opportunity-gates.s2",
+      "course_unit_id": "w2-session1",
+      "topic_id": "four-opportunity-gates",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十八、投入产出，不能只算 AI 调用有多便宜",
+      "start_line": 868,
+      "end_line": 920,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w2-session1.four-opportunity-gates.s3",
+      "course_unit_id": "w2-session1",
+      "topic_id": "four-opportunity-gates",
+      "path": "units/w2-session1/articles/canonical.md",
+      "heading": "十九、合规安全，不是最后补一句免责声明",
+      "start_line": 921,
+      "end_line": 986,
+      "sha256": "0c463e1ff8155bed6eb13048729e6f00e5a13ca6c90c63be7530db23fb4d8792",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 30
+    },
+    {
+      "section_id": "section:course.w2-session2.p0-jtbd-dmu.s1",
+      "course_unit_id": "w2-session2",
+      "topic_id": "p0-jtbd-dmu",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 06｜6 分钟：把功能语言改写成用户进步",
+      "start_line": 639,
+      "end_line": 694,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 9
+    },
+    {
+      "section_id": "section:course.w2-session2.p0-jtbd-dmu.s2",
+      "course_unit_id": "w2-session2",
+      "topic_id": "p0-jtbd-dmu",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 09｜4 分钟：ToB 先找任务承担者，不把最高领导当最终用户",
+      "start_line": 788,
+      "end_line": 819,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 9
+    },
+    {
+      "section_id": "section:course.w2-session2.p0-jtbd-dmu.s3",
+      "course_unit_id": "w2-session2",
+      "topic_id": "p0-jtbd-dmu",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 13｜11 分钟：把选择写成一张可负责的 P0 主线卡",
+      "start_line": 945,
+      "end_line": 1054,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w2-session2.story-map-and-mvp.s1",
+      "course_unit_id": "w2-session2",
+      "topic_id": "story-map-and-mvp",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 15｜8 分钟：用六格把受控依据转成候选 Story",
+      "start_line": 1160,
+      "end_line": 1254,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 30
+    },
+    {
+      "section_id": "section:course.w2-session2.story-map-and-mvp.s2",
+      "course_unit_id": "w2-session2",
+      "topic_id": "story-map-and-mvp",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 19｜10 分钟：人审聚类，形成候选 Story Map",
+      "start_line": 1345,
+      "end_line": 1469,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 51
+    },
+    {
+      "section_id": "section:course.w2-session2.story-map-and-mvp.s3",
+      "course_unit_id": "w2-session2",
+      "topic_id": "story-map-and-mvp",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 20｜2 分钟：不是挑最高分功能，而是决定一期对哪段体验负责",
+      "start_line": 1545,
+      "end_line": 1583,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 12
+    },
+    {
+      "section_id": "section:course.w2-session2.success-and-decision-package.s1",
+      "course_unit_id": "w2-session2",
+      "topic_id": "success-and-decision-package",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 33｜5 分钟：主指标定义成功，守护与红线限制代价",
+      "start_line": 2307,
+      "end_line": 2351,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 1
+    },
+    {
+      "section_id": "section:course.w2-session2.success-and-decision-package.s2",
+      "course_unit_id": "w2-session2",
+      "topic_id": "success-and-decision-package",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 34｜6 分钟：没有基线时，不拍阈值，先写观察动作",
+      "start_line": 2352,
+      "end_line": 2415,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 1
+    },
+    {
+      "section_id": "section:course.w2-session2.success-and-decision-package.s3",
+      "course_unit_id": "w2-session2",
+      "topic_id": "success-and-decision-package",
+      "path": "units/w2-session2/articles/canonical.md",
+      "heading": "Slide 36｜9 分钟：决策包不是文件合集，而是一份相互支撑的承诺",
+      "start_line": 2519,
+      "end_line": 2610,
+      "sha256": "9973559df8705a98c264c3ab687acc9e44d7b5206bb9da0190479e86f6b693ed",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 30
+    },
+    {
+      "section_id": "section:course.w3-session1.product-form-and-journey.s1",
+      "course_unit_id": "w3-session1",
+      "topic_id": "product-form-and-journey",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 04：产品形态不是 AI 能力清单",
+      "start_line": 305,
+      "end_line": 339,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w3-session1.product-form-and-journey.s2",
+      "course_unit_id": "w3-session1",
+      "topic_id": "product-form-and-journey",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 10：Journey 是用户处境变化图",
+      "start_line": 639,
+      "end_line": 669,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 30
+    },
+    {
+      "section_id": "section:course.w3-session1.product-form-and-journey.s3",
+      "course_unit_id": "w3-session1",
+      "topic_id": "product-form-and-journey",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 12：把 VIP Must 卡片逐张放回 Journey",
+      "start_line": 716,
+      "end_line": 752,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w3-session1.hta-user-flow.s1",
+      "course_unit_id": "w3-session1",
+      "topic_id": "hta-user-flow",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 18：任务事实是 User Flow 的原材料",
+      "start_line": 1030,
+      "end_line": 1063,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 30
+    },
+    {
+      "section_id": "section:course.w3-session1.hta-user-flow.s2",
+      "course_unit_id": "w3-session1",
+      "topic_id": "hta-user-flow",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 21：轻量 HTA 拆的是任务，不是功能树",
+      "start_line": 1146,
+      "end_line": 1184,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 39
+    },
+    {
+      "section_id": "section:course.w3-session1.hta-user-flow.s3",
+      "course_unit_id": "w3-session1",
+      "topic_id": "hta-user-flow",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 23：主 Flow 是第一原型主路径，不是全部 P0",
+      "start_line": 1225,
+      "end_line": 1270,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 12
+    },
+    {
+      "section_id": "section:course.w3-session1.capability-and-prd.s1",
+      "course_unit_id": "w3-session1",
+      "topic_id": "capability-and-prd",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 27：能力必须写范围、边界和验收",
+      "start_line": 1686,
+      "end_line": 1868,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 57
+    },
+    {
+      "section_id": "section:course.w3-session1.capability-and-prd.s2",
+      "course_unit_id": "w3-session1",
+      "topic_id": "capability-and-prd",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 34：把前面产物装进 PRD",
+      "start_line": 2613,
+      "end_line": 2781,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 57
+    },
+    {
+      "section_id": "section:course.w3-session1.capability-and-prd.s3",
+      "course_unit_id": "w3-session1",
+      "topic_id": "capability-and-prd",
+      "path": "units/w3-session1/articles/canonical.md",
+      "heading": "Slide 36：总结：当前 PRD 还缺什么，下节课讲什么",
+      "start_line": 2881,
+      "end_line": 2940,
+      "sha256": "c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 33
+    },
+    {
+      "section_id": "section:course.w3-session2.use-case-and-dialogue.s1",
+      "course_unit_id": "w3-session2",
+      "topic_id": "use-case-and-dialogue",
+      "path": "units/w3-session2/articles/canonical.md",
+      "heading": "从 PRD v0.7 到 AI Use Case：先把抽象产品逻辑写成可走查的场景化对话",
+      "start_line": 30,
+      "end_line": 515,
+      "sha256": "e5d6dc6e7c699bdad1c6f7c6bff09d276d55287e2f3240c029b5dc0fc37a14a9",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 57
+    },
+    {
+      "section_id": "section:course.w3-session2.prototype-and-capability.s1",
+      "course_unit_id": "w3-session2",
+      "topic_id": "prototype-and-capability",
+      "path": "units/w3-session2/articles/canonical.md",
+      "heading": "从 CUI 规格到可点击 HTML 原型：原型的价值是走查，不是炫技",
+      "start_line": 1004,
+      "end_line": 1406,
+      "sha256": "e5d6dc6e7c699bdad1c6f7c6bff09d276d55287e2f3240c029b5dc0fc37a14a9",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 96
+    },
+    {
+      "section_id": "section:course.w3-session2.prototype-and-capability.s2",
+      "course_unit_id": "w3-session2",
+      "topic_id": "prototype-and-capability",
+      "path": "units/w3-session2/articles/canonical.md",
+      "heading": "M4｜Agent 能力设计：把业务意图写成可实现、可评测的能力规格",
+      "start_line": 1407,
+      "end_line": 3773,
+      "sha256": "e5d6dc6e7c699bdad1c6f7c6bff09d276d55287e2f3240c029b5dc0fc37a14a9",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 81
+    },
+    {
+      "section_id": "section:course.w3-session2.three-pillar-evaluation.s1",
+      "course_unit_id": "w3-session2",
+      "topic_id": "three-pillar-evaluation",
+      "path": "units/w3-session2/articles/canonical.md",
+      "heading": "从 Agent 能力设计到产品级评测指标：用三支柱判断 Use Case 是否可用",
+      "start_line": 3774,
+      "end_line": 4357,
+      "sha256": "e5d6dc6e7c699bdad1c6f7c6bff09d276d55287e2f3240c029b5dc0fc37a14a9",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 60
+    },
+    {
+      "section_id": "section:course.w4-session1.demo-four-loops.s1",
+      "course_unit_id": "w4-session1",
+      "topic_id": "demo-four-loops",
+      "path": "units/w4-session1/articles/canonical.md",
+      "heading": "第三章｜进入 Demo：不是“做一遍”，而是完成四个环节的循环",
+      "start_line": 291,
+      "end_line": 419,
+      "sha256": "5c07a28b5b98d22eeb46960a5fd5840e2b0b3c41784e4f747f70ec9a5e876ae3",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 45
+    },
+    {
+      "section_id": "section:course.w4-session1.demo-four-loops.s2",
+      "course_unit_id": "w4-session1",
+      "topic_id": "demo-four-loops",
+      "path": "units/w4-session1/articles/canonical.md",
+      "heading": "第四章｜Ground Truth：从“示例对话”到可执行的行为合同",
+      "start_line": 420,
+      "end_line": 580,
+      "sha256": "5c07a28b5b98d22eeb46960a5fd5840e2b0b3c41784e4f747f70ec9a5e876ae3",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 39
+    },
+    {
+      "section_id": "section:course.w4-session1.workspace-components.s1",
+      "course_unit_id": "w4-session1",
+      "topic_id": "workspace-components",
+      "path": "units/w4-session1/articles/canonical.md",
+      "heading": "第五章｜认知转换：设计 Agent，就是在构建它的 Workspace",
+      "start_line": 581,
+      "end_line": 723,
+      "sha256": "5c07a28b5b98d22eeb46960a5fd5840e2b0b3c41784e4f747f70ec9a5e876ae3",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 84
+    },
+    {
+      "section_id": "section:course.w4-session1.workspace-components.s2",
+      "course_unit_id": "w4-session1",
+      "topic_id": "workspace-components",
+      "path": "units/w4-session1/articles/canonical.md",
+      "heading": "第六章｜把底座装起来：知识、记忆、脚本与定时任务",
+      "start_line": 724,
+      "end_line": 868,
+      "sha256": "5c07a28b5b98d22eeb46960a5fd5840e2b0b3c41784e4f747f70ec9a5e876ae3",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 57
+    },
+    {
+      "section_id": "section:course.w4-session1.workspace-components.s3",
+      "course_unit_id": "w4-session1",
+      "topic_id": "workspace-components",
+      "path": "units/w4-session1/articles/canonical.md",
+      "heading": "第七章｜把能力装成可发现、可复用的 Skill",
+      "start_line": 869,
+      "end_line": 1060,
+      "sha256": "5c07a28b5b98d22eeb46960a5fd5840e2b0b3c41784e4f747f70ec9a5e876ae3",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 63
+    },
+    {
+      "section_id": "section:course.w4-session1.bad-case-iteration.s1",
+      "course_unit_id": "w4-session1",
+      "topic_id": "bad-case-iteration",
+      "path": "units/w4-session1/articles/canonical.md",
+      "heading": "第九章｜发布、测试与迭代：让失败提高下一版的下限",
+      "start_line": 1218,
+      "end_line": 1380,
+      "sha256": "5c07a28b5b98d22eeb46960a5fd5840e2b0b3c41784e4f747f70ec9a5e876ae3",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 54
+    },
+    {
+      "section_id": "section:course.w4-session2.long-running-main-skill.s1",
+      "course_unit_id": "w4-session2",
+      "topic_id": "long-running-main-skill",
+      "path": "units/w4-session2/articles/canonical.md",
+      "heading": "第六章｜主 Skill：怎样推进、停下和恢复",
+      "start_line": 1663,
+      "end_line": 2174,
+      "sha256": "717756d3df4c4b80c7d5517f362877f34109b28da901830e4027bacd50da6e47",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 48
+    },
+    {
+      "section_id": "section:course.w4-session2.knowledge-memory-search.s1",
+      "course_unit_id": "w4-session2",
+      "topic_id": "knowledge-memory-search",
+      "path": "units/w4-session2/articles/canonical.md",
+      "heading": "第五章｜搜索、知识与任务记忆：让复杂流程真正跑起来",
+      "start_line": 1202,
+      "end_line": 1662,
+      "sha256": "717756d3df4c4b80c7d5517f362877f34109b28da901830e4027bacd50da6e47",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 66
+    },
+    {
+      "section_id": "section:course.w4-session2.dual-html-and-trial.s1",
+      "course_unit_id": "w4-session2",
+      "topic_id": "dual-html-and-trial",
+      "path": "units/w4-session2/articles/canonical.md",
+      "heading": "第八章｜双 HTML 产线：从候选页面到可交付工件",
+      "start_line": 2599,
+      "end_line": 3083,
+      "sha256": "717756d3df4c4b80c7d5517f362877f34109b28da901830e4027bacd50da6e47",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 42
+    },
+    {
+      "section_id": "section:course.w4-session2.dual-html-and-trial.s2",
+      "course_unit_id": "w4-session2",
+      "topic_id": "dual-html-and-trial",
+      "path": "units/w4-session2/articles/canonical.md",
+      "heading": "第十章｜真实用户测试：把一次失败沉淀成下一版能力",
+      "start_line": 3478,
+      "end_line": 3789,
+      "sha256": "717756d3df4c4b80c7d5517f362877f34109b28da901830e4027bacd50da6e47",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 3
+    },
+    {
+      "section_id": "section:course.w4-session2.dual-html-and-trial.s3",
+      "course_unit_id": "w4-session2",
+      "topic_id": "dual-html-and-trial",
+      "path": "units/w4-session2/articles/canonical.md",
+      "heading": "第十一章｜四个动作与 Capstone：做一个能恢复、会停下、可证明的长 Skill",
+      "start_line": 3790,
+      "end_line": 4171,
+      "sha256": "717756d3df4c4b80c7d5517f362877f34109b28da901830e4027bacd50da6e47",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 36
+    },
+    {
+      "section_id": "section:course.w5-session1.enterprise-ai-pmo.s1",
+      "course_unit_id": "w5-session1",
+      "topic_id": "enterprise-ai-pmo",
+      "path": "units/w5-session1/articles/canonical.md",
+      "heading": "第一章｜为什么企业 Agent 难在替谁办事",
+      "start_line": 19,
+      "end_line": 286,
+      "sha256": "0dda529bd8b69c594cba25e9c17bf59681837d05dd0ee96bc833665b4a1eed64",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 51
+    },
+    {
+      "section_id": "section:course.w5-session1.enterprise-ai-pmo.s2",
+      "course_unit_id": "w5-session1",
+      "topic_id": "enterprise-ai-pmo",
+      "path": "units/w5-session1/articles/canonical.md",
+      "heading": "第三章｜ToB 版 6D 的前三个 D：先找对问题，再设计 Agent",
+      "start_line": 573,
+      "end_line": 920,
+      "sha256": "0dda529bd8b69c594cba25e9c17bf59681837d05dd0ee96bc833665b4a1eed64",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 48
+    },
+    {
+      "section_id": "section:course.w5-session1.mcp-tool-permission.s1",
+      "course_unit_id": "w5-session1",
+      "topic_id": "mcp-tool-permission",
+      "path": "units/w5-session1/articles/canonical.md",
+      "heading": "第四章 B｜MCP 不会自动让 Agent 安全：权限、可信身份与六个 Tool",
+      "start_line": 1198,
+      "end_line": 1515,
+      "sha256": "0dda529bd8b69c594cba25e9c17bf59681837d05dd0ee96bc833665b4a1eed64",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 96
+    },
+    {
+      "section_id": "section:course.w5-session1.skill-and-testing.s1",
+      "course_unit_id": "w5-session1",
+      "topic_id": "skill-and-testing",
+      "path": "units/w5-session1/articles/canonical.md",
+      "heading": "第四章 C｜用 Skill 把业务装起来，再组成一套 Workspace",
+      "start_line": 1516,
+      "end_line": 1784,
+      "sha256": "0dda529bd8b69c594cba25e9c17bf59681837d05dd0ee96bc833665b4a1eed64",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 36
+    },
+    {
+      "section_id": "section:course.w5-session1.skill-and-testing.s2",
+      "course_unit_id": "w5-session1",
+      "topic_id": "skill-and-testing",
+      "path": "units/w5-session1/articles/canonical.md",
+      "heading": "第五章｜测试与迭代：问题应该修在 Skill 还是 MCP？",
+      "start_line": 1785,
+      "end_line": 2081,
+      "sha256": "0dda529bd8b69c594cba25e9c17bf59681837d05dd0ee96bc833665b4a1eed64",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 72
+    },
+    {
+      "section_id": "section:course.w5-session2.composite-agent-foundation.s1",
+      "course_unit_id": "w5-session2",
+      "topic_id": "composite-agent-foundation",
+      "path": "units/w5-session2/articles/canonical.md",
+      "heading": "第三章｜把设计装进可运行底座：Workspace、Knowledge、Memory 与 Script",
+      "start_line": 518,
+      "end_line": 756,
+      "sha256": "4d672d167df878cef01e15bc4eebe5e6f376155098a9435b19c3e10fefb0854f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 96
+    },
+    {
+      "section_id": "section:course.w5-session2.subagent-object-chain.s1",
+      "course_unit_id": "w5-session2",
+      "topic_id": "subagent-object-chain",
+      "path": "units/w5-session2/articles/canonical.md",
+      "heading": "第四章｜Subagent 不是多一个产品：隔离上下文、独立复核与平台装配",
+      "start_line": 757,
+      "end_line": 944,
+      "sha256": "4d672d167df878cef01e15bc4eebe5e6f376155098a9435b19c3e10fefb0854f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w5-session2.subagent-object-chain.s2",
+      "course_unit_id": "w5-session2",
+      "topic_id": "subagent-object-chain",
+      "path": "units/w5-session2/articles/canonical.md",
+      "heading": "第五章｜八个 Skill：一次只走一条主线，需要时才借专业能力",
+      "start_line": 945,
+      "end_line": 1234,
+      "sha256": "4d672d167df878cef01e15bc4eebe5e6f376155098a9435b19c3e10fefb0854f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 18
+    },
+    {
+      "section_id": "section:course.w5-session2.five-observations-five-gates.s1",
+      "course_unit_id": "w5-session2",
+      "topic_id": "five-observations-five-gates",
+      "path": "units/w5-session2/articles/canonical.md",
+      "heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "start_line": 259,
+      "end_line": 517,
+      "sha256": "4d672d167df878cef01e15bc4eebe5e6f376155098a9435b19c3e10fefb0854f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 15
+    },
+    {
+      "section_id": "section:course.w5-session2.five-observations-five-gates.s2",
+      "course_unit_id": "w5-session2",
+      "topic_id": "five-observations-five-gates",
+      "path": "units/w5-session2/articles/canonical.md",
+      "heading": "第八章｜测试与迭代：用五道 Gate 把失败送回正确资产",
+      "start_line": 1764,
+      "end_line": 2049,
+      "sha256": "4d672d167df878cef01e15bc4eebe5e6f376155098a9435b19c3e10fefb0854f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 33
+    },
+    {
+      "section_id": "section:course.w6-session1.three-level-standards.s1",
+      "course_unit_id": "w6-session1",
+      "topic_id": "three-level-standards",
+      "path": "units/w6-session1/articles/canonical.md",
+      "heading": "第二章｜先回答评谁，再回答什么叫好",
+      "start_line": 143,
+      "end_line": 378,
+      "sha256": "c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 75
+    },
+    {
+      "section_id": "section:course.w6-session1.dataset-case-ground-truth.s1",
+      "course_unit_id": "w6-session1",
+      "topic_id": "dataset-case-ground-truth",
+      "path": "units/w6-session1/articles/canonical.md",
+      "heading": "第四章｜把评测从表格变成可管理的执行对象",
+      "start_line": 591,
+      "end_line": 722,
+      "sha256": "c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 57
+    },
+    {
+      "section_id": "section:course.w6-session1.dataset-case-ground-truth.s2",
+      "course_unit_id": "w6-session1",
+      "topic_id": "dataset-case-ground-truth",
+      "path": "units/w6-session1/articles/canonical.md",
+      "heading": "第六章｜评测题从哪里来",
+      "start_line": 883,
+      "end_line": 959,
+      "sha256": "c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 36
+    },
+    {
+      "section_id": "section:course.w6-session1.dataset-case-ground-truth.s3",
+      "course_unit_id": "w6-session1",
+      "topic_id": "dataset-case-ground-truth",
+      "path": "units/w6-session1/articles/canonical.md",
+      "heading": "第七章｜把一条 Ground Truth 扩成可运行的评测集",
+      "start_line": 960,
+      "end_line": 1064,
+      "sha256": "c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 45
+    },
+    {
+      "section_id": "section:course.w6-session1.execution-and-pending-evidence.s1",
+      "course_unit_id": "w6-session1",
+      "topic_id": "execution-and-pending-evidence",
+      "path": "units/w6-session1/articles/canonical.md",
+      "heading": "第五章｜同一批 Case，为什么需要四种执行引擎",
+      "start_line": 723,
+      "end_line": 882,
+      "sha256": "c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 27
+    },
+    {
+      "section_id": "section:course.w6-session1.execution-and-pending-evidence.s2",
+      "course_unit_id": "w6-session1",
+      "topic_id": "execution-and-pending-evidence",
+      "path": "units/w6-session1/articles/canonical.md",
+      "heading": "第七章｜把一条 Ground Truth 扩成可运行的评测集",
+      "start_line": 960,
+      "end_line": 1064,
+      "sha256": "c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 3
+    },
+    {
+      "section_id": "section:course.w6-session1.qa-support.qa06",
+      "course_unit_id": "w6-session1",
+      "topic_id": "qa-support",
+      "path": "units/w6-session1/articles/canonical.md",
+      "heading": "第八章｜把方法带回自己的产品",
+      "start_line": 1065,
+      "end_line": 1163,
+      "sha256": "c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000
+    },
+    {
+      "section_id": "section:course.w6-session2.scoring-contract.s1",
+      "course_unit_id": "w6-session2",
+      "topic_id": "scoring-contract",
+      "path": "units/w6-session2/articles/canonical.md",
+      "heading": "一、先别急着算总分",
+      "start_line": 9,
+      "end_line": 100,
+      "sha256": "0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 80
+    },
+    {
+      "section_id": "section:course.w6-session2.grader-selection.s1",
+      "course_unit_id": "w6-session2",
+      "topic_id": "grader-selection",
+      "path": "units/w6-session2/articles/canonical.md",
+      "heading": "二、该让人、规则还是模型来判",
+      "start_line": 101,
+      "end_line": 209,
+      "sha256": "0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 80
+    },
+    {
+      "section_id": "section:course.w6-session2.calibration-and-review.s1",
+      "course_unit_id": "w6-session2",
+      "topic_id": "calibration-and-review",
+      "path": "units/w6-session2/articles/canonical.md",
+      "heading": "三、模型会判，不等于判得可信；四、人工审核不是改一个分",
+      "start_line": 210,
+      "end_line": 401,
+      "sha256": "0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 90
+    },
+    {
+      "section_id": "section:course.w6-session2.report-and-bad-case.s1",
+      "course_unit_id": "w6-session2",
+      "topic_id": "report-and-bad-case",
+      "path": "units/w6-session2/articles/canonical.md",
+      "heading": "五、报告不是一张成绩单；六、Bad Case 要变成可修的问题",
+      "start_line": 402,
+      "end_line": 550,
+      "sha256": "0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 90
+    },
+    {
+      "section_id": "section:course.w6-session2.release-recommendation.s1",
+      "course_unit_id": "w6-session2",
+      "topic_id": "release-recommendation",
+      "path": "units/w6-session2/articles/canonical.md",
+      "heading": "七、报告可以建议，不能代替批准",
+      "start_line": 551,
+      "end_line": 639,
+      "sha256": "0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w6-session2.classroom-qa.s1",
+      "course_unit_id": "w6-session2",
+      "topic_id": "classroom-qa",
+      "path": "units/w6-session2/articles/canonical.md",
+      "heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "start_line": 640,
+      "end_line": 812,
+      "sha256": "0ed36567045a90f99a982afa00ed8a349e0a13f343c53d37c048635a1e49132a",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000
+    },
+    {
+      "section_id": "section:course.w7-session1.release-object-and-identity.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "release-object-and-identity",
+      "path": "units/w7-session1/articles/illustrated-blog.md",
+      "heading": "第一章｜先确定这次到底发布什么",
+      "start_line": 91,
+      "end_line": 275,
+      "sha256": "b8cce7c1e44d5ccc3b85be2a7a2cf80947dab0d895b5de32cd2bc293f39c66a1",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.first-release-real-environment.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "first-release-real-environment",
+      "path": "units/w7-session1/articles/illustrated-blog.md",
+      "heading": "第二章｜第一次上线：先证明真实环境成立，再决定是否扩大",
+      "start_line": 276,
+      "end_line": 508,
+      "sha256": "b8cce7c1e44d5ccc3b85be2a7a2cf80947dab0d895b5de32cd2bc293f39c66a1",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.iterative-release-continuity.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "iterative-release-continuity",
+      "path": "units/w7-session1/articles/illustrated-blog.md",
+      "heading": "第三章｜迭代上线：让新版进入，但不伤害已经在线上的人和事",
+      "start_line": 509,
+      "end_line": 802,
+      "sha256": "b8cce7c1e44d5ccc3b85be2a7a2cf80947dab0d895b5de32cd2bc293f39c66a1",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.local-workspace-cross-platform.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "local-workspace-cross-platform",
+      "path": "units/w7-session1/articles/illustrated-blog.md",
+      "heading": "第四章｜把自己的 AI PM 跑起来：一条课堂路线，一条跨平台路线",
+      "start_line": 803,
+      "end_line": 1535,
+      "sha256": "b8cce7c1e44d5ccc3b85be2a7a2cf80947dab0d895b5de32cd2bc293f39c66a1",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.w7s1-qa-and-troubleshooting.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "w7s1-qa-and-troubleshooting",
+      "path": "units/w7-session1/articles/illustrated-blog.md",
+      "heading": "Q&A｜课堂真实问题、课后校正与排查卡",
+      "start_line": 1536,
+      "end_line": 1619,
+      "sha256": "b8cce7c1e44d5ccc3b85be2a7a2cf80947dab0d895b5de32cd2bc293f39c66a1",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.release-snapshot-and-checklist.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "release-snapshot-and-checklist",
+      "path": "units/w7-session1/supplements/w7s1-wiki.md",
+      "heading": "发布快照与上线清单",
+      "start_line": 5,
+      "end_line": 22,
+      "sha256": "0d6a3b73209a6f054485c2fd3abf21cb26914102e1631804caae59457957354f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.first-release-and-rollout.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "first-release-and-rollout",
+      "path": "units/w7-session1/supplements/w7s1-wiki.md",
+      "heading": "首发、灰度、回退与三次读回",
+      "start_line": 23,
+      "end_line": 42,
+      "sha256": "0d6a3b73209a6f054485c2fd3abf21cb26914102e1631804caae59457957354f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.local-codex-and-feishu.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "local-codex-and-feishu",
+      "path": "units/w7-session1/supplements/w7s1-wiki.md",
+      "heading": "本机 Codex、Workspace 与飞书的四段验收",
+      "start_line": 43,
+      "end_line": 70,
+      "sha256": "0d6a3b73209a6f054485c2fd3abf21cb26914102e1631804caae59457957354f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.xiaopaw-development-and-use.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "xiaopaw-development-and-use",
+      "path": "units/w7-session1/supplements/xiaopaw-platform-guide.md",
+      "heading": "XiaoPaw 开发、发布与使用",
+      "start_line": 5,
+      "end_line": 48,
+      "sha256": "6f11a445e7383a55c4fe9fc0110ea0a9d4533ab48237b1de8ea8548bb18ea3db",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.roadshow-notice.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "roadshow-notice",
+      "path": "units/w7-session1/supplements/w7s1-wiki.md",
+      "heading": "AI 产品路演通知",
+      "start_line": 71,
+      "end_line": 81,
+      "sha256": "0d6a3b73209a6f054485c2fd3abf21cb26914102e1631804caae59457957354f",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session1.w7-boundary.s1",
+      "course_unit_id": "w7-session1",
+      "topic_id": "w7-boundary",
+      "path": "units/w7-session1/supplements/xiaopaw-platform-guide.md",
+      "heading": "W7S1 与 W7S2 的边界",
+      "start_line": 49,
+      "end_line": 53,
+      "sha256": "6f11a445e7383a55c4fe9fc0110ea0a9d4533ab48237b1de8ea8548bb18ea3db",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session2.problem-clues-and-sampling.s1",
+      "course_unit_id": "w7-session2",
+      "topic_id": "problem-clues-and-sampling",
+      "path": "units/w7-session2/articles/illustrated-blog.md",
+      "heading": "第一章｜先从用户留下的问题线索开始",
+      "start_line": 92,
+      "end_line": 215,
+      "sha256": "86388d7f67d53cb9cbb7c234544171d9d67c8cd42206b2af240397d5becac706",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session2.product-and-business-standards.s1",
+      "course_unit_id": "w7-session2",
+      "topic_id": "product-and-business-standards",
+      "path": "units/w7-session2/articles/illustrated-blog.md",
+      "heading": "第二章｜先定义“做成”，再看业务大盘",
+      "start_line": 216,
+      "end_line": 315,
+      "sha256": "86388d7f67d53cb9cbb7c234544171d9d67c8cd42206b2af240397d5becac706",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session2.trace-evidence-processing.s1",
+      "course_unit_id": "w7-session2",
+      "topic_id": "trace-evidence-processing",
+      "path": "units/w7-session2/articles/illustrated-blog.md",
+      "heading": "第三章｜把一次运行加工成能统计的证据",
+      "start_line": 316,
+      "end_line": 421,
+      "sha256": "86388d7f67d53cb9cbb7c234544171d9d67c8cd42206b2af240397d5becac706",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session2.metric-trend-and-trace-case.s1",
+      "course_unit_id": "w7-session2",
+      "topic_id": "metric-trend-and-trace-case",
+      "path": "units/w7-session2/articles/illustrated-blog.md",
+      "heading": "第四章｜Metric 找趋势，Trace 查个案",
+      "start_line": 422,
+      "end_line": 530,
+      "sha256": "86388d7f67d53cb9cbb7c234544171d9d67c8cd42206b2af240397d5becac706",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session2.bad-case-to-controlled-next-version.s1",
+      "course_unit_id": "w7-session2",
+      "topic_id": "bad-case-to-controlled-next-version",
+      "path": "units/w7-session2/articles/illustrated-blog.md",
+      "heading": "第五章｜从线上 Bad Case 到可发布的下一版",
+      "start_line": 531,
+      "end_line": 671,
+      "sha256": "86388d7f67d53cb9cbb7c234544171d9d67c8cd42206b2af240397d5becac706",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 100
+    },
+    {
+      "section_id": "section:course.w7-session2.w7s2-classroom-qa.s1",
+      "course_unit_id": "w7-session2",
+      "topic_id": "w7s2-classroom-qa",
+      "path": "units/w7-session2/articles/illustrated-blog.md",
+      "heading": "收口与课堂 Q&A｜六个 D，最终靠实战消化",
+      "start_line": 672,
+      "end_line": 739,
+      "sha256": "86388d7f67d53cb9cbb7c234544171d9d67c8cd42206b2af240397d5becac706",
+      "routing_basis": "explicit_heading_pattern+keyword_score",
+      "routing_score": 1000
+    }
+  ]
+}

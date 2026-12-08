@@ -1,0 +1,28 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: aipm.knowledge.method/v1
+type: object
+required: [method_id, method_name, stage, status, origin_type, method_body_ref, source_refs, version]
+properties:
+  method_id:
+    type: string
+    pattern: ^6d\.(discover|define|design|demo|detect|drive)\.[1-6]_[1-7]$
+  method_name: {type: string, minLength: 1}
+  stage: {enum: [discover, define, design, demo, detect, drive]}
+  status: {enum: [published, gap]}
+  method_body_ref: {type: [string, "null"]}
+  origin_type: {enum: [industry_original, course_adaptation, composite, self_authored, uncertain]}
+  source_refs:
+    type: array
+    items: {type: string}
+  internal_lineage: {type: [string, "null"]}
+  checksum_ref: {type: [string, "null"]}
+  gap_reason: {type: [string, "null"]}
+  publish_block: {type: [string, "null"]}
+  version: {type: string}
+allOf:
+  - if: {properties: {status: {const: published}}}
+    then: {required: [checksum_ref]}
+  - if: {properties: {origin_type: {const: self_authored}}}
+    then: {required: [internal_lineage]}
+additionalProperties: true
+

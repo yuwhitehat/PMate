@@ -1,0 +1,10 @@
+schema_version: "aipm.skill-templates/v1"
+owner_skill: "aipm-learning-mode"
+templates:
+  - {id: "prep-card", path: "assets/templates/prep-card.md.tpl", purpose: "prepare_one_published_course_unit"}
+  - {id: "learning-note", path: "assets/templates/learning-note.md.tpl", purpose: "preserve_learner_understanding_without_copying_course_body"}
+  - {id: "understanding-check", path: "assets/templates/understanding-check.md.tpl", purpose: "record_reasoning_and_feedback_for_one_concept"}
+  - {id: "assignment-feedback", path: "assets/templates/assignment-feedback.md.tpl", purpose: "save_formative_feedback_without_grading_or_rewriting"}
+  - {id: "reflection", path: "assets/templates/reflection.md.tpl", purpose: "reflect_on_learning_change_and_next_step"}
+  - {id: "project-handoff-candidate", path: "assets/templates/project-handoff-candidate.md.tpl", purpose: "propose_cross_domain_application_without_project_write"}
+

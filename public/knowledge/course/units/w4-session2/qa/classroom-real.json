@@ -1,0 +1,320 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w4-session2.classroom.q1",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "换一个模型，效果会差很多吗？",
+      "answer": "会。模型的研究、归纳、规划、代码和视觉能力不同，最终质量与成本都会变化。\n\n但本课不把可靠性全押在模型上，而是用四类机制减少随机错误：\n\n- 产品合同规定目标、阶段和用户判断点；\n- 状态与 Gate 限制下一步行动权限；\n- 工具路由规定默认路径、升级条件和停止条件；\n- Ground Truth 与真实测试要求拿证据验收。\n\n这些机制可以降低“模型偶尔走偏”的影响，却不能让弱模型自动拥有强模型没有的基础能力。换模型后仍要用同一组关键 Case 重跑，不能把旧模型的通过记录直接继承过来。",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q1",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 322,
+      "routing_heading": "第五章｜搜索、知识与任务记忆：让复杂流程真正跑起来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q2",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "Discover 为什么要先写机会假设？",
+      "answer": "因为机会假设告诉团队“要验证什么”。\n\n访谈、问卷、搜索和竞品分析都只是验证手段。如果没有假设，AI 很容易搜集大量相关材料，却无法回答它们改变了哪个产品判断。\n\n一条可用的机会假设至少包含：\n\n```text\n对哪类人\n在什么任务中\n存在什么可观察问题\n如果解决，会带来什么价值\n什么证据会支持或推翻它\n```\n\n假设被部分支持，只代表可以有条件进入下一步，不等于产品已经成立。",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q2",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 185,
+      "routing_heading": "第五章｜搜索、知识与任务记忆：让复杂流程真正跑起来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q3",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "复杂 Skill 会不会取代 Agent？",
+      "answer": "两者不是简单的替代关系。\n\n- Skill 是一项可复用的做事方法：输入、步骤、边界、产物和验收；\n- Agentic 应用还要承载身份、运行环境、Knowledge、任务事实、工具、状态和多个能力。\n\n本案例由 Workspace 承载应用，一个主 Skill 负责整条研究任务的生命周期，搜索和页面设计等能力由主 Skill 调用。未来技术形态可能变化，但产品问题不会消失：谁负责整段流程、事实放哪里、何时必须停下、谁有权确认，仍然需要明确。",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q3",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 279,
+      "routing_heading": "第六章｜主 Skill：怎样推进、停下和恢复",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q4",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "ToB、ToC 项目都必须严格照 6D 每一步执行吗？",
+      "answer": "不需要机械凑齐文档。\n\n6D 的价值是把未知问题按顺序想清楚，而不是让每个项目都走相同时长、产出相同文件。如果上游已有可靠证据，后续可以引用；如果关键问题仍未知，就不能因为“时间紧”直接跳过。\n\n判断能否压缩，可以问：\n\n1. 目标用户和真实任务是否已经足够具体？\n2. 关键价值与不做项是否已被确认？\n3. 用户判断点、风险和授权是否清楚？\n4. 被省略的阶段是否还有未解决问题？\n\n可以合并动作，不能把未知伪装成已知。",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q4",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 171,
+      "routing_heading": "第十一章｜四个动作与 Capstone：做一个能恢复、会停下、可证明的长 Skill",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q5",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "主 Skill 是不是要一次设计完整？如果不完善怎么办？",
+      "answer": "开发前应先写清阶段、输入、产物、Gate 和责任边界，否则真实测试连“错在哪里”都难以判断。\n\n但主 Skill 不可能一把完善。正确迭代是：\n\n```text\n真实任务暴露症状\n→ 保留原始证据\n→ 定位发生原因与漏检原因\n→ 修改 Skill / Knowledge / 状态 / 数据 / 模板 / 测试\n→ 用同一路径回归\n```\n\n只在当前对话里补一句提醒，不会自动改善下一次任务；修复必须进入后续版本会读取的持久资产。",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q5",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 374,
+      "routing_heading": "第十章｜真实用户测试：把一次失败沉淀成下一版能力",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q6",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "怎样保证 Web Search 的结果真实、可用？",
+      "answer": "先把四件事分开：\n\n1. 搜索是否命中一个结果；\n2. 是否读到正文；\n3. 正文是否包含目标主题的有效内容；\n4. 这个来源和内容是否足以支持当前结论。\n\n应用应按来源类型选择读取路径，对正文检查标题、正文长度、异常页、主题命中和关键内容，并保存来源、时间、范围与限制。\n\n审阅台让用户能看到证据和未知，却不能承诺自动消除虚假来源。高责任专业判断仍需要人核验。若只能拿到摘要或二手转述，就降低结论强度，不能把它包装成已取得原文。",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q6",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 294,
+      "routing_heading": "第五章｜搜索、知识与任务记忆：让复杂流程真正跑起来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q7",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "工具技术选型能一次做对吗？",
+      "answer": "通常不能。\n\n更稳妥的路线是：\n\n1. 发现当前环境真正可用的能力；\n2. 用最小任务实测成本、稳定性和输出；\n3. 按内容对象规定默认工具；\n4. 写清何时升级到更重的能力；\n5. 写清失败后何时降级、何时停止。\n\n本案例中，浏览器自动化曾被放在过重的位置。真实使用暴露它对日常搜索成本高、步骤多且不稳定，后来才收敛为动态页面和真实交互验证的兜底能力。",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q7",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 186,
+      "routing_heading": "第五章｜搜索、知识与任务记忆：让复杂流程真正跑起来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q8",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "K、P、E 和 BL 分别是什么？",
+      "answer": "- K（Knowledge Card，知识卡）：记录背景、定义和可核验事实；\n- P（Proposition Card，论点卡）：记录一个可以被支持、反驳或保持存疑的主张；\n- E（Evidence Card，论据卡）：记录支持或削弱某条论点的具体材料；\n- BL（Baseline，研究基线）：某一时点双方共同采用的来源、卡片、未知与判断版本。\n\n例如，“采购团队缺少统一评分口径”可以是一条 P；访谈原话、流程数据和制度文件分别成为 E；相关背景术语放入 K；用户审阅后确认的一组 K/P/E 形成新的 BL。\n\n卡片数量增加不自动代表证据更强。PMO 的 22 → 52 张卡来自同一批 13 个来源的进一步拆分，不能写成新增了 30 个证据来源。",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q8",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 218,
+      "routing_heading": "第六章｜主 Skill：怎样推进、停下和恢复",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q9",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "开发群和 PM 助手分别负责什么？",
+      "answer": "PM 助手保有完整的 6D 产品上下文，适合先把这些问题设计清楚：\n\n- 产品服务谁；\n- 用户怎样完成任务；\n- 哪些地方必须由人判断；\n- 需要什么 Case、能力和工件；\n- 怎样判断 Demo 做对了。\n\n开发群再把交接设计落实为 Workspace 规则、Skill、Knowledge、状态、模板和测试。\n\n开发完成不等于集成测试完成。发布后的真实任务、跨会话恢复、外部动作和用户复验仍需单独取证。",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q9",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 226,
+      "routing_heading": "第十章｜真实用户测试：把一次失败沉淀成下一版能力",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q10",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "切换 Codex 会话，算不算应用版本迭代？",
+      "answer": "不算。\n\n新会话只改变当前对话上下文。同一个应用版本可以服务多个会话。\n\n只有当 Workspace 中的规则、Skill、Knowledge、模板和发布清单被固化成一个可识别快照，并有版本记录时，才形成应用版本。UserDir 中某个任务的状态或工件变化，属于任务版本变化，也不自动等于应用升级。\n\n因此，恢复测试要同时记录应用快照、任务版本、新会话输入、恢复回复、前后状态和允许/禁止动作。",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q10",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 309,
+      "routing_heading": "第十一章｜四个动作与 Capstone：做一个能恢复、会停下、可证明的长 Skill",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q11",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "Demo 阶段需要评测集吗？只能人工测试吗？",
+      "answer": "需要。Ground Truth 就是 Demo 阶段的最小评测集。\n\n原子 GT 检查一个规则，端到端 Journey 检查一段连续工作。测试方法按观察对象选择：\n\n- 语义与专业判断常需要人工；\n- 状态字段和数据一致性适合自动检查；\n- 页面交互可用浏览器自动化；\n- 外部发送、上传和审批要看真实回执；\n- 开放体验仍需用户验收。\n\n自动化负责稳定复现，人工负责开放判断与最终责任，两者不是二选一。若 Case 要求观察 State 或 Side Effect，却拿不到证据，就应判 Not Evaluated，而不是只凭回复判 Pass。",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q11",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 233,
+      "routing_heading": "第十一章｜四个动作与 Capstone：做一个能恢复、会停下、可证明的长 Skill",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q12",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "为什么最终汇报的逻辑很好？是一次生成的吗？",
+      "answer": "不是。\n\nPMO 案例中的汇报逻辑先有 v2，再用决策者视角检查结论强度、单一来源、边界、缺口影响和越权表达，发现 4 个红色、6 个黄色问题；修订为 v3 后，用户才明确确认“按这个逻辑走吧”。\n\n首版内容空、逻辑散或结论过满都很常见。关键不是多说一句“优化一下”，而是给出具体评审问题，并把有效标准沉淀到下一版的流程、Knowledge、模板或测试中。",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q12",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 214,
+      "routing_heading": "第六章｜主 Skill：怎样推进、停下和恢复",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q13",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "可以直接把课程里的 PMO 案例拿去做自己的产品吗？",
+      "answer": "可以借它练方法，不能把它的结论当成你的用户证据。\n\n最好的迁移方式是保留骨架：\n\n```text\n阶段 → Gate → 事实 → 能力 → 工件 → 评测\n```\n\n然后重新完成自己的前三个 D。\n\nToB 项目通常还要补身份认证、权限、数据接入、审计、合规和组织流程。课程里的单路径 Demo 不证明这些生产边界已经具备。",
+      "answer_section_ids": [
+        "section:course.w4-session2.knowledge-memory-search.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q13",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 157,
+      "routing_heading": "第五章｜搜索、知识与任务记忆：让复杂流程真正跑起来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q14",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "原型不满意，可以拿别的工具改完再放回 Agent 吗？",
+      "answer": "可以，但要守住真值和确认链。\n\n推荐流程：\n\n```text\n外部工具提出可审阅设计或改动\n→ 人确认设计方向\n→ 主流程按已确认版本更新\n→ 重新做语义、数据和交互回归\n```\n\n不要让外部工具直接绕过研究基线、用户反馈和产品合同改最终工件。返回主流程时，应说明基于哪个版本改了什么、没有改什么，以及哪些部分需要重新确认。",
+      "answer_section_ids": [
+        "section:course.w4-session2.long-running-main-skill.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q14",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 195,
+      "routing_heading": "第六章｜主 Skill：怎样推进、停下和恢复",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w4-session2.classroom.q15",
+      "course_unit_id": "w4-session2",
+      "qa_type": "classroom_real",
+      "question": "人和 AI 在调研中到底怎样分工？",
+      "answer": "具备相应授权的人负责：\n\n- 定义决策问题、假设和产品主线；\n- 判断证据是否足够；\n- 确认关键 Gate；\n- 决定风险边界和最终结论；\n- 授权对外发送、发布与高责任行动。\n\nAI 负责：\n\n- 发现资料与提供启发；\n- 整理、回链和卡片化材料；\n- 补全主线上的分支与异常 Case；\n- 在已确认合同内执行；\n- 整理轨迹、失败和复盘输入。\n\n人不是逐字修改 AI，而是在关键节点对方向、事实和责任作判断。可以记成一句话：\n\n> **人画骨架、守住判断权；AI 在骨架上找材料、补分支、做执行，再把结果交回人审。**\n\n---\n\n\n- 本 Q&A 的课堂主张来自 W4S2 ASR 和学员提问；\n- 技术口径以最终 6D 设计、Workspace 快照和当前图文版审计为准；\n- PMO 只提供一条历史 L3 单路径试用记录，不代表当前最终快照、所有任务或 37 条 GT 已动态通过；\n- “产品壁垒”和“课程过半仍偏离怎么办”未形成可可靠恢复的课堂回答，因此未补写为讲师原意。",
+      "answer_section_ids": [
+        "section:course.w4-session2.dual-html-and-trial.s3"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q15",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 587,
+      "routing_heading": "第十一章｜四个动作与 Capstone：做一个能恢复、会停下、可证明的长 Skill",
+      "routing_status": "resolved"
+    }
+  ]
+}

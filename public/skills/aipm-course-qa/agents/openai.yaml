@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIPM 课程问答"
+  short_description: "依据已发布课程正文与真实课堂问答做可追溯问题人话解释"
+  default_prompt: "用 $aipm-course-qa 根据已发布的 AIPM 课程证据回答这个问题。"

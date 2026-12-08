@@ -1,0 +1,125 @@
+schema_version: aipm.knowledge.technique-index/v1
+techniques:
+  - technique_id: discover.ost
+    parent_method_id: 6d.discover.1_5
+    name_zh: 机会解决方案树
+    method_family: opportunity_solution_tree
+    origin_type: industry_original
+    originators: [Teresa Torres]
+    source_cards: [src.industry.teresa-torres-ost]
+    adopted_points: [outcome-opportunity-solution-assumption structure]
+    course_changes: [used as one input to opportunity prioritization]
+    status: published
+  - technique_id: discover.odi-opportunity-algorithm
+    parent_method_id: 6d.discover.1_5
+    name_zh: ODI Opportunity Algorithm
+    method_family: outcome_driven_innovation
+    origin_type: industry_original
+    originators: [Tony Ulwick, Strategyn]
+    source_cards: [src.industry.strategyn-odi-opportunity-algorithm]
+    adopted_points: [importance and satisfaction framing]
+    course_changes: []
+    status: source_gap
+  - technique_id: discover.course-opportunity-priority
+    parent_method_id: 6d.discover.1_5
+    name_zh: 课程机会优先级简化式
+    method_family: course_internal
+    origin_type: uncertain
+    originators: []
+    source_cards: [src.internal.course-opportunity-priority]
+    adopted_points: []
+    course_changes: []
+    status: blocked_for_publish
+    block_reason: Formula and lineage must be adjudicated separately from OST and ODI.
+  - technique_id: discover.opportunity-score
+    parent_method_id: 6d.discover.1_5
+    name_zh: Opportunity Score
+    method_family: opportunity_score_propagation
+    origin_type: uncertain
+    originators: [Dan Olsen]
+    source_cards: [src.industry.dan-olsen-opportunity-score]
+    adopted_points: []
+    course_changes: []
+    status: source_gap
+    block_reason: Exact primary source and formula lineage have not been archived.
+  - technique_id: design.connextra-user-story
+    parent_method_id: 6d.design.3_1
+    name_zh: Connextra User Story 句式
+    method_family: user_story
+    origin_type: industry_original
+    originators: [Connextra practitioners]
+    source_cards: [src.industry.connextra-user-story]
+    adopted_points: [role-intent-benefit sentence]
+    course_changes: [kept separate from JTBD]
+    status: published
+  - technique_id: discover.jtbd-family
+    parent_method_id: 6d.discover.1_2
+    name_zh: Jobs to Be Done
+    method_family: jtbd
+    origin_type: uncertain
+    originators: []
+    source_cards: [src.industry.jtbd-family]
+    adopted_points: [progress and context framing]
+    course_changes: []
+    status: source_gap
+  - technique_id: detect.standard-brief
+    parent_method_id: 6d.detect.5_1
+    name_zh: 三层标准简报
+    method_family: six_d_internal
+    origin_type: self_authored
+    originators: [AIPM methodology maintainers]
+    source_cards: [src.internal.detect-execution-contract-v1]
+    adopted_points: [business-product-capability separation]
+    course_changes: []
+    status: published
+  - technique_id: detect.dataset-plan
+    parent_method_id: 6d.detect.5_2
+    name_zh: Dataset Case GT 快照
+    method_family: six_d_internal
+    origin_type: self_authored
+    originators: [AIPM methodology maintainers]
+    source_cards: [src.internal.detect-execution-contract-v1]
+    adopted_points: [dataset-case-GT separation]
+    course_changes: []
+    status: published
+  - technique_id: detect.run-and-evidence
+    parent_method_id: 6d.detect.5_3
+    name_zh: 执行与未评分证据包
+    method_family: six_d_internal
+    origin_type: self_authored
+    originators: [AIPM methodology maintainers]
+    source_cards: [src.internal.detect-execution-contract-v1]
+    adopted_points: [four engines and five evidence planes]
+    course_changes: []
+    status: published
+  - technique_id: detect.scoring-and-review
+    parent_method_id: 6d.detect.5_4
+    name_zh: 评分器、标尺与人工复核
+    method_family: six_d_internal
+    origin_type: self_authored
+    originators: [AIPM methodology maintainers]
+    source_cards: [src.internal.detect-scoring-summary-contract-v1]
+    adopted_points: [criterion-level evidence, calibration, immutable human review]
+    course_changes: []
+    status: published
+  - technique_id: detect.summary-and-decision
+    parent_method_id: 6d.detect.5_5
+    name_zh: 有效结果汇总与受限决策建议
+    method_family: six_d_internal
+    origin_type: self_authored
+    originators: [AIPM methodology maintainers]
+    source_cards: [src.internal.detect-scoring-summary-contract-v1]
+    adopted_points: [valid denominator, hard gate, bad-case card, recommendation boundary]
+    course_changes: []
+    status: published
+  - technique_id: drive.95-percent-threshold
+    parent_method_id: 6d.drive.6_5
+    name_zh: 够用阈值断言
+    method_family: unverified_claim
+    origin_type: uncertain
+    originators: []
+    source_cards: [src.internal.6d-methodology-audit-v1]
+    adopted_points: []
+    course_changes: []
+    status: unverified_claim
+    stable_body_allowed: false

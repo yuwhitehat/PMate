@@ -1,0 +1,14 @@
+schema_version: aipm.skill-templates/v16
+owner_skill: six-d-demo
+templates:
+  - {id: demo-contract, path: assets/templates/demo-contract.md.tpl, purpose: frozen_runtime_and_evaluation_scope, canonical_owner: six-d-demo, report_output: true}
+  - {id: workspace-build-plan, path: assets/templates/workspace-build-plan.md.tpl, purpose: frozen_workspace_design_to_build_execution_plan, canonical_owner: six-d-demo, report_output: true}
+  - {id: workspace-build-report, path: assets/templates/workspace-build-report.md.tpl, purpose: actual_workspace_creation_import_generation_and_validation_evidence, canonical_owner: six-d-demo, report_output: true}
+  - {id: workspace-release-package, path: assets/templates/workspace-release-package.md.tpl, purpose: validated_publishable_workspace_manifest_and_optional_zip_receipt, canonical_owner: six-d-demo, report_output: true}
+  - {id: atomic-case, path: assets/templates/atomic-case.md.tpl, purpose: case_input_and_required_evidence, canonical_owner: six-d-demo, report_output: true}
+  - {id: ground-truth, path: assets/templates/ground-truth.md.tpl, purpose: atomic_behavior_oracle, canonical_owner: six-d-demo, report_output: true}
+  - {id: test-journey, path: assets/templates/test-journey.md.tpl, purpose: end_to_end_stateful_trial, canonical_owner: six-d-demo, report_output: true}
+  - {id: trial-evidence, path: assets/templates/trial-evidence.md.tpl, purpose: observable_trial_evidence, canonical_owner: six-d-demo, report_output: true}
+  - {id: bad-case, path: assets/templates/bad-case.md.tpl, purpose: failure_and_root_layer, canonical_owner: six-d-demo, report_output: true}
+  - {id: iteration-decision, path: assets/templates/iteration-decision.md.tpl, purpose: continue_revise_pivot_stop, canonical_owner: six-d-demo, report_output: true}
+  - {id: detect-readiness, path: assets/templates/detect-readiness.md.tpl, purpose: demo_to_detect_four_package_handoff, canonical_owner: six-d-demo, report_output: true}

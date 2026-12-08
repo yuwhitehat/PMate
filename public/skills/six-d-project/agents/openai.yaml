@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶推进法 项目总览"
+  short_description: "创建或继续真实 AI 产品项目，判断阶段、结果缺口与下一步"
+  default_prompt: "用 $six-d-project 创建或检查我的 AI 产品项目，并给出有证据的下一步建议。"

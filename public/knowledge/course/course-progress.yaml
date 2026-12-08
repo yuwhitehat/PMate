@@ -1,0 +1,47 @@
+schema_version: aipm.knowledge.course-progress/v1
+version: 22.0.0
+methodology_gate_effect: none
+project_gate_write: forbidden
+units:
+- course_unit_id: w1-session1
+  status: published
+  version: 22.0.0
+- course_unit_id: w1-session2
+  status: published
+  version: 22.0.0
+- course_unit_id: w2-session1
+  status: published
+  version: 22.0.0
+- course_unit_id: w2-session2
+  status: published
+  version: 22.0.0
+- course_unit_id: w3-session1
+  status: published
+  version: 22.0.0
+- course_unit_id: w3-session2
+  status: published
+  version: 22.0.0
+- course_unit_id: w4-session1
+  status: published
+  version: 22.0.0
+- course_unit_id: w4-session2
+  status: published
+  version: 22.0.0
+- course_unit_id: w5-session1
+  status: published
+  version: 22.0.0
+- course_unit_id: w5-session2
+  status: published
+  version: 22.0.0
+- course_unit_id: w6-session1
+  status: published
+  version: 22.0.0
+- course_unit_id: w6-session2
+  status: published
+  version: 22.0.0
+- course_unit_id: w7-session1
+  status: published
+  version: 22.0.0
+- course_unit_id: w7-session2
+  status: published
+  version: 22.0.0

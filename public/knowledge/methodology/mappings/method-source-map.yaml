@@ -1,0 +1,112 @@
+schema_version: aipm.knowledge.method-source-map/v1
+relations:
+- method_id: 6d.discover.1_5
+  source_id: src.industry.teresa-torres-ost
+  relationship: adapted
+  adopted_points:
+  - opportunity structure
+  course_changes:
+  - does not reuse OST as a scoring formula
+- method_id: 6d.discover.1_5
+  source_id: src.industry.strategyn-odi-opportunity-algorithm
+  relationship: adapted
+  adopted_points:
+  - importance-satisfaction opportunity framing
+  course_changes:
+  - kept separate from OST and the blocked course simplification
+- method_id: 6d.discover.1_5
+  source_id: src.internal.course-opportunity-priority
+  relationship: related
+  adopted_points:
+  - records the blocked course simplification
+  course_changes:
+  - excluded from stable method formula until adjudicated
+- method_id: 6d.discover.1_5
+  source_id: src.industry.dan-olsen-opportunity-score
+  relationship: related
+  adopted_points:
+  - records the distinct Opportunity Score propagation
+  course_changes:
+  - excluded until the exact primary source and formula lineage are archived
+- method_id: 6d.design.3_1
+  source_id: src.industry.connextra-user-story
+  relationship: adapted
+  adopted_points:
+  - role-intent-benefit sentence
+  course_changes:
+  - classified as User Story and kept separate from JTBD
+- method_id: 6d.detect.5_1
+  source_id: src.internal.detect-execution-contract-v1
+  relationship: combined
+  adopted_points:
+  - three-level standard and immutable standard snapshot
+  course_changes: []
+- method_id: 6d.detect.5_2
+  source_id: src.internal.detect-execution-contract-v1
+  relationship: combined
+  adopted_points:
+  - dataset-case-GT snapshot contract
+  course_changes: []
+- method_id: 6d.detect.5_3
+  source_id: src.internal.detect-execution-contract-v1
+  relationship: combined
+  adopted_points:
+  - execution engines and evidence package
+  course_changes: []
+- method_id: 6d.detect.5_4
+  source_id: src.internal.detect-scoring-summary-contract-v1
+  relationship: combined
+  adopted_points:
+  - grader-rubric separation
+  - calibration
+  - human review
+  course_changes: []
+- method_id: 6d.detect.5_5
+  source_id: src.internal.detect-scoring-summary-contract-v1
+  relationship: combined
+  adopted_points:
+  - valid denominator
+  - bad-case card
+  - decision recommendation
+  course_changes: []
+- method_id: 6d.drive.6_1
+  source_id: src.internal.drive-release-contract-v1
+  relationship: combined
+  adopted_points:
+  - release identity, approval scope and readback binding
+  course_changes: []
+- method_id: 6d.drive.6_2
+  source_id: src.internal.drive-release-contract-v1
+  relationship: combined
+  adopted_points:
+  - stable cohort rollout, state compatibility, rollback and compensation
+  course_changes: []
+- method_id: 6d.drive.6_3
+  source_id: src.internal.drive-observability-iteration-contract-v1
+  relationship: combined
+  adopted_points:
+  - two-layer observability
+  - task state aggregation
+  - metric calculation contract
+  course_changes: []
+- method_id: 6d.drive.6_4
+  source_id: src.internal.drive-observability-iteration-contract-v1
+  relationship: combined
+  adopted_points:
+  - rule candidates and independent random sampling
+  - Bad Case admission
+  course_changes: []
+- method_id: 6d.drive.6_5
+  source_id: src.internal.drive-observability-iteration-contract-v1
+  relationship: combined
+  adopted_points:
+  - testable root-cause hypotheses
+  - repair, retention and safety validation
+  course_changes: []
+- method_id: 6d.drive.6_6
+  source_id: src.internal.drive-observability-iteration-contract-v1
+  relationship: combined
+  adopted_points:
+  - evidence-bound change package
+  - human-controlled iteration decision
+  course_changes: []

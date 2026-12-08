@@ -1,0 +1,114 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w4-session1
+title: Demo：把产品合同装进可运行 Workspace
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w4s1
+  source_sha256: 0d9961c5e01c12bcecabe904089689697eda8ee1cab9cb2a3447e382de741bba
+  runtime_sha256: 5c07a28b5b98d22eeb46960a5fd5840e2b0b3c41784e4f747f70ec9a5e876ae3
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 1
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 38
+  resolved: 37
+  knowledge_not_ready: 1
+- qa_type: editorial_selected
+  path: qa/editorial-selected.json
+  count: 35
+  resolved: 34
+  knowledge_not_ready: 1
+projection_patches: []
+topics:
+- topic_id: demo-four-loops
+  keywords:
+  - Demo
+  - Ground Truth
+  - Test Journey
+  - Trial
+  method_refs:
+  - 6d.demo.4_1
+  - 6d.demo.4_2
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w4-session1.demo-four-loops.s1
+  - section:course.w4-session1.demo-four-loops.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 84
+- topic_id: workspace-components
+  keywords:
+  - Workspace
+  - Knowledge
+  - Memory
+  - Script
+  - Skill
+  method_refs:
+  - 6d.demo.4_3
+  - 6d.design.3_6
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w4-session1.workspace-components.s1
+  - section:course.w4-session1.workspace-components.s2
+  - section:course.w4-session1.workspace-components.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 204
+- topic_id: bad-case-iteration
+  keywords:
+  - Bad Case
+  - 回归
+  - 迭代
+  - Gate
+  method_refs:
+  - 6d.demo.4_4
+  - 6d.demo.4_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w4-session1.bad-case-iteration.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 54
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

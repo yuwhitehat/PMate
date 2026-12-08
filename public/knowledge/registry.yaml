@@ -1,0 +1,53 @@
+schema_version: aipm.knowledge.router/v1
+knowledge_version: 22.0.0
+status: published
+domains:
+  - domain_id: methodology
+    owner_package: pm-6d
+    registry_ref: packages/pm-6d/knowledge/methodology/registry.yaml
+    domain_authority: primary
+    authority_scope: method_truth
+    status: published
+    intents: [pm_execution, method_explanation, provenance_lookup]
+  - domain_id: cases
+    owner_package: cases
+    registry_ref: packages/cases/knowledge/cases/registry.yaml
+    domain_authority: primary
+    authority_scope: method_application
+    status: published
+    intents: [case_lookup]
+    not_ready_error: knowledge_not_ready
+  - domain_id: course
+    owner_package: aipm-course
+    registry_ref: packages/aipm-course/knowledge/course/registry.yaml
+    domain_authority: primary
+    authority_scope: method_explanation
+    status: published
+    intents: [course_qa, learning]
+    not_ready_error: knowledge_not_ready
+retrieval_contract:
+  select_exactly_one_primary_domain: true
+  min_sections: 1
+  max_sections: 3
+  add_source_cards_only_for_provenance: true
+intent_routes:
+  - {intent: pm_execution, primary_domain: methodology}
+  - {intent: method_explanation, primary_domain: methodology}
+  - {intent: provenance_lookup, primary_domain: methodology}
+  - {intent: case_lookup, primary_domain: cases}
+  - {intent: course_qa, primary_domain: course}
+  - {intent: learning, primary_domain: course}
+dependency_policy:
+  allowed_edges:
+    - {from: cases, to: methodology, via: method_id}
+    - {from: course, to: methodology, via: method_id}
+  forbidden_edges:
+    - {from: methodology, to: cases}
+    - {from: methodology, to: course}
+    - {from: cases, to: course}
+    - {from: course, to: cases}
+failure_policy:
+  error: knowledge_not_ready
+  fallback_to_production_source: forbidden
+  fallback_to_model_memory: forbidden
+  fallback_to_other_domain: forbidden

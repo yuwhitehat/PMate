@@ -1,0 +1,39 @@
+source_id: src.internal.6d-methodology-audit-v1
+title: AIPM 6D 方法论与出处索引 v1
+creator: AIPM course maintainers
+source_kind: audit_record
+canonical_url: null
+local_original_ref: cold.audit.methodology-v1
+evidence_level: L4
+language: zh
+publication_or_version: v1
+license_or_usage: internal_only
+adopted_by_methods:
+  - 6d.discover.1_1
+  - 6d.discover.1_2
+  - 6d.discover.1_3
+  - 6d.discover.1_4
+  - 6d.discover.1_5
+  - 6d.define.2_1
+  - 6d.define.2_2
+  - 6d.define.2_3
+  - 6d.define.2_4
+  - 6d.define.2_5
+  - 6d.design.3_1
+  - 6d.design.3_2
+  - 6d.design.3_3
+  - 6d.design.3_4
+  - 6d.design.3_5
+  - 6d.design.3_6
+  - 6d.design.3_7
+  - 6d.demo.4_1
+  - 6d.demo.4_2
+  - 6d.demo.4_3
+  - 6d.demo.4_4
+  - 6d.demo.4_5
+  - 6d.detect.5_1
+  - 6d.detect.5_2
+  - 6d.detect.5_3
+notes: Runtime summary card; it does not copy the cold source or prove an external origin.
+last_verified_at: 2026-08-10
+

@@ -1,0 +1,64 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w2-session1.classroom.q1",
+      "course_unit_id": "w2-session1",
+      "qa_type": "classroom_real",
+      "question": "如果助手生成的报告是错的，能不能让它说对？",
+      "answer": "可以通过更好的上下文、更好的 Skill、更好的反例、更好的评测，让它越来越接近正确。但在当前阶段，尤其是 PM 判断这种复杂场景里，不应该把目标设成“工具一次性替你说对”。产品经理仍然要作为中间判断者，审它的证据、结论和边界。\n\n这和 AI 写代码很像。工具会越来越强，但架构师仍然要看方案、看边界、看异常、看责任。产品经理也是一样。",
+      "answer_section_ids": [],
+      "answer_authority_ref": null,
+      "source_question_id": "Q1",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "knowledge_not_ready_insufficient_semantic_support",
+      "routing_score": 80,
+      "routing_heading": "十四、别问愿不愿意用，要问过去怎么做",
+      "routing_status": "knowledge_not_ready"
+    },
+    {
+      "qa_id": "qa.w2-session1.classroom.q2",
+      "course_unit_id": "w2-session1",
+      "qa_type": "classroom_real",
+      "question": "这门课是不是要教大家搭 Agent、写 Skill、接 MCP？",
+      "answer": "会讲，但不是这节课。\n\n第二、三周的重点，是产品判断和 6D 里的产品工作。如何搭 Agent、如何调 Skill、如何设计 MCP、如何让用户使用这些能力，会在后面的构建阶段展开。\n\n如果这一节就把每个方法论、每个 Skill、每个技术实现都讲完，课程会失去主线。对这一阶段来说，最重要的是先知道产品该怎么判断。",
+      "answer_section_ids": [],
+      "answer_authority_ref": null,
+      "source_question_id": "Q2",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "knowledge_not_ready_insufficient_semantic_support",
+      "routing_score": 55,
+      "routing_heading": "十三、ToC 第一问：先看用户现在怎么解决",
+      "routing_status": "knowledge_not_ready"
+    },
+    {
+      "qa_id": "qa.w2-session1.classroom.q3",
+      "course_unit_id": "w2-session1",
+      "qa_type": "classroom_real",
+      "question": "AI PM 助手本身是不是最终产品？",
+      "answer": "不是。它也是一个不断迭代的课程工具和课堂演示体。当前工具仍处于课程演示和迭代阶段，这恰好能让学员看到一个 AI 产品从 Demo 到可用，再到可规模化之间的差距。\n\n课堂里也专门提醒：不要把 Demo 当成后面能够直接发布的东西。\n\nDemo 能证明一段路径可跑，不代表产品可发布；报告能说明一个想法可讨论，不代表机会可立项；助手能生成一份材料，不代表产品经理可以不判断。\n\n这一节最终要带走的，不是某个模板，而是一条工作原则：\n\n> AI 负责把事情往前推，人负责判断这个结果能不能被承担。\n\n这就是 Discover 阶段最重要的训练。",
+      "answer_section_ids": [
+        "section:course.w2-session1.tob-discovery.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q3",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 106,
+      "routing_heading": "十、ToB 第一问：先别问功能，先问企业里谁说了算",
+      "routing_status": "resolved"
+    }
+  ]
+}

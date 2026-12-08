@@ -1,0 +1,28 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: aipm.knowledge.source-card/v1
+type: object
+required:
+  - source_id
+  - title
+  - creator
+  - source_kind
+  - evidence_level
+  - license_or_usage
+  - adopted_by_methods
+  - last_verified_at
+properties:
+  source_id: {type: string, pattern: ^src\.}
+  title: {type: string, minLength: 1}
+  creator: {type: string, minLength: 1}
+  source_kind: {enum: [official_method, standard, paper, official_docs, internal_practice, audit_record]}
+  canonical_url: {type: [string, "null"]}
+  local_original_ref: {type: [string, "null"]}
+  evidence_level: {enum: [L1, L2, L3, L4]}
+  language: {enum: [zh, en, mixed]}
+  license_or_usage: {enum: [link_only, excerpt_allowed, internal_only, needs_review]}
+  adopted_by_methods:
+    type: array
+    items: {type: string}
+  last_verified_at: {type: string, format: date}
+additionalProperties: true
+

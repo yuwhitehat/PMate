@@ -1,0 +1,37 @@
+schema_version: aipm.knowledge.case/v1
+case_id: case.w5s2.smart-advisor
+title: 智能投顾
+status: published
+intent_gate: case_lookup
+not_user_fact_notice: true
+covered_stages: [discover, define, design, demo]
+method_refs: [6d.discover.1_4, 6d.define.2_4, 6d.design.3_6, 6d.demo.4_1, 6d.demo.4_2, 6d.demo.4_3, 6d.demo.4_4]
+canonical_assets:
+  - {asset_id: smart-advisor.card, role: sanitized_case_card, path: case-card.md, section_refs: [case.w5s2.smart-advisor.overview]}
+  - {asset_id: smart-advisor.evidence, role: bounded_evidence_summary, path: artifacts/evidence-summary.md, section_refs: [case.w5s2.smart-advisor.evidence]}
+topics: [case.smart-advisor.high-risk-agent]
+data_classification: sanitized
+retrieval:
+  intent_gate: case_lookup
+  default_load: summary_only
+  min_sections: 1
+  max_sections: 3
+  max_assets_per_turn: 2
+  historical_fallback: forbidden
+  production_source_fallback: forbidden
+  broken_ref_or_hash_conflict: knowledge_not_ready
+evidence:
+  version: separated-snapshot-ledger-v1
+  environment: static_design_plus_testing_snapshot_plus_later_dev
+  observed_at: 2026-08-10
+  evidence_level: separated_multi_snapshot_evidence
+  snapshots: [workspace-v0.1, version-39-testing, later-dev]
+  merge_as_single_current_version: false
+  verified_claims: [workspace_v0_1_is_an_early_design_snapshot, version_39_is_testing_not_public_market_prod, later_dev_contains_k15_k16_and_other_changes]
+  not_proven: [investment_advice, automated_trading, return_validation, single_complete_current_version, long_term_profitability]
+exclusions: [portfolio_records, transaction_records, raw_conversation_csv, scripts_tree, gt_answers, oracle_answers, fixture_answers, archived_versions, course_materials]
+governance:
+  owner: course-product-owner
+  projection_policy: sanitized_teaching_summary
+  source_refs: [cold.cases.index-v1, cold.case.smart-advisor.discover-index-v0.8, cold.case.smart-advisor.define-index-v2.0, cold.case.smart-advisor.design-index-v1.0, cold.case.smart-advisor.demo-index-v0.12, cold.case.smart-advisor.fact-ledger-v1]
+  last_verified_at: 2026-08-10

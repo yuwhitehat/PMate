@@ -1,0 +1,132 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "source_question_sha256": "e07c51e73de056e82fc922bfaff46902b912842370647da1b5ab643fda93079f",
+  "records": [
+    {
+      "qa_id": "qa.w7-session2.classroom.qa01",
+      "course_unit_id": "w7-session2",
+      "qa_type": "classroom_real",
+      "question": "产品经理要怎样向技术团队提可观测需求？",
+      "answer": "先写清记录、加工、统计三件事：记录把任务身份、版本、关键操作、终态和外部权威读回关联起来；加工把事实标签与需要责任人裁决的判断候选分开；统计按冻结的分子、分母、周期和维度汇总。权限、审计、保留和删除是共同底座，平台不能代替业务负责人定义完成标准或批准红线。",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md",
+      "source_question_id": "chat-21:27-observability-platform+chat-21:27-pm-assistant-boundary",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂聊天中的真实问题合并、去口语并按五角色终签图文稿校正答案；未新增课堂结论。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；工具能力按实际版本核验，产品标准与裁决边界服从终签正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "课堂 Q&A：落地时最常遇到的六个问题",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa02",
+      "course_unit_id": "w7-session2",
+      "qa_type": "classroom_real",
+      "question": "埋点应该一开始设计，还是上线后再补？",
+      "answer": "产品完成标准、关键动作、安全边界和显式反馈入口应在 Define、Design、Detect 阶段进入记录设计；上线后遇到新的高价值问题可以增补。新增前仍要写用途、最小必要字段、访问者、保留期限和版本，前后口径不同就分开统计。",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md",
+      "source_question_id": "chat-21:28-instrumentation-timing",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂聊天中的真实问题合并、去口语并按五角色终签图文稿校正答案；未新增课堂结论。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；工具能力按实际版本核验，产品标准与裁决边界服从终签正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "课堂 Q&A：落地时最常遇到的六个问题",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa03",
+      "course_unit_id": "w7-session2",
+      "qa_type": "classroom_real",
+      "question": "B 端私有化、数据不出域时还能做大盘和排查吗？",
+      "answer": "可以，但记录、加工、统计和排查能力也要建在客户允许的数据域内。私有化不自动等于数据不出域，更不等于交付方自动有权进入；要逐项核验模型接口、遥测、远程支持、导出和备份，并由客户侧责任人批准访问、保留、删除和审计规则。拿不到授权证据时只能写无法确认。",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md",
+      "source_question_id": "chat-21:29-private-deployment-data-domain+chat-21:31-data-does-not-leave-domain",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂聊天中的真实问题合并、去口语并按五角色终签图文稿校正答案；未新增课堂结论。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；工具能力按实际版本核验，产品标准与裁决边界服从终签正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "课堂 Q&A：落地时最常遇到的六个问题",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa04",
+      "course_unit_id": "w7-session2",
+      "qa_type": "classroom_real",
+      "question": "有了可观测平台，业务标签会自动出现吗？",
+      "answer": "不会。平台能提供 Trace、规则加工、查询和统计，但不知道产品何时才算做成。确定性规则可生成事实标签；完成或红线类业务判断只能先形成候选，再由有权责任人回证据裁决。任务总判定保持通过、失败、待确认，待确认原因再区分等待责任人裁决与证据不足或冲突。",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md",
+      "source_question_id": "chat-21:27-observability-platform#business-label-responsibility",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂聊天中的真实问题合并、去口语并按五角色终签图文稿校正答案；未新增课堂结论。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；工具能力按实际版本核验，产品标准与裁决边界服从终签正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "课堂 Q&A：落地时最常遇到的六个问题",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa05",
+      "course_unit_id": "w7-session2",
+      "qa_type": "classroom_real",
+      "question": "发现根因后，优先改工程、Prompt，还是微调模型？",
+      "answer": "先改最接近根因、最好验证、最好回退的一层。产品合同、上下文、知识、Prompt、Skill、工具参数、权限、工作流、外部依赖或发布版本有问题，就先修对应层；只有跨场景重复验证显示稳定模型能力缺口，且数据、成本和回退方案充分时，才讨论模型升级或微调。",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md",
+      "source_question_id": "chat-21:37-engineering-model-or-finetuning",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂聊天中的真实问题合并、去口语并按五角色终签图文稿校正答案；未新增课堂结论。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；工具能力按实际版本核验，产品标准与裁决边界服从终签正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "课堂 Q&A：落地时最常遇到的六个问题",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w7-session2.classroom.qa06",
+      "course_unit_id": "w7-session2",
+      "qa_type": "classroom_real",
+      "question": "用 LangSmith 这类工具能直接完成整套线上观测与迭代吗？",
+      "answer": "这类工具可以作为记录、组织和查看运行事实的基础，但业务标准、标签口径、责任人确认、三类验证、变更审批和发布裁决仍需团队补齐。具体能力必须按实际版本和部署方式核验，不能把课堂时点的回答写成永久承诺。",
+      "answer_section_ids": [
+        "section:course.w7-session2.w7s2-classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/illustrated-blog.md",
+      "source_question_id": "chat-22:02-langsmith",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂聊天中的真实问题合并、去口语并按五角色终签图文稿校正答案；未新增课堂结论。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；工具能力按实际版本核验，产品标准与裁决边界服从终签正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "课堂 Q&A：落地时最常遇到的六个问题",
+      "routing_status": "resolved"
+    }
+  ]
+}

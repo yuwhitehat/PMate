@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶推进法 评测（评测执行）"
+  short_description: "设计三层评测标准与数据集，受控执行并形成未评分待评证据集"
+  default_prompt: "用 $six-d-detect 设计并执行证据完整的评测，逐项评分、组织人审并形成可追溯建议；建议不等于批准，不得自动发布。"

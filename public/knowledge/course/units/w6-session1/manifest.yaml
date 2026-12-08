@@ -1,0 +1,131 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w6-session1
+title: Detect：从评测标准到未评分执行证据
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w6s1
+  source_sha256: c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de
+  runtime_sha256: c200785f2ced62713971834b93db0ad1f6cdfd1e9fcdbab8c42d8864200e98de
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+- path: supplements/final-script.md
+  role: final_script
+  source_id: course_w6s1_final_script
+  source_sha256: 2df4378b230bc07765c8e3e2b793ca98b76dad0975de51ce9261c4b52df6300a
+  runtime_sha256: b2d89acc4a09ebfc5e2039d94475ca74702fbf906ea02e0be78093d8070db1df
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+- path: supplements/visual-companion-text.md
+  role: owner_visual_companion
+  source_id: course_w6s1_visual_text
+  source_sha256: 54fbd53208cb3b0f377b20d4d4e440c79cafd7e2ce8dd9d47a65cf35895d56f6
+  runtime_sha256: 54fbd53208cb3b0f377b20d4d4e440c79cafd7e2ce8dd9d47a65cf35895d56f6
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- final_script
+- owner_visual_companion
+- classroom_real
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 9
+  resolved: 9
+  knowledge_not_ready: 0
+projection_patches: []
+topics:
+- topic_id: three-level-standards
+  keywords:
+  - 业务
+  - 产品
+  - 能力
+  - 主指标
+  - 红线
+  method_refs:
+  - 6d.detect.5_1
+  - 6d.design.3_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session1.three-level-standards.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 75
+- topic_id: dataset-case-ground-truth
+  keywords:
+  - Application
+  - Dataset
+  - Case
+  - Ground Truth
+  - 扩题
+  method_refs:
+  - 6d.detect.5_2
+  - 6d.demo.4_1
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session1.dataset-case-ground-truth.s1
+  - section:course.w6-session1.dataset-case-ground-truth.s2
+  - section:course.w6-session1.dataset-case-ground-truth.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 138
+- topic_id: execution-and-pending-evidence
+  keywords:
+  - 执行引擎
+  - 三快照
+  - 五观察面
+  - pending
+  method_refs:
+  - 6d.detect.5_3
+  - 6d.demo.4_2
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w6-session1.execution-and-pending-evidence.s1
+  - section:course.w6-session1.execution-and-pending-evidence.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 30
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

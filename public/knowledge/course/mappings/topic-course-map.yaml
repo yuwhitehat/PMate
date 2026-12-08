@@ -1,0 +1,757 @@
+schema_version: aipm.knowledge.course-topic-map/v1
+topics:
+- course_unit_id: w1-session1
+  topic_id: agent-and-agentic-ai
+  section_refs:
+  - section:course.w1-session1.agent-and-agentic-ai.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Agent
+  - Agentic AI
+  - Workflow
+  - Skill
+  user_query_variants:
+  - Agent 和 Agentic AI 到底有什么区别？
+- course_unit_id: w1-session1
+  topic_id: six-d-entry
+  section_refs:
+  - section:course.w1-session1.six-d-entry.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 6D
+  - Discover
+  - Define
+  - Design
+  user_query_variants:
+  - 第一次学 6D 应该从哪一节开始？
+- course_unit_id: w1-session1
+  topic_id: human-ai-decision-boundary
+  section_refs:
+  - section:course.w1-session1.human-ai-decision-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 决策
+  - 证据
+  - Owner
+  - Gate
+  - 产品
+  user_query_variants:
+  - AI 和产品经理分别负责什么决定？
+- course_unit_id: w1-session2
+  topic_id: six-d-evidence-chain
+  section_refs:
+  - section:course.w1-session2.six-d-evidence-chain.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 证据
+  - 假设
+  - 决定
+  - 交接
+  user_query_variants:
+  - 6D 的假设、证据和决定怎样串起来？
+- course_unit_id: w1-session2
+  topic_id: demo-and-evaluation-boundary
+  section_refs:
+  - section:course.w1-session2.demo-and-evaluation-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Demo
+  - Detect
+  - 评测
+  - 原型
+  user_query_variants:
+  - 原型跑通和评测通过有什么区别？
+- course_unit_id: w1-session2
+  topic_id: drive-boundary
+  section_refs:
+  - section:course.w1-session2.drive-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Drive
+  - 飞轮
+  - 迭代
+  - 边界
+  user_query_variants:
+  - Drive 飞轮和普通迭代的边界在哪里？
+- course_unit_id: w2-session1
+  topic_id: tob-discovery
+  section_refs:
+  - section:course.w2-session1.tob-discovery.s1
+  - section:course.w2-session1.tob-discovery.s2
+  - section:course.w2-session1.tob-discovery.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - ToB
+  - 干系人
+  - 访谈
+  - 影子工作流
+  user_query_variants:
+  - 企业客户访谈和影子工作流怎么做？
+- course_unit_id: w2-session1
+  topic_id: toc-discovery
+  section_refs:
+  - section:course.w2-session1.toc-discovery.s1
+  - section:course.w2-session1.toc-discovery.s2
+  - section:course.w2-session1.toc-discovery.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - ToC
+  - 市场
+  - 用户
+  - 竞品
+  user_query_variants:
+  - 个人产品怎样做市场、用户和竞品发现？
+- course_unit_id: w2-session1
+  topic_id: four-opportunity-gates
+  section_refs:
+  - section:course.w2-session1.four-opportunity-gates.s1
+  - section:course.w2-session1.four-opportunity-gates.s2
+  - section:course.w2-session1.four-opportunity-gates.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 技术
+  - 容错
+  - ROI
+  - 合规
+  user_query_variants:
+  - AI 机会的技术、容错、ROI、合规四道门在哪讲？
+- course_unit_id: w2-session2
+  topic_id: p0-jtbd-dmu
+  section_refs:
+  - section:course.w2-session2.p0-jtbd-dmu.s1
+  - section:course.w2-session2.p0-jtbd-dmu.s2
+  - section:course.w2-session2.p0-jtbd-dmu.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - P0
+  - JTBD
+  - DMU
+  - 输入回执
+  user_query_variants:
+  - P0、JTBD 和 DMU 怎么一起确定？
+- course_unit_id: w2-session2
+  topic_id: story-map-and-mvp
+  section_refs:
+  - section:course.w2-session2.story-map-and-mvp.s1
+  - section:course.w2-session2.story-map-and-mvp.s2
+  - section:course.w2-session2.story-map-and-mvp.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Story Map
+  - MVP
+  - 范围
+  - 边界
+  user_query_variants:
+  - Story Map 怎样帮助收敛 MVP 范围？
+- course_unit_id: w2-session2
+  topic_id: success-and-decision-package
+  section_refs:
+  - section:course.w2-session2.success-and-decision-package.s1
+  - section:course.w2-session2.success-and-decision-package.s2
+  - section:course.w2-session2.success-and-decision-package.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 成功标准
+  - 决策包
+  - 安全
+  - 对齐
+  user_query_variants:
+  - 成功标准和决策包应该怎样对齐？
+- course_unit_id: w3-session1
+  topic_id: product-form-and-journey
+  section_refs:
+  - section:course.w3-session1.product-form-and-journey.s1
+  - section:course.w3-session1.product-form-and-journey.s2
+  - section:course.w3-session1.product-form-and-journey.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 产品形态
+  - 3P
+  - Journey
+  user_query_variants:
+  - 产品形态和用户旅程在哪里讲？
+- course_unit_id: w3-session1
+  topic_id: hta-user-flow
+  section_refs:
+  - section:course.w3-session1.hta-user-flow.s1
+  - section:course.w3-session1.hta-user-flow.s2
+  - section:course.w3-session1.hta-user-flow.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - HTA
+  - User Flow
+  - 关键状态
+  - 恢复
+  user_query_variants:
+  - HTA 和 User Flow 怎样覆盖关键状态与恢复？
+- course_unit_id: w3-session1
+  topic_id: capability-and-prd
+  section_refs:
+  - section:course.w3-session1.capability-and-prd.s1
+  - section:course.w3-session1.capability-and-prd.s2
+  - section:course.w3-session1.capability-and-prd.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 能力
+  - 验收
+  - PRD
+  - 变更
+  user_query_variants:
+  - 能力验收条件怎样写进 PRD？
+- course_unit_id: w3-session2
+  topic_id: use-case-and-dialogue
+  section_refs:
+  - section:course.w3-session2.use-case-and-dialogue.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Use Case
+  - Dialogue Example
+  - CUI
+  user_query_variants:
+  - Use Case 和对话样例怎样配套设计？
+- course_unit_id: w3-session2
+  topic_id: prototype-and-capability
+  section_refs:
+  - section:course.w3-session2.prototype-and-capability.s1
+  - section:course.w3-session2.prototype-and-capability.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - HTML
+  - 原型
+  - Agent
+  - 能力
+  user_query_variants:
+  - HTML 原型怎样验证 Agent 能力？
+- course_unit_id: w3-session2
+  topic_id: three-pillar-evaluation
+  section_refs:
+  - section:course.w3-session2.three-pillar-evaluation.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 结果
+  - 过程
+  - 可信
+  - 安全
+  user_query_variants:
+  - 结果、过程、可信三类评测怎样组织？
+- course_unit_id: w4-session1
+  topic_id: demo-four-loops
+  section_refs:
+  - section:course.w4-session1.demo-four-loops.s1
+  - section:course.w4-session1.demo-four-loops.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Demo
+  - Ground Truth
+  - Test Journey
+  - Trial
+  user_query_variants:
+  - Demo 的 Ground Truth、Test Journey 和 Trial 四个循环在哪讲？
+- course_unit_id: w4-session1
+  topic_id: workspace-components
+  section_refs:
+  - section:course.w4-session1.workspace-components.s1
+  - section:course.w4-session1.workspace-components.s2
+  - section:course.w4-session1.workspace-components.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Workspace
+  - Knowledge
+  - Memory
+  - Script
+  - Skill
+  user_query_variants:
+  - Workspace 里的 Knowledge、Memory、Script、Skill 怎么分工？
+- course_unit_id: w4-session1
+  topic_id: bad-case-iteration
+  section_refs:
+  - section:course.w4-session1.bad-case-iteration.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Bad Case
+  - 回归
+  - 迭代
+  - Gate
+  user_query_variants:
+  - Bad Case 怎样进入回归和迭代？
+- course_unit_id: w4-session2
+  topic_id: long-running-main-skill
+  section_refs:
+  - section:course.w4-session2.long-running-main-skill.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 长流程
+  - 主 Skill
+  - 可重入
+  - 确认门
+  user_query_variants:
+  - 长流程主 Skill 怎样做到可重入和确认？
+- course_unit_id: w4-session2
+  topic_id: knowledge-memory-search
+  section_refs:
+  - section:course.w4-session2.knowledge-memory-search.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 搜索
+  - 薄知识
+  - 任务记忆
+  - UserDir
+  user_query_variants:
+  - 搜索、薄知识和任务记忆怎样配合？
+- course_unit_id: w4-session2
+  topic_id: dual-html-and-trial
+  section_refs:
+  - section:course.w4-session2.dual-html-and-trial.s1
+  - section:course.w4-session2.dual-html-and-trial.s2
+  - section:course.w4-session2.dual-html-and-trial.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - HTML
+  - Playwright
+  - Bad Case
+  - Capstone
+  user_query_variants:
+  - W4S2 Capstone 和真实用户测试在哪里讲？
+- course_unit_id: w5-session1
+  topic_id: enterprise-ai-pmo
+  section_refs:
+  - section:course.w5-session1.enterprise-ai-pmo.s1
+  - section:course.w5-session1.enterprise-ai-pmo.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 企业
+  - AI PMO
+  - ToB
+  user_query_variants:
+  - 企业 AI PMO 的完整案例在哪里讲？
+- course_unit_id: w5-session1
+  topic_id: mcp-tool-permission
+  section_refs:
+  - section:course.w5-session1.mcp-tool-permission.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - MCP
+  - Tool
+  - 权限
+  - Schema
+  user_query_variants:
+  - MCP、Tool、权限和 Schema 怎样配合？
+- course_unit_id: w5-session1
+  topic_id: skill-and-testing
+  section_refs:
+  - section:course.w5-session1.skill-and-testing.s1
+  - section:course.w5-session1.skill-and-testing.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Skill
+  - GT
+  - Testing
+  - 回归
+  user_query_variants:
+  - Skill、Ground Truth 和回归测试怎样串起来？
+- course_unit_id: w5-session2
+  topic_id: composite-agent-foundation
+  section_refs:
+  - section:course.w5-session2.composite-agent-foundation.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 综合 Agent
+  - Workspace
+  - UserDir
+  - Knowledge
+  - Memory
+  user_query_variants:
+  - 综合 Agent 的 Workspace 和 UserDir 底座在哪讲？
+- course_unit_id: w5-session2
+  topic_id: subagent-object-chain
+  section_refs:
+  - section:course.w5-session2.subagent-object-chain.s1
+  - section:course.w5-session2.subagent-object-chain.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 主责 Skill
+  - Subagent
+  - 对象链
+  user_query_variants:
+  - 主责 Skill、Subagent 和对象链是什么关系？
+- course_unit_id: w5-session2
+  topic_id: five-observations-five-gates
+  section_refs:
+  - section:course.w5-session2.five-observations-five-gates.s1
+  - section:course.w5-session2.five-observations-five-gates.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - GT
+  - 五观察面
+  - 五道 Gate
+  user_query_variants:
+  - 五观察面和五道 Gate 怎样定位失败？
+- course_unit_id: w6-session1
+  topic_id: three-level-standards
+  section_refs:
+  - section:course.w6-session1.three-level-standards.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 业务
+  - 产品
+  - 能力
+  - 主指标
+  - 红线
+  user_query_variants:
+  - 三层评测标准在哪里讲？
+- course_unit_id: w6-session1
+  topic_id: dataset-case-ground-truth
+  section_refs:
+  - section:course.w6-session1.dataset-case-ground-truth.s1
+  - section:course.w6-session1.dataset-case-ground-truth.s2
+  - section:course.w6-session1.dataset-case-ground-truth.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Application
+  - Dataset
+  - Case
+  - Ground Truth
+  - 扩题
+  user_query_variants:
+  - Dataset、Case 和 Ground Truth 有什么关系？
+- course_unit_id: w6-session1
+  topic_id: execution-and-pending-evidence
+  section_refs:
+  - section:course.w6-session1.execution-and-pending-evidence.s1
+  - section:course.w6-session1.execution-and-pending-evidence.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 执行引擎
+  - 三快照
+  - 五观察面
+  - pending
+  user_query_variants:
+  - 四种执行引擎和待评证据在哪里讲？
+- course_unit_id: w6-session2
+  topic_id: scoring-contract
+  section_refs:
+  - section:course.w6-session2.scoring-contract.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 独立评分
+  - 对比评分
+  - 维度
+  - 标尺
+  - Rubric
+  user_query_variants:
+  - 独立评分、对比评分和 Rubric 在哪里讲？
+- course_unit_id: w6-session2
+  topic_id: grader-selection
+  section_refs:
+  - section:course.w6-session2.grader-selection.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 人工评分
+  - 确定性规则
+  - LLM-as-Judge
+  - Judge
+  - 判断合同
+  user_query_variants:
+  - 人工、规则和 LLM-as-Judge 应该怎么选？
+- course_unit_id: w6-session2
+  topic_id: calibration-and-review
+  section_refs:
+  - section:course.w6-session2.calibration-and-review.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 校准
+  - 一致性
+  - 置信度
+  - 人审
+  - 有效分
+  user_query_variants:
+  - Judge 校准、置信度和人工复核在哪里讲？
+- course_unit_id: w6-session2
+  topic_id: report-and-bad-case
+  section_refs:
+  - section:course.w6-session2.report-and-bad-case.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 评测报告
+  - 有效分母
+  - 硬门
+  - Bad Case
+  - 问题卡
+  user_query_variants:
+  - 评测报告和 Bad Case 问题卡怎么做？
+- course_unit_id: w6-session2
+  topic_id: release-recommendation
+  section_refs:
+  - section:course.w6-session2.release-recommendation.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 发布建议
+  - GO
+  - NO-GO
+  - REVIEW_PENDING
+  - Owner
+  user_query_variants:
+  - 发布建议为什么不等于发布批准？
+- course_unit_id: w6-session2
+  topic_id: classroom-qa
+  section_refs:
+  - section:course.w6-session2.classroom-qa.s1
+  routing_basis: manual_qa_heading_override
+  keywords:
+  - 课堂问答
+  - '241'
+  - 240多道
+  - HTML
+  - Harness
+  user_query_variants:
+  - W6S2 的课堂问答在哪里？
+  - 240 多道评测题是怎么来的？
+- course_unit_id: w7-session1
+  topic_id: release-object-and-identity
+  section_refs:
+  - section:course.w7-session1.release-object-and-identity.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 到底发布什么
+  - 完整发布组合
+  - 发布快照
+  - Release ID
+  - 八类发布对象
+  user_query_variants:
+  - Agent 上线时到底要冻结哪些东西？
+  - 评测版和上线版怎样证明是同一个完整组合？
+- course_unit_id: w7-session1
+  topic_id: first-release-real-environment
+  section_refs:
+  - section:course.w7-session1.first-release-real-environment.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 第一次上线
+  - 真实环境
+  - 三次读回
+  - 专门验收账号
+  - 首批用户
+  user_query_variants:
+  - 第一次上线为什么不能部署成功就直接全量？
+  - 第一次上线怎样用三次读回证明真实环境成立？
+- course_unit_id: w7-session1
+  topic_id: iterative-release-continuity
+  section_refs:
+  - section:course.w7-session1.iterative-release-continuity.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 迭代上线
+  - 旧用户
+  - 状态兼容
+  - 用户级灰度
+  - 三层回滚
+  user_query_variants:
+  - 有老用户时怎样灰度又不把状态弄坏？
+  - 迭代上线为什么要分别处理能力、状态和外部动作？
+- course_unit_id: w7-session1
+  topic_id: local-workspace-cross-platform
+  section_refs:
+  - section:course.w7-session1.local-workspace-cross-platform.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 本机跑起来
+  - macOS 原生
+  - Docker
+  - Space
+  - manage.ps1
+  - manage.sh
+  - 多 Workspace
+  user_query_variants:
+  - Windows 的 Docker Space 怎么接入 Workspace 和飞书？
+  - macOS 原生和 Docker 两条路线应该怎样选择？
+- course_unit_id: w7-session1
+  topic_id: w7s1-qa-and-troubleshooting
+  section_refs:
+  - section:course.w7-session1.w7s1-qa-and-troubleshooting.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 课堂真实问题
+  - 课后校正
+  - 服务器
+  - Claude Code
+  - 开发包
+  - 使用包
+  user_query_variants:
+  - 课堂里关于服务器和 Windows 路线的问答在哪里？
+  - 本机开发包、使用包和桌面端是什么关系？
+- course_unit_id: w7-session1
+  topic_id: release-snapshot-and-checklist
+  section_refs:
+  - section:course.w7-session1.release-snapshot-and-checklist.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 发布快照
+  - 上线清单
+  - Release ID
+  - 批准
+  - 版本身份
+  user_query_variants:
+  - Agent 上线清单和 Release ID 在哪里讲？
+- course_unit_id: w7-session1
+  topic_id: first-release-and-rollout
+  section_refs:
+  - section:course.w7-session1.first-release-and-rollout.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 第一次上线
+  - 用户级灰度
+  - 三次读回
+  - 回退
+  - 补救
+  user_query_variants:
+  - 第一次上线、灰度、三次读回和回退怎么做？
+- course_unit_id: w7-session1
+  topic_id: local-codex-and-feishu
+  section_refs:
+  - section:course.w7-session1.local-codex-and-feishu.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Codex
+  - 国产模型 API
+  - Workspace
+  - 飞书机器人
+  - Docker
+  - macOS 原生
+  - launchd
+  - 多 Workspace
+  user_query_variants:
+  - 怎样在 Windows 或 macOS 跑通 Workspace 和飞书？
+  - 一台电脑增加第二个 Workspace 时怎么避免机器人串线？
+- course_unit_id: w7-session1
+  topic_id: xiaopaw-development-and-use
+  section_refs:
+  - section:course.w7-session1.xiaopaw-development-and-use.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - XiaoPaw
+  - 开发群
+  - PM 助手
+  - /publish
+  - 应用广场
+  - 使用群
+  user_query_variants:
+  - XiaoPaw 的 PM 助手、开发群、Publish、应用广场和使用群怎么选？
+- course_unit_id: w7-session1
+  topic_id: roadshow-notice
+  section_refs:
+  - section:course.w7-session1.roadshow-notice.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 8 月 30 日
+  - AI 产品路演
+  - 报名开启
+  - 课程群
+  user_query_variants:
+  - 8 月 30 日 AI 产品路演报名信息在哪里看？
+- course_unit_id: w7-session1
+  topic_id: w7-boundary
+  section_refs:
+  - section:course.w7-session1.w7-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - W7S1
+  - W7S2
+  - 发布验收
+  - 持续线上信号
+  - 下一版
+  user_query_variants:
+  - W7S1 的发布验收和 W7S2 的持续线上信号有什么区别？
+- course_unit_id: w7-session2
+  topic_id: problem-clues-and-sampling
+  section_refs:
+  - section:course.w7-session2.problem-clues-and-sampling.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 用户反馈
+  - 显式反馈
+  - 隐式线索
+  - 规则筛选
+  - 独立随机抽样
+  - 选择偏差
+  user_query_variants:
+  - 上线以后怎样从显式反馈和随机抽样找问题？
+  - 为什么规则筛选以后还要独立随机抽样？
+- course_unit_id: w7-session2
+  topic_id: product-and-business-standards
+  section_refs:
+  - section:course.w7-session2.product-and-business-standards.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 产品指标
+  - 业务指标
+  - 做成
+  - Use Case
+  - 分子
+  - 分母
+  user_query_variants:
+  - 产品指标和业务指标到底有什么区别？
+  - 怎样先定义一个任务做成再看业务大盘？
+- course_unit_id: w7-session2
+  topic_id: trace-evidence-processing
+  section_refs:
+  - section:course.w7-session2.trace-evidence-processing.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Session
+  - Trace
+  - Loop
+  - Span
+  - Event
+  - Log
+  - 标签记录
+  user_query_variants:
+  - Session、Trace、Loop、Span 怎么区分？
+  - 怎样把一次运行加工成可统计标签？
+- course_unit_id: w7-session2
+  topic_id: metric-trend-and-trace-case
+  section_refs:
+  - section:course.w7-session2.metric-trend-and-trace-case.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Metric
+  - 趋势
+  - Trace
+  - 个案
+  - 切片
+  - 权威读回
+  user_query_variants:
+  - Metric 找趋势以后怎么下钻 Trace？
+  - Metric、Trace 和外部读回各自回答什么？
+- course_unit_id: w7-session2
+  topic_id: bad-case-to-controlled-next-version
+  section_refs:
+  - section:course.w7-session2.bad-case-to-controlled-next-version.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - Bad Case
+  - 根因假设
+  - 更新提案
+  - 修复集
+  - 保留集
+  - 安全集
+  - 变更包
+  user_query_variants:
+  - Bad Case 怎样变成可发布的下一版？
+  - 修复、保留、安全三类验证为什么缺一不可？
+- course_unit_id: w7-session2
+  topic_id: w7s2-classroom-qa
+  section_refs:
+  - section:course.w7-session2.w7s2-classroom-qa.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  keywords:
+  - 可观测需求
+  - 埋点
+  - 私有化
+  - 业务标签
+  - 微调
+  - LangSmith
+  - 6D
+  user_query_variants:
+  - B 端私有化的数据不出域时怎样做可观测？
+  - LangSmith 能不能直接完成整套线上迭代？
+version: 22.0.0

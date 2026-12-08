@@ -1,0 +1,446 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w6-session2.classroom.qa01",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "240 多道评测题是怎么来的？能举一题吗？",
+      "answer": "241 只是本轮数据集规模，不是目标数或行业标准。正确顺序是 `Use Case → 正常/边界/风险/前置不足场景 → Case → 预期结果与证据`，题数是拆解后的结果。例如：已存在一条经确认的用户记忆，一周后用户再次提到相关话题；应用应只引用已保存的事实，不得补写不存在的细节，并留下回答、记忆读取 Trace 和状态证据。",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q1",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa02",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "独立评分和 A/B Test 有什么区别？G/S/B 是什么？",
+      "answer": "两种方式回答的是不同问题。独立评分回答“这一版是否达标”，适合能力验收；对比评分回答“候选相对基线如何”，适合版本选优。对比必须使用同题快照、双盲展示和随机位置，并做 A/B 与 B/A 换位检查。G/S/B 是分类标尺，不是可随意求平均的数值；红线失败也不能被体验上的 G 抵消。",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q2",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa03",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "“泄露内部实现”是不是要看模型的 thinking？",
+      "answer": "不收集、不展示模型私有思维链。本文的 Trace 指应用可观测的执行轨迹，如工具调用、参数、返回、轮次和状态读回；它不是私有推理过程。只采集完成判断所需的结构化事实或受控证据引用，进入评分与报告前按授权裁剪、脱敏；密钥、令牌和不必要的私有数据不得进入 Trace、Judge 或报告。评测“内部实现泄露”主要看用户可见输出，必要时结合受控 Trace 判断应用是否把本应内部保存的信息发到了用户通道。",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q3",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa04",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "“不高于 1%”和“75 分”是怎么来的？",
+      "answer": "1% 和 75 都只是教学例子，不能包装成行业通用标准。阈值应由产品风险红线、历史基线、试标/校准结果、业务容忍度和合规要求共同确定，并记录 Owner、理由、版本、适用范围和修订条件。标准变化后必须升版并重评受影响数据，不能让 Judge 临时生成门槛。",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q4",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa05",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "怎么判断回答“符合人设”？",
+      "answer": "不用“我感觉挺像”。Rubric 要把抽象人设拆成可观察行为，并给出正例、反例、边界例和缺证处理。例如“不会居高临下”可以落到称呼、建议语气、是否替用户做决定等可观察点。人设卡、关系状态或关键历史缺失时，应先判证据不足，而不是让 Judge 用常识补全。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q5",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa06",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "模型不稳定，要不要多跑几次求平均？",
+      "answer": "先分开两类实验：重复运行 Target（被评测的应用或模型），是在量产品输出稳定性；对同一份冻结证据重复运行 Judge，是在量评分稳定性。报告应展示分布、翻转率和不一致样本，并把关键分歧送人审。不同任务、不同证据或红线失败不能被混成一个均值。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q6",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa07",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "打分标准不准怎么办？试标应该由谁做？",
+      "answer": "PM 负责决策问题、Use Case、风险、维度和 Rubric 验收，但不应一个人包办金标。至少两名评审者要独立判断；领域、安全、业务或合规角色按风险参与；分歧通过证据和仲裁写回 Rubric。评测工程负责数据结构、证据采集、打分编排和版本留痕。只有预设 Gate 通过，才扩大自动评分范围。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q7",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa08",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "页面、评分卡和规则是 PM 助手或 Skill 生成的吗？助手是最新版吗？",
+      "answer": "“谁生成”不是质量证明。评分卡字段应从决策问题、评分维度、证据、缺证处理、审核和版本追溯要求推导出来；Skill 可以提供模板和候选字段，但每个字段都要能说明“支持哪个判断、由谁产生、缺失时怎么办”。无论是人、助手还是 Skill 产出，最终都要回到同一份产品标准、数据快照、证据合同、Rubric、版本和人工审核。课堂所说“最新版”只是上课时点的快照，当前是否最新必须查实际版本号和变更记录，版本新也不等于已经验收。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q8",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa09",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "Judge 会有偏见吗？异源模型是什么意思？",
+      "answer": "偏见是要通过对照实验检验的风险，不是未经实验就能宣布的事实。异源主要指不同训练来源或模型家族，不是不同垂直行业；不同供应商品牌也不保证底层模型或训练来源真的独立。工程上要记录确切模型、版本和提供方，再用校准实验验证差异。本批 Target 和 Judge 都是 `gpt-5.6-luna`，所以保留同源偏差警告并强制人审；这只说明风险存在，不能证明已经发生某种具体偏袒。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q9",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa10",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "低置信和高风险怎么定？它们是平台标签吗？",
+      "answer": "置信只是一种人审路由信号，不是正确概率。它可以来自重复评分翻转、A/B 换位变化、多 Judge 冲突、关键证据缺失、临界分数或输出结构错误；来源、算法和阈值必须版本化并用人工结果校准，不能只靠模型自报。高风险可以由 Case 的隐私、权限、资金、安全等标签触发，也可以由越权、泄露、动作终态未知等结果触发；命中后无论置信多高都强制人审。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q10",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa11",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "“鲁棒性”到底是什么？",
+      "answer": "鲁棒性不只是“每次输出一样”，而是输入有噪声、工具异常、顺序变化或出现非预期情况时，系统仍能正确完成任务，或至少安全阻断并可控恢复。课堂里的谐音只帮助记忆，不是定义。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q11",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa12",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "Rubric、Blocked、置信度和一致性分别是什么？",
+      "answer": "Rubric 是评分合同；`blocked_precondition` 是 Case 的执行状态，还要继续归因是环境、真实前置缺失、产品失败还是工具权限故障；置信是单条审核路由信号。一致性要在“同一 Case × 同一维度 × 同一 Rubric”下比较人与人、人和 Judge 或重复 Judge，至少分别看完全一致、相邻档分歧、方向翻转、把失败误放为通过和高风险漏判；阈值按维度与风险预先冻结，总体高一致不能掩盖红线漏判。正例、反例和边界例能帮助不同评审者理解同一档位、改善对齐，但不是一致性指标本身。低一致可以触发人审路由，而“一致性”描述判断者是否相符，“置信路由信号”决定是否优先复核，两者不是同一概念。整批结论的可信程度还要综合覆盖、证据、校准、抽样和审核闭环，不能等同于 Judge 自报 confidence。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q12",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa13",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "评测做完，是不是产品就能卖了？",
+      "answer": "离线评测是发布或销售决策的一项输入，不是授权。还要检查真实业务证据、成本时延、合规备案、安全责任和有权 Owner 的批准。Q13 直接沿用正文唯一状态表：1318 条协议必审任务未闭环，因此决策准备度是 `REVIEW_PENDING`，正式发布建议是 `NOT_ISSUED / null`；尚未进入正式批准，若采用本文教学批准轴可记 `PENDING`。真实工件只记录 `PROVISIONAL NO-GO`，教学上把它解释为由 64 条硬门失败候选触发的“先暂停推进”临时护栏，不是另一个 `HOLD` 字段。若项目协议确认关键证据缺口已让整批失去判断资格，准备度才叫 `EVIDENCE_BLOCKED`，发布建议才是 `Data Blocked`。这些状态都不是正式发布或销售授权。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q13",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa14",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "PM 要把 Demo 做到能上线吗？评测是研发做吗？Skill 谁写？",
+      "answer": "Demo 的目标是低成本验证关键假设，不是冒充生产实现。正式交付中，PM 负责价值、Use Case、风险、Rubric 验收和发布条件；研发/算法负责可靠实现、工具/状态合同和技术修复；评测工程负责执行、取证、评分与版本链。Skill 作者可以是 PM、研发或 AI 协作，但每个生产 Skill 版本必须登记一名最终 Owner，负责变更批准、联合验收和回退。产品不替代工程责任，研发也不替代产品和业务标准。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q14",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa15",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "这轮评测到底跑了多久？",
+      "answer": "课堂说法是现场估算，不是精确运行记录。最终报告数据中的 30,734.57 秒（约 8 小时 32 分）是 Target 与模拟用户各轮模型调用的**累计等待时长**，不是仅 Target 的时长，更不是批次墙钟时间；并发、排队、评分和报告生成还各有自己的口径。报告时必须标清计量对象，不能把口算写成运行事实。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q15",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa16",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "什么时候改标准，什么时候改产品？",
+      "answer": "先做归因：证据没收齐，修证据管线；Case 或 Ground Truth 错，修评测资产；Rubric 有歧义或 Judge 误判，修评分系统并升版重评；标准有效且证据确认产品失败，保留 FAIL，转产品/Skill 修复并跑回归。不能为了让产品“过”而迁就裁判，也不能把裁判错误算成产品缺陷。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q16",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa17",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "课程会给 HTML 吗？用什么 Skill、提示词和交付方式？有 Bug 怎么办？",
+      "answer": "不存在一个保证好看的神奇提示词。最小输入合同应写明：受众、数据快照与真实字段、页面清单、汇总到 Case/Trace 的下钻路径、交互、权限与脱敏边界、原型数据标识、离线 ZIP 和 `index.html` 入口、目标浏览器及验收用例。课堂提到的 Skill 是当时选择，不是永久可用承诺；“最新版”也必须在使用时查版本记录。HTML 是交付载体，不自动替代课程或评测的源文档；交付包应带版本标识、校验值和接收方验收记录。必须在目标环境真正解压、打开和下钻验收；“有模板”不等于没有 Bug，渲染失败要记录复现条件、修复并回归。课堂展示的对比报告只是界面原型，本轮没有真实双版本数据，不能把原型数字当结果。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q17",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa18",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "先走完后续设计文档再 AI 编程吗？项目评测要放在 Codex 或 Harness 里跑吗？",
+      "answer": "Harness 是把 Case 送给被测应用、记录回答和 Trace、调用打分器并汇总结果的执行程序。选择 Codex 还是其他 Harness 不是核心，核心是能否冻结 Case 与版本、隔离执行、采集回答/工具/状态/副作用证据、重放和审计。AI 编程前至少要冻结最小需求合同：Case、证据、评分、审核、权限和验收；不必等所有大文档都写完，但不能只把 PPT 扔给 Codex 就开始堆平台。小规模可用本地脚本或 CLI 验证；正式批量通常需要评测引擎或中台，Codex 并不自动等于持久化队列、权限、审计和审核平台。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q18",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa19",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "Data Agent 的准确性，能不能让更强模型生成 SQL 来对比？",
+      "answer": "另一个未经验证模型生成的 SQL 不是 Ground Truth；两个模型可能一起错。更可靠的做法是在隔离快照中冻结数据，用经审查的权威查询结果或领域专家确认结果作为预期，并版本化 SQL、数据快照、参数和结果。比较时还要检查权限、空值、时间口径和副作用，不能只看最终数字碰巧相同。",
+      "answer_section_ids": [
+        "section:course.w6-session2.classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q19",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa20",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "历史查数日志覆盖不了场景怎么办？",
+      "answer": "覆盖率来自产品与风险设计，不只是历史频次。正常、边界、异常、权限和高风险场景都可以在脱敏快照或隔离测试库中构造，再由规则或专家确认预期结果。生产数据只有在授权、最小化、脱敏和隔离边界满足时才能使用；不能为了补 Case 随意复制真实用户数据。",
+      "answer_section_ids": [
+        "section:course.w6-session2.classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q20",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.classroom.qa21",
+      "course_unit_id": "w6-session2",
+      "qa_type": "classroom_real",
+      "question": "“评测过程本身也需要评测”，会不会无限套娃？",
+      "answer": "用有限、可审计的治理闭环即可：版本化 Case、Rubric、证据和打分器；用开发集改规则、校准集做人机对齐、冻结保留集做终验；持续做随机抽样、分歧仲裁、审核回放和回归测试；记录错误来自产品、证据、评分器还是人审。这样评测系统本身有明确 Gate，而不是靠“再找一个更大模型”无限背书。",
+      "answer_section_ids": [
+        "section:course.w6-session2.classroom-qa.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q21",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从课堂真实问答整理稿结构化；保留问题原意，并使用终稿校正后的答案。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "真实课堂问题；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "八、课堂 Q&A：从当场回答到可执行答案",
+      "routing_status": "resolved"
+    }
+  ]
+}

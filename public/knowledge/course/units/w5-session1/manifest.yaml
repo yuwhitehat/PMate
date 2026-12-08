@@ -1,0 +1,111 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w5-session1
+title: 企业 AI PMO：6D、MCP、Skill 与测试证据
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w5s1
+  source_sha256: 14da992f5aadaff70be1e5f7dbb2f3bc9f3a07e3d81ca33b9fb1f23cfa334d22
+  runtime_sha256: 0dda529bd8b69c594cba25e9c17bf59681837d05dd0ee96bc833665b4a1eed64
+  projection_transform:
+    image_links_to_text: 25
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 37
+  resolved: 37
+  knowledge_not_ready: 0
+- qa_type: teaching_predicted
+  path: qa/teaching-predicted.json
+  count: 24
+  resolved: 17
+  knowledge_not_ready: 7
+projection_patches: []
+topics:
+- topic_id: enterprise-ai-pmo
+  keywords:
+  - 企业
+  - AI PMO
+  - ToB
+  method_refs:
+  - 6d.discover.1_2
+  - 6d.define.2_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w5-session1.enterprise-ai-pmo.s1
+  - section:course.w5-session1.enterprise-ai-pmo.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 99
+- topic_id: mcp-tool-permission
+  keywords:
+  - MCP
+  - Tool
+  - 权限
+  - Schema
+  method_refs:
+  - 6d.design.3_6
+  - 6d.define.2_4
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w5-session1.mcp-tool-permission.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 96
+- topic_id: skill-and-testing
+  keywords:
+  - Skill
+  - GT
+  - Testing
+  - 回归
+  method_refs:
+  - 6d.demo.4_1
+  - 6d.demo.4_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w5-session1.skill-and-testing.s1
+  - section:course.w5-session1.skill-and-testing.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 108
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

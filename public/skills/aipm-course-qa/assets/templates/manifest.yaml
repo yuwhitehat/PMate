@@ -1,0 +1,10 @@
+schema_version: "aipm.skill-templates/v1"
+owner_skill: "aipm-course-qa"
+templates:
+  - id: "qa-record"
+    path: "assets/templates/qa-record.md.tpl"
+    purpose: "save_a_grounded_course_question_and_answer_in_learning_memory"
+  - id: "unresolved-question"
+    path: "assets/templates/unresolved-question.md.tpl"
+    purpose: "save_a_question_without_fabricating_an_unsupported_answer"
+

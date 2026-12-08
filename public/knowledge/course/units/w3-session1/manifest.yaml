@@ -1,0 +1,111 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w3-session1
+title: Design：从用户旅程到 PRD v0.7
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w3s1
+  source_sha256: c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a
+  runtime_sha256: c38da6ce1e73deceaad953dfda9e9bb6e8d1e4b099009ba29beb2c8be4a6af4a
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 20
+  resolved: 7
+  knowledge_not_ready: 13
+projection_patches: []
+topics:
+- topic_id: product-form-and-journey
+  keywords:
+  - 产品形态
+  - 3P
+  - Journey
+  method_refs:
+  - 6d.design.3_1
+  - 6d.design.3_2
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w3-session1.product-form-and-journey.s1
+  - section:course.w3-session1.product-form-and-journey.s2
+  - section:course.w3-session1.product-form-and-journey.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 84
+- topic_id: hta-user-flow
+  keywords:
+  - HTA
+  - User Flow
+  - 关键状态
+  - 恢复
+  method_refs:
+  - 6d.design.3_3
+  - 6d.design.3_4
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w3-session1.hta-user-flow.s1
+  - section:course.w3-session1.hta-user-flow.s2
+  - section:course.w3-session1.hta-user-flow.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 81
+- topic_id: capability-and-prd
+  keywords:
+  - 能力
+  - 验收
+  - PRD
+  - 变更
+  method_refs:
+  - 6d.design.3_5
+  - 6d.design.3_6
+  - 6d.design.3_7
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w3-session1.capability-and-prd.s1
+  - section:course.w3-session1.capability-and-prd.s2
+  - section:course.w3-session1.capability-and-prd.s3
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 147
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

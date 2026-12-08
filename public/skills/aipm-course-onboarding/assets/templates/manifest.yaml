@@ -1,0 +1,11 @@
+schema_version: "aipm.skill-templates/v1"
+owner_skill: "aipm-course-onboarding"
+templates:
+  - {id: "workspace-entry", path: "assets/templates/workspace-entry.md.tpl", purpose: "record_confirmed_course_assistant_entry_preferences"}
+  - {id: "learner-profile", path: "assets/templates/learner-profile.md.tpl", purpose: "record_minimal_confirmed_learning_context"}
+  - {id: "learning-goals", path: "assets/templates/learning-goals.md.tpl", purpose: "record_learner_owned_goals_and_open_questions"}
+  - {id: "learning-plan", path: "assets/templates/learning-plan.md.tpl", purpose: "propose_and_confirm_the_first_learning_route"}
+  - {id: "onboarding-state", path: "assets/templates/onboarding-state.json.tpl", purpose: "store_bounded_course_onboarding_status"}
+  - {id: "learning-state", path: "assets/templates/learning-state.json.tpl", purpose: "initialize_decoupled_learning_hot_state_without_project_fields"}
+  - {id: "learning-index", path: "assets/templates/learning-index.md.tpl", purpose: "initialize_human_readable_learning_navigation"}
+

@@ -1,0 +1,14 @@
+schema_version: aipm.skill-templates/v17
+owner_skill: six-d-detect
+templates:
+  - {id: evaluation-brief, path: assets/templates/evaluation-brief.md.tpl, format: markdown, purpose: three_layer_evaluation_scope_standard_and_sut_baseline, canonical_owner: six-d-detect, report_output: true}
+  - {id: dataset-plan, path: assets/templates/dataset-plan.md.tpl, format: markdown, purpose: dataset_case_gt_provenance_coverage_and_snapshot, canonical_owner: six-d-detect, report_output: true}
+  - {id: run-plan, path: assets/templates/run-plan.md.tpl, format: markdown, purpose: locked_evaluation_configuration_safety_and_evidence_plan, canonical_owner: six-d-detect, report_output: true}
+  - {id: pending-result, path: assets/templates/pending-result.md.tpl, format: markdown, purpose: unscored_run_facts_four_status_axes_and_evidence, canonical_owner: six-d-detect, report_output: true}
+  - {id: unscored-evidence-handoff, path: assets/templates/unscored-evidence-handoff.md.tpl, format: markdown, purpose: unscored_evidence_handoff_to_scoring_and_review, canonical_owner: six-d-detect, report_output: true}
+  - {id: scoring-record-markdown, path: assets/templates/scoring-record.md.tpl, format: markdown, purpose: per_case_per_criterion_score_evidence_and_review_record, canonical_owner: six-d-detect, report_output: true}
+  - {id: scoring-record-html, path: assets/templates/scoring-record.html.tpl, format: html, purpose: standalone_readable_projection_of_scoring_record, canonical_owner: six-d-detect, report_output: false, canonical_source: scoring-record-markdown, requires_current_html_consent: true}
+  - {id: scoring-record-excel, path: assets/templates/scoring-record.xlsx, format: xlsx, purpose: batch_scoring_entry_and_review_workbook, canonical_owner: six-d-detect, report_output: false, canonical_source: scoring-record-markdown}
+  - {id: evaluation-conclusion-markdown, path: assets/templates/evaluation-conclusion.md.tpl, format: markdown, purpose: evidence_gate_metric_bad_case_and_decision_recommendation_summary, canonical_owner: six-d-detect, report_output: true}
+  - {id: evaluation-conclusion-html, path: assets/templates/evaluation-conclusion.html.tpl, format: html, purpose: standalone_readable_projection_of_evaluation_conclusion, canonical_owner: six-d-detect, report_output: false, canonical_source: evaluation-conclusion-markdown, requires_current_html_consent: true}
+

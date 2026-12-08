@@ -1,0 +1,239 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w5-session2.classroom.q1",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "35 个 Use Case 是第一次就出来的吗？",
+      "answer": "不是。\n\n课堂现场先回忆说“前面输入多，所以后面基本一把出来”，紧接着打开材料核对后纠正：最初的候选其实更碎，接近一百条，根本无法直接使用；随后经过多轮聚类和粒度调整，才收敛成 35 个主要 Use Case。\n\n这个过程比“AI 一次生成 35 条”更值得学习：\n\n1. User Journey、Story、用户事实和能力研究先提供大量输入；\n2. AI 把可能的交互单元尽量展开，宁可先多；\n3. 产品经理检查哪些只是步骤、哪些能独立验收、哪些职责重复；\n4. 多轮聚类，合并过细项，也拆开混合多个 Owner 的大项；\n5. 再用 Ground Truth 检查关键路径、例外、暂停和恢复是否覆盖。\n\n所以“35”不是一个神奇正确数字，而是当前 P0 范围下的设计结果。后续产品方向变化时，应做影响分析，更新 Story、User Flow、Use Case 和 GT 的 current/superseded 关系；不能只往列表末尾追加。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q1",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 332,
+      "routing_heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q2",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "Trace 是怎么做出来的？用了哪些 ID？",
+      "answer": "课堂案例采用的是自建采集链：\n\n- 从 Codex App Server 的底层事件流收集运行事件；\n- 从模型调用代理层记录可观测的请求与响应元数据；\n- 在数据库中保存结构化记录；\n- 用 request ID 与 thread ID 等关联键，把同一任务的事件串成时间线。\n\n这里的核心不是“把所有原文全存下来”，而是建立可关联的证据链。一个可用 Trace 至少要回答：哪个用户任务、哪个应用版本、哪个主 Skill、何时调用了什么工具或角色、输入版本是什么、返回什么工件、主 Agent如何处理、最后发生了哪些写入或外部动作。\n\nrequest ID、thread ID、原始请求响应、账户材料和子线程内容都可能包含敏感信息。采集前要定义用途、授权、最小字段、访问控制、脱敏、保留期限和删除机制。课堂展示只能使用去敏引用，不能把完整 child transcript 或内部 ID 直接放进公开博客。\n\n本次 W5S2 使用演示 CSV 只包含前台对话轮次，没有 Tool 事件。因此它能复原用户看见的问答与 Bad Case，不能单独证明真实 Tool、Subagent 或写入链路。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q2",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 449,
+      "routing_heading": "第五章｜八个 Skill：一次只走一条主线，需要时才借专业能力",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q3",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "这个 Trace 和项目助手、陪伴助手是同一套技术方案吗？",
+      "answer": "课堂回答是：如果指 Agent 框架与事件关联思路，可以共用同一类底层方案。\n\n但“底层相似”不等于产品合同相同。项目助手、陪伴助手和投资助手在以下方面可能完全不同：\n\n- 保存什么、保存多久；\n- 谁能确认正式记录；\n- 哪些工具可调用；\n- 哪些外部动作允许；\n- 风险、隐私与合规等级；\n- Ground Truth 和完成线。\n\n因此可以复用 Trace 基础设施、request/thread 关联和事件 Schema，不应复制业务权限与成功标准。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q3",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 249,
+      "routing_heading": "第八章｜测试与迭代：用五道 Gate 把失败送回正确资产",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q4",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "Trace 为什么没有直接用 Langfuse？",
+      "answer": "课堂当时没有直接使用 Langfuse，而是用数据库承接事件。讲师给出的现实理由是：当前调用量不大，而把 Codex App Server 事件转换成目标观测格式有一定适配成本，自建结构更快满足眼前的关联需求。\n\n这不是“自建一定比观测平台好”的普遍结论。选择时要看：\n\n- 事件格式是否已有稳定适配；\n- 调用规模和并发量；\n- 查询、采样、成本分析和权限需求；\n- 数据驻留、脱敏和合规；\n- 团队维护一套自建系统的长期成本。\n\n小规模原型可以先用最小可用数据库证明需要哪些事件；进入企业规模后，再评估标准观测平台或自建管线。无论用什么产品，Ground Truth 的五个观察面都不会自动出现，仍需产品团队定义结果、对话、轨迹、状态与现实动作/外部变化的预期；工具调用属于轨迹证据。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q4",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 361,
+      "routing_heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q5",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "课程 PPT 是怎样做出来的？",
+      "answer": "课堂现场展示的流程是：先把课程材料和每页想讲的内容写清，再由已经沉淀的 Skill 与 SOP 驱动图像生成，使用 Nano Banana 生成页面视觉；发现逻辑、文字或画面问题后逐页迭代，最后装配到演示文件，并补直播演讲稿。\n\n可迁移的方法不是某个模型名字，而是四个冻结物：\n\n1. **页面目标**：这一页只让学员理解什么；\n2. **文字白名单**：图上允许出现哪些字，其他区域不得擅自加字；\n3. **区域映射**：标题、主图、注释、对比和结论各占哪里；\n4. **事实与术语合同**：哪些数字、状态、路径和词汇必须与权威材料一致。\n\n生成图之后还要做人审：视觉漂亮不等于逻辑正确；图上写了“已上线”也不等于事实台账支持。W5S2 本博客正是以 31 页视觉稿为图序，以 ASR 为课堂主线，再用直播正文和事实台账纠正表达。",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1",
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q5",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 212,
+      "routing_heading": "第三章｜把设计装进可运行底座：Workspace、Knowledge、Memory 与 Script",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q6",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "产品方向变了，旧 Story、User Flow 和 Use Case 怎么管理？",
+      "answer": "课堂给了一个非常诚实的反例：早期方向包含更多自动化、定时任务和事件应对；后来 Define 把核心用户与目标改为“帮助已经决定投资的人把问题想清楚、留下依据、形成可复盘方法”。方向改变后，部分 User Flow 没有完全回填更新。\n\n这说明真实产品不是一版成型，也说明“旧文档不再改”会积累追溯债务。更稳的管理方式是：\n\n- 每个关键对象有版本和 current 指针；\n- 旧版不删除，标记 superseded 与替代版本；\n- 方向变化时列影响面：Story、User Flow、Use Case、Skill、GT、数据与权限；\n- 决定哪些立即修、哪些登记为债务、哪些明确废弃；\n- 新功能进入时先检查 Owner 和现有对象是否冲突，不只追加编号；\n- 发布前确认 current 链不存在旧状态残留。\n\n历史保留是为了追溯，不是让运行时继续混用。若时间不足无法完整回填，也要显式暴露差异，不能让学员或开发者误以为上下游完全一致。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q6",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 341,
+      "routing_heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q7",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "Subagent、Agent Team 和 Multi-Agent 到底是什么关系？",
+      "answer": "课堂上多位学员问了相近问题：“Multi-Agent 是否类似 Agent Team？”“不少产品都说用了 Agent Team，算不算？”\n\n术语在行业里确实常被混用，判断时不要只看营销名称，而要看治理结构：\n\n- 单 Agent：一个上下文和责任出口，内部可调用工具；\n- Subagent：在一个主任务下，由主 Agent委派一个窄问题到隔离上下文，结果回主线，父责任不转移；\n- Multi-Agent：多个具备独立身份、边界、状态或决策责任的主体，需要专门的协调、冲突处理、恢复与治理机制。\n\n一个 Workflow 挂了几个叫“Agent”的节点，不会自动变成 Multi-Agent；一个主 Agent创建多个子线程并行工作，也仍可能只是 Subagent 架构。反过来，多个独立主体临时协作可以构成 Multi-Agent 协作，但它们需要真正独立的治理与责任，不只是角色名不同。\n\n课堂讲师基于自己的实践给出一个当时判断：很多团队现阶段先把“单 Agent + Skill + Subagent”做稳，收益通常比直接承担完整 Multi-Agent 治理更确定。这个判断的理由是上下文隔离、独立复核和并发已经能解决大量问题，而复杂长任务对状态、恢复和自主纠错的要求很高。\n\n这不是行业未来的绝对结论。真正需要多个独立治理主体、长周期协作、稳定状态交接和不同决策边界时，Multi-Agent 有合理价值。选择标准应是问题结构与证据，而不是产品是否使用了“集群”“Team”“群体智能”这样的名字。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q7",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 708,
+      "routing_heading": "第四章｜Subagent 不是多一个产品：隔离上下文、独立复核与平台装配",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q8",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "Subagent 必须预先定义吗？由谁触发？",
+      "answer": "课堂回答是：由主 Agent 触发，Skill 负责教清何时触发。\n\n若只是一次通用、边界很窄的整理任务，底层框架可以使用已经存在的通用角色；临时变化的是任务包，不是运行时凭空创造一个角色和权限。需要稳定专业方法、固定输入输出与长期审计时，应预定义角色。\n\nV16 当前实现只能实例化平台内置角色，或当前版本已注册、可发现的角色资产。本机 Codex Profile 使用 `.codex/agents/*.toml`，小炮 Profile 使用根目录 `agents/*.toml`。主 Agent 不能在运行时发明新的工具权限、安全边界或角色资产。是否调用仍由具体 Skill/Use Case 的必需、可选、禁止条件决定，不是 5 个角色每次全开，也没有固定先后顺序。课堂中的四角色是 Version 39 / V15 历史案例，不可用于 V16 配置。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q8",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 599,
+      "routing_heading": "第四章｜Subagent 不是多一个产品：隔离上下文、独立复核与平台装配",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q9",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "能否下载完整 Workspace？课程会提供回放吗？",
+      "answer": "课堂现场对这两个问题给过正向口头答复：后续会有回放，完整 Workspace 也可以提供。\n\n本博客只能如实记录这段课堂说法，不能据此声称今天已经开放某个下载入口或回放地址。是否可下载、包含哪些资产、是否含运行依赖、是否需要清理用户数据和内部配置，应以当前课程交付说明为准。\n\n即使提供 Workspace，也应区分：设计材料、静态资产、可运行依赖、UserDir 模板、真实用户数据和平台侧配置。不得把凭据、个人账户材料、内部 Token、生产配置或其他用户 UserDir 打进交付包。",
+      "answer_section_ids": [
+        "section:course.w5-session2.composite-agent-foundation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q9",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 196,
+      "routing_heading": "第三章｜把设计装进可运行底座：Workspace、Knowledge、Memory 与 Script",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q10",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "自定义应用消耗谁的 Token？开发一个应用多少钱？",
+      "answer": "课堂当时介绍了平台内的积分、共享模型 Token、应用广场使用者付费等机制，并口头举过几个历史开发成本区间。那些数字强烈依赖应用复杂度、6D 讨论轮次、模型、推理强度、工具调用、评测 Case 数和平台计费规则。\n\n因此这里不复述具体金额，也不把课堂口径写成固定报价。开始开发前，应在当前平台确认：\n\n- 开发、试用、发布和他人使用分别由谁承担额度；\n- Token、积分与人民币如何换算；\n- 模型与 reasoning 配置；\n- 工具、图像、搜索、评测和重试是否另计；\n- 应用广场的权限、结算与可见范围；\n- 预算上限、停止条件和费用告警。\n\n课堂最后也解释了为什么大规模评测可能不直接开放在教学平台：几百条 Case 全量运行会产生显著成本。正确做法不是因此放弃评测，而是分层抽样、离线 fixture、关键 Case 回归和预算内的受控在线验证，再把未运行部分诚实标成 Not Evaluated。",
+      "answer_section_ids": [
+        "section:course.w5-session2.five-observations-five-gates.s1",
+        "section:course.w5-session2.five-observations-five-gates.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q10",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 226,
+      "routing_heading": "第二章｜用 6D 把一个想法变成可检查的产品：从用户问题到 Ground Truth",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w5-session2.classroom.q11",
+      "course_unit_id": "w5-session2",
+      "qa_type": "classroom_real",
+      "question": "内容体量这么大，应该先记什么？",
+      "answer": "不用先背 35 个 Use Case、8 个 Skill、历史案例的 4 个角色或 V16 当前的 5 个角色和所有文件名。历史数量不可用于 V16 配置，先记六个判断：\n\n1. 一个用户任务只有一个当前负责人；\n2. Skill 办完整目标，Subagent 只办窄问题；\n3. 事实、意见、用户决定、计划、订单、成交和组合现实不能混写；\n4. 确认与授权绑定具体对象、版本和本次动作；\n5. 静态、数据、发布、运行和用户感知五道 Gate 互不替代；\n6. 失败要回到正确资产，不能一律补 Prompt。\n\n能用这六条分析自己的 Agent，就已经抓住 W5S2 的主干。其余数字、路径与状态，是为了让这条主干在真实系统中可以被检查，而不是为了增加术语负担。",
+      "answer_section_ids": [
+        "section:course.w5-session2.subagent-object-chain.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "Q11",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "question_answer_ngram_overlap",
+      "routing_score": 439,
+      "routing_heading": "第五章｜八个 Skill：一次只走一条主线，需要时才借专业能力",
+      "routing_status": "resolved"
+    }
+  ]
+}

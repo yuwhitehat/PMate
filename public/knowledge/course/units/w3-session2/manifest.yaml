@@ -1,0 +1,105 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w3-session2
+title: 从 P0 PRD 到 AI 产品设计包
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w3s2
+  source_sha256: a44eccb9f9cb6ae92b90cdfa69c6a23ebe82d194da6fc633bd25e82b6a9f039d
+  runtime_sha256: e5d6dc6e7c699bdad1c6f7c6bff09d276d55287e2f3240c029b5dc0fc37a14a9
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 27
+  resolved: 27
+  knowledge_not_ready: 0
+projection_patches: []
+topics:
+- topic_id: use-case-and-dialogue
+  keywords:
+  - Use Case
+  - Dialogue Example
+  - CUI
+  method_refs:
+  - 6d.design.3_1
+  - 6d.design.3_3
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w3-session2.use-case-and-dialogue.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 57
+- topic_id: prototype-and-capability
+  keywords:
+  - HTML
+  - 原型
+  - Agent
+  - 能力
+  method_refs:
+  - 6d.design.3_4
+  - 6d.design.3_6
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w3-session2.prototype-and-capability.s1
+  - section:course.w3-session2.prototype-and-capability.s2
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 177
+- topic_id: three-pillar-evaluation
+  keywords:
+  - 结果
+  - 过程
+  - 可信
+  - 安全
+  method_refs:
+  - 6d.design.3_5
+  - 6d.design.3_7
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w3-session2.three-pillar-evaluation.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 60
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

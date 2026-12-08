@@ -1,0 +1,194 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w6-session1.classroom.qa01",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "每条 Case 的正确标准很多、很难写，怎么办？",
+      "answer": "先有产品层评测标准；Case 的判定合同从上层标准继承，再让模型协助生成草稿",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA01",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第六章｜评测题从哪里来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa02",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "评测 Case 需要区分难度吗？",
+      "answer": "需要打标签；没有维度和难度标签，后面只能得到没法指导优化的总分",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA02",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第六章｜评测题从哪里来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa03",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "衍生出来的很多 Case，其正确标准也由 AI 生成吗？需要人工确认吗？",
+      "answer": "AI 可以生成草稿，但人仍要审；评测本身是高人力工作，不能把责任交给生成器",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA03",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第六章｜评测题从哪里来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa04",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "每条 Ground Truth 都要按不同难度扩展 Case 吗？要做多少题？",
+      "answer": "不要求机械等量扩展；数量取决于风险、成本、周期和边际收益",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s2"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA04",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第六章｜评测题从哪里来",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa05",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "课程会演示评测引擎实际执行整套评测集吗？",
+      "answer": "本课讲清 PM 应提出的产品需求与运行逻辑；完整引擎是需要研发建设的工程系统，不把产品课写成平台实现课",
+      "answer_section_ids": [
+        "section:course.w6-session1.execution-and-pending-evidence.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA05",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第五章｜同一批 Case，为什么需要四种执行引擎",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa06",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "为什么做好评测这么费时间？AI 能省掉多少工作？",
+      "answer": "AI 可辅助生成题目和扩展，但人工仍需检查标准、风险和结果；打分与复核的工作量还在 W6S2",
+      "answer_section_ids": [
+        "section:course.w6-session1.qa-support.qa06"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA06",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第八章｜把方法带回自己的产品",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa07",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "评测工具能不能直接靠 AI 编程做出来？",
+      "answer": "管理界面相对直接，难点在执行引擎、被测应用的可评测接口、轨迹和状态证据；不懂架构时纯生成式开发风险很高",
+      "answer_section_ids": [
+        "section:course.w6-session1.execution-and-pending-evidence.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA07",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第五章｜同一批 Case，为什么需要四种执行引擎",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa08",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "三层评测应该有不同的比重吗？",
+      "answer": "不需要先分比例，因为三层回答不同问题。业务层判断值不值得继续，产品层判断完整任务是否兑现承诺，能力层支持选型和定位修复；它们是承接关系，不是一张饼图。",
+      "answer_section_ids": [
+        "section:course.w6-session1.three-level-standards.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA08",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第二章｜先回答评谁，再回答什么叫好",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session1.classroom.qa09",
+      "course_unit_id": "w6-session1",
+      "qa_type": "classroom_real",
+      "question": "Codex、WorkBuddy 或 Cursor 这类工具有没有评测？",
+      "answer": "厂商用于改进自身模型或 Agent 的内部评测，不等于应用团队拥有开箱即用的完整应用评测工具。应用团队仍需检查对象版本、题目快照、执行方式、证据、权限和复现能力。",
+      "answer_section_ids": [
+        "section:course.w6-session1.dataset-case-ground-truth.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "QA09",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "从已整理课堂问答源结构化；保留问题原意，不作为逐字转写。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "课堂问题语境补充；术语与边界服从 Owner 正文。",
+      "routing_basis": "manual_qa_heading_override",
+      "routing_score": 1000,
+      "routing_heading": "第四章｜把评测从表格变成可管理的执行对象",
+      "routing_status": "resolved"
+    }
+  ]
+}

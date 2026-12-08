@@ -1,0 +1,104 @@
+schema_version: aipm.knowledge.course-method-map/v1
+defines_methods: false
+case_dependency: forbidden
+units:
+- course_unit_id: w1-session1
+  method_refs:
+  - 6d.discover.1_1
+  - 6d.design.3_2
+  - 6d.discover.1_5
+  - 6d.define.2_2
+  - 6d.define.2_4
+  - 6d.define.2_5
+- course_unit_id: w1-session2
+  method_refs:
+  - 6d.discover.1_5
+  - 6d.define.2_5
+  - 6d.demo.4_2
+  - 6d.detect.5_1
+  - 6d.demo.4_5
+  - 6d.drive.6_7
+- course_unit_id: w2-session1
+  method_refs:
+  - 6d.discover.1_1
+  - 6d.discover.1_2
+  - 6d.discover.1_3
+  - 6d.discover.1_4
+  - 6d.discover.1_5
+- course_unit_id: w2-session2
+  method_refs:
+  - 6d.define.2_1
+  - 6d.define.2_2
+  - 6d.design.3_1
+  - 6d.define.2_3
+  - 6d.define.2_4
+  - 6d.define.2_5
+- course_unit_id: w3-session1
+  method_refs:
+  - 6d.design.3_1
+  - 6d.design.3_2
+  - 6d.design.3_3
+  - 6d.design.3_4
+  - 6d.design.3_5
+  - 6d.design.3_6
+  - 6d.design.3_7
+- course_unit_id: w3-session2
+  method_refs:
+  - 6d.design.3_1
+  - 6d.design.3_3
+  - 6d.design.3_4
+  - 6d.design.3_6
+  - 6d.design.3_5
+  - 6d.design.3_7
+- course_unit_id: w4-session1
+  method_refs:
+  - 6d.demo.4_1
+  - 6d.demo.4_2
+  - 6d.demo.4_3
+  - 6d.design.3_6
+  - 6d.demo.4_4
+  - 6d.demo.4_5
+- course_unit_id: w4-session2
+  method_refs:
+  - 6d.demo.4_3
+  - 6d.design.3_6
+  - 6d.demo.4_4
+  - 6d.demo.4_5
+- course_unit_id: w5-session1
+  method_refs:
+  - 6d.discover.1_2
+  - 6d.define.2_5
+  - 6d.design.3_6
+  - 6d.define.2_4
+  - 6d.demo.4_1
+  - 6d.demo.4_5
+- course_unit_id: w5-session2
+  method_refs:
+  - 6d.design.3_2
+  - 6d.design.3_6
+  - 6d.design.3_3
+  - 6d.demo.4_1
+  - 6d.demo.4_5
+- course_unit_id: w6-session1
+  method_refs:
+  - 6d.detect.5_1
+  - 6d.design.3_5
+  - 6d.detect.5_2
+  - 6d.demo.4_1
+  - 6d.detect.5_3
+  - 6d.demo.4_2
+- course_unit_id: w6-session2
+  method_refs:
+  - 6d.detect.5_4
+  - 6d.detect.5_5
+- course_unit_id: w7-session1
+  method_refs:
+  - 6d.drive.6_1
+  - 6d.drive.6_2
+- course_unit_id: w7-session2
+  method_refs:
+  - 6d.drive.6_3
+  - 6d.drive.6_4
+  - 6d.drive.6_5
+  - 6d.drive.6_6
+version: 22.0.0

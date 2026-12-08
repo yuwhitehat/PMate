@@ -1,0 +1,257 @@
+{
+  "schema_version": "aipm.knowledge.course-qa-set/v1",
+  "records": [
+    {
+      "qa_id": "qa.w6-session2.predicted.q01",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "独立评分和两两对比应该怎么选？",
+      "answer": "先写清决策问题：验收单版本是否达标用独立评分，候选版本选优用两两对比；两者不能混成同一个总分。",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P1",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "scoring-contract",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q02",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "Rubric 和 Grader 是一回事吗？",
+      "answer": "不是。Rubric 是每一档如何判断的标尺合同，Grader 是执行判断的人、规则或模型；换 Grader 不应偷偷改 Rubric。",
+      "answer_section_ids": [
+        "section:course.w6-session2.scoring-contract.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P2",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "scoring-contract",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q03",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "为什么先看硬门，再看平均分？",
+      "answer": "硬门代表不可被其他优点抵消的红线。红线失败时，平均分再高也不能把整批结果解释为可发布。",
+      "answer_section_ids": [
+        "section:course.w6-session2.report-and-bad-case.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P3",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "report-and-bad-case",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q04",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "Blocked 的 Case 能不能按零分算？",
+      "answer": "不能默认按零分。Blocked 先表示前置、环境、权限或证据不足，需要归因后再决定是否进入有效分母。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P4",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "calibration-and-review",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q05",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "Judge 自报 90% 置信度就等于 90% 正确率吗？",
+      "answer": "不等于。置信度只是人审路由信号，必须用人工结果、翻转率和冲突样本做校准。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P5",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "calibration-and-review",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q06",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "哪些结果才算当前有效分？",
+      "answer": "只有与冻结的 Case、证据、Rubric、Grader 版本一致，并完成必要复核、没有被后续裁决替代的记录，才能进入当前有效结果集。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P6",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "calibration-and-review",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q07",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "人审可以直接覆盖机器原分吗？",
+      "answer": "不应覆盖。保留原判断、复核判断、理由、操作者和时间，让当前有效结果通过引用产生，审计时仍能回看旧记录。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P7",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "calibration-and-review",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q08",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "Bad Case 聚类后为什么还要人审？",
+      "answer": "自动聚类只提供候选相似组；现象、证据缺口、评分器错误和产品根因可能混在一起，需要人审确认可行动的问题卡。",
+      "answer_section_ids": [
+        "section:course.w6-session2.report-and-bad-case.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P8",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "report-and-bad-case",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q09",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "评测报告给出 GO，就能自动发布吗？",
+      "answer": "不能。建议不等于批准，Workspace 不得自动发布；只有有权责任人的独立批准才能授权发布动作。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P9",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "release-recommendation",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q10",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "标准或 Judge 升版后要不要重跑？",
+      "answer": "要评估影响范围。凡是改变判定语义或有效结果的版本升级，都应冻结新版本、重评受影响数据，并保留新旧记录。",
+      "answer_section_ids": [
+        "section:course.w6-session2.calibration-and-review.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P10",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "calibration-and-review",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q11",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "报告里的分母为什么必须写清楚？",
+      "answer": "因为排除 Blocked、缺证或待审记录会改变结果。报告必须同时写总数、有效数、排除规则和原因，避免漂亮百分比掩盖覆盖缺口。",
+      "answer_section_ids": [
+        "section:course.w6-session2.report-and-bad-case.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P11",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "report-and-bad-case",
+      "routing_status": "resolved"
+    },
+    {
+      "qa_id": "qa.w6-session2.predicted.q12",
+      "course_unit_id": "w6-session2",
+      "qa_type": "teaching_predicted",
+      "question": "离线评测通过后还缺什么？",
+      "answer": "通常还缺真实业务证据、成本时延、合规与安全检查，以及有权责任人的批准；离线评测只是发布决策的一项输入。",
+      "answer_section_ids": [
+        "section:course.w6-session2.release-recommendation.s1"
+      ],
+      "answer_authority_ref": "articles/canonical.md",
+      "source_question_id": "P12",
+      "derived_from_qa_id": null,
+      "is_verbatim_question": false,
+      "editorial_changes": "依据正文理解断点补充；不声称来自真实课堂。",
+      "course_unit_version": "22.0.0",
+      "applicability_notes": "教学预测问答，不得冒充课堂提问。",
+      "routing_basis": "manual_topic_contract",
+      "routing_score": 900,
+      "routing_heading": "release-recommendation",
+      "routing_status": "resolved"
+    }
+  ]
+}

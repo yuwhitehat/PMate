@@ -1,0 +1,14 @@
+schema_version: aipm.skill-templates/v16
+owner_skill: six-d-design
+templates:
+  - {id: design-input-change, path: assets/templates/design-input-change.md.tpl, purpose: confirmed_input_and_change_protocol, canonical_owner: six-d-design, report_output: true}
+  - {id: product-form, path: assets/templates/product-form.md.tpl, purpose: product_form_choice_hypothesis_and_switch_condition, canonical_owner: six-d-design, report_output: true}
+  - {id: journey-flow, path: assets/templates/journey-flow.md.tpl, purpose: journey_and_key_flow, canonical_owner: six-d-design, report_output: true}
+  - {id: ai-use-case, path: assets/templates/ai-use-case.md.tpl, purpose: gt_ready_use_case, canonical_owner: six-d-design, report_output: true}
+  - {id: cui-response, path: assets/templates/cui-response.md.tpl, purpose: cui_response_state_and_data_contract, canonical_owner: six-d-design, report_output: true}
+  - {id: state-recovery, path: assets/templates/state-recovery.md.tpl, purpose: critical_state_and_recovery, canonical_owner: six-d-design, report_output: true}
+  - {id: capability-spec, path: assets/templates/capability-spec.md.tpl, purpose: implementation_ready_capability, canonical_owner: six-d-design, report_output: true}
+  - {id: prototype-package, path: assets/templates/prototype-package.md.tpl, purpose: clickable_behavior_prototype_and_walkthrough_evidence, canonical_owner: six-d-design, report_output: true}
+  - {id: product-evaluation, path: assets/templates/product-evaluation.md.tpl, purpose: product_level_result_process_and_trust_evaluation_plan, canonical_owner: six-d-design, report_output: true}
+  - {id: prd-package, path: assets/templates/prd-package.md.tpl, purpose: versioned_prd_assembly_and_traceability, canonical_owner: six-d-design, report_output: true}
+  - {id: design-handoff, path: assets/templates/design-handoff.md.tpl, purpose: owner_confirmed_demo_handoff, canonical_owner: six-d-design, report_output: true}

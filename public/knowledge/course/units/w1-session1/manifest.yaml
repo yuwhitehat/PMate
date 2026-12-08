@@ -1,0 +1,111 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w1-session1
+title: 开箱即用的 Agentic AI：从产品机会到 6D 开发流程
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/canonical.md
+  role: owner_article
+  source_id: course_owner_w1s1
+  source_sha256: 1603807efd4934c44bf46cdc4eb9aab099210f90297f7a845ec8c0c2717cdbda
+  runtime_sha256: 1603807efd4934c44bf46cdc4eb9aab099210f90297f7a845ec8c0c2717cdbda
+  projection_transform:
+    image_links_to_text: 0
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- owner_article
+- classroom_real
+- teaching_predicted
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 10
+  resolved: 9
+  knowledge_not_ready: 1
+projection_patches:
+- patch_id: w1s1-v15-clarify-minimum-artifact-and-toc-owner
+  status: bounded_supplement
+  authority: projection_patch
+  path: supplements/projection-patch.md
+  does_not_override_owner: true
+topics:
+- topic_id: agent-and-agentic-ai
+  keywords:
+  - Agent
+  - Agentic AI
+  - Workflow
+  - Skill
+  method_refs:
+  - 6d.discover.1_1
+  - 6d.design.3_2
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w1-session1.agent-and-agentic-ai.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 54
+- topic_id: six-d-entry
+  keywords:
+  - 6D
+  - Discover
+  - Define
+  - Design
+  method_refs:
+  - 6d.discover.1_5
+  - 6d.define.2_2
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w1-session1.six-d-entry.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 72
+- topic_id: human-ai-decision-boundary
+  keywords:
+  - 决策
+  - 证据
+  - Owner
+  - Gate
+  - 产品
+  method_refs:
+  - 6d.define.2_4
+  - 6d.define.2_5
+  primary_source_ref: articles/canonical.md
+  section_refs:
+  - section:course.w1-session1.human-ai-decision-boundary.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 27
+excluded_assets:
+- raw_asr
+- images
+- pptx
+- xlsx
+- zip
+- csv
+- internal_review
+- archive
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready

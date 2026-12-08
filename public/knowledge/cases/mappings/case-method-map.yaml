@@ -1,0 +1,15 @@
+schema_version: aipm.knowledge.case-method-map/v1
+relationship: application_only
+cases:
+  - case_id: case.w4s1.unique-ta
+    method_refs: [6d.discover.1_1, 6d.define.2_1, 6d.design.3_6, 6d.demo.4_1, 6d.demo.4_3, 6d.detect.5_1, 6d.detect.5_2, 6d.detect.5_3]
+    usage: [positive_example, evidence_boundary]
+  - case_id: case.w4s2.research-expert
+    method_refs: [6d.discover.1_1, 6d.define.2_1, 6d.design.3_6, 6d.demo.4_1, 6d.demo.4_3, 6d.demo.4_4, 6d.demo.4_5]
+    usage: [positive_example, incomplete_eval_boundary]
+  - case_id: case.w5s1.ai-pmo
+    method_refs: [6d.define.2_2, 6d.design.3_3, 6d.design.3_6, 6d.demo.4_1, 6d.demo.4_3, 6d.demo.4_4]
+    usage: [enterprise_collaboration_example, static_trial_boundary]
+  - case_id: case.w5s2.smart-advisor
+    method_refs: [6d.discover.1_4, 6d.define.2_4, 6d.design.3_6, 6d.demo.4_1, 6d.demo.4_2, 6d.demo.4_3, 6d.demo.4_4]
+    usage: [high_risk_example, version_boundary]

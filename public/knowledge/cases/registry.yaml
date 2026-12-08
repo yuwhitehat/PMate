@@ -1,0 +1,58 @@
+schema_version: aipm.knowledge.cases/v1
+domain_id: cases
+version: 22.0.0
+status: published
+authority: method_application
+case_schema_ref: schemas/case.schema.yaml
+case_method_map_ref: mappings/case-method-map.yaml
+topic_case_map_ref: mappings/topic-case-map.yaml
+section_index_ref: section-index.json
+checksum_ref: case-checksums.sha256
+not_ready_error: knowledge_not_ready
+counts: {cases_total: 4, published: 4}
+retrieval:
+  intent_gate: case_lookup
+  select_by: [case_id, topic_id, alias]
+  default_load: summary_only
+  min_sections: 1
+  max_sections: 3
+  max_assets_per_turn: 2
+  ordinary_pm_case_files_read: 0
+  whole_domain_default_load: forbidden
+  course_dependency: forbidden
+  historical_tree_fallback: forbidden
+  production_directory_fallback: forbidden
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+authority_policy:
+  defines_methodology: false
+  depends_on_course: false
+  contains_course_qa: false
+  case_facts_are_user_facts: false
+content_policy:
+  projection: sanitized_teaching_summary
+  copies_production_tree: false
+  contains_gt_or_oracle_answers: false
+  contains_unsanitized_records: false
+  contains_course_qa: false
+cases:
+  - case_id: case.w4s1.unique-ta
+    title: 独一无二的 TA
+    manifest_ref: w4s1-unique-ta/manifest.yaml
+    summary_ref: w4s1-unique-ta/case-card.md
+    status: published
+  - case_id: case.w4s2.research-expert
+    title: 调研专家
+    manifest_ref: w4s2-research-expert/manifest.yaml
+    summary_ref: w4s2-research-expert/case-card.md
+    status: published
+  - case_id: case.w5s1.ai-pmo
+    title: AI PMO
+    manifest_ref: w5s1-ai-pmo/manifest.yaml
+    summary_ref: w5s1-ai-pmo/case-card.md
+    status: published
+  - case_id: case.w5s2.smart-advisor
+    title: 智能投顾
+    manifest_ref: w5s2-smart-advisor/manifest.yaml
+    summary_ref: w5s2-smart-advisor/case-card.md
+    status: published

@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶推进法 收敛（范围收敛）"
+  short_description: "把机会证据收敛为唯一产品主线、最小完整版本（MVP）、边界和成功标准"
+  default_prompt: "用 $six-d-define 把当前证据收敛成最小但完整的产品版本（MVP）决策包。"

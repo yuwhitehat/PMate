@@ -1,0 +1,18 @@
+schema_version: aipm.skill.v15-template-mapping/v1
+owner_skill: six-d-detect
+source_contract: 18_AIPM_V15能力与模板新归属裁决_v3
+compatibility_policy: read_only_alias_no_double_write
+global_parity_status: integration_pending
+scope: {v15_total: 114, six_skill_owner_mapped: 101, integration_pending: 13}
+mappings:
+  - legacy_skill: detect-stage-guide
+    legacy_template_id: eval-plan-template
+    legacy_path: assets/templates/eval-plan-template.md
+    decision: split_migrate
+    target_ref: six-d-detect/assets/templates/evaluation-brief.md.tpl
+    target_refs:
+      - six-d-detect/assets/templates/evaluation-brief.md.tpl
+      - six-d-detect/assets/templates/dataset-plan.md.tpl
+      - six-d-detect/assets/templates/run-plan.md.tpl
+    rationale: split_object_dataset_and_runtime_configuration_with_derived_from
+  - {legacy_skill: detect-stage-guide, legacy_template_id: future-material-index-template, legacy_path: assets/templates/future-material-index-template.md, decision: merge_and_enhance, target_ref: six-d-detect/assets/templates/dataset-plan.md.tpl, rationale: preserve_source_parent_case_gt_review_readiness_and_snapshot}

@@ -1,0 +1,18 @@
+schema_version: aipm.knowledge.topic-case-map/v1
+topics:
+  - topic_id: case.unique-ta.memory-and-eval
+    case_id: case.w4s1.unique-ta
+    aliases: [独一无二的TA, 陪伴助手, 241条Case, 关系连续性]
+    section_refs: [case.w4s1.unique-ta.overview, case.w4s1.unique-ta.evidence]
+  - topic_id: case.research-expert.workflow
+    case_id: case.w4s2.research-expert
+    aliases: [调研专家, Deep Research, 双HTML, 37条GT]
+    section_refs: [case.w4s2.research-expert.overview, case.w4s2.research-expert.evidence]
+  - topic_id: case.ai-pmo.enterprise-delivery
+    case_id: case.w5s1.ai-pmo
+    aliases: [AI PMO, PMO助手, 飞书多维表格, 写后读回]
+    section_refs: [case.w5s1.ai-pmo.overview, case.w5s1.ai-pmo.evidence]
+  - topic_id: case.smart-advisor.high-risk-agent
+    case_id: case.w5s2.smart-advisor
+    aliases: [智能投顾, 个人投资决策助手, Version39, 计划不等于成交]
+    section_refs: [case.w5s2.smart-advisor.overview, case.w5s2.smart-advisor.evidence]

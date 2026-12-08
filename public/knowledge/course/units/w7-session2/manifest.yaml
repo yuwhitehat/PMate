@@ -1,0 +1,157 @@
+schema_version: aipm.knowledge.course-unit/v1
+course_unit_id: w7-session2
+title: Drive：上线后可观测与证据驱动迭代
+version: 22.0.0
+status: published
+intent_gate: course_qa
+authority: method_explanation
+defines_methodology: false
+case_dependency: forbidden
+canonical_bodies:
+- path: articles/illustrated-blog.md
+  role: illustrated_blog
+  source_id: course_owner_w7s2_illustrated_blog_v5
+  source_sha256: 8c61dac59ab81a95f5cbfd67e37f90797171bd3caab943102715a33c2502e80d
+  runtime_sha256: 86388d7f67d53cb9cbb7c234544171d9d67c8cd42206b2af240397d5becac706
+  projection_transform:
+    image_links_to_text: 30
+    absolute_paths_redacted: 0
+    local_links_unwrapped: 0
+    file_uri_removed: 0
+conflict_order:
+- illustrated_blog
+- classroom_real
+qa_sets:
+- qa_type: classroom_real
+  path: qa/classroom-real.json
+  count: 6
+  resolved: 6
+  knowledge_not_ready: 0
+projection_patches: []
+topics:
+- topic_id: problem-clues-and-sampling
+  keywords:
+  - 用户反馈
+  - 显式反馈
+  - 隐式线索
+  - 规则筛选
+  - 独立随机抽样
+  - 选择偏差
+  method_refs:
+  - 6d.drive.6_4
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session2.problem-clues-and-sampling.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: product-and-business-standards
+  keywords:
+  - 产品指标
+  - 业务指标
+  - 做成
+  - Use Case
+  - 分子
+  - 分母
+  method_refs:
+  - 6d.drive.6_3
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session2.product-and-business-standards.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: trace-evidence-processing
+  keywords:
+  - Session
+  - Trace
+  - Loop
+  - Span
+  - Event
+  - Log
+  - 标签记录
+  method_refs:
+  - 6d.drive.6_3
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session2.trace-evidence-processing.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: metric-trend-and-trace-case
+  keywords:
+  - Metric
+  - 趋势
+  - Trace
+  - 个案
+  - 切片
+  - 权威读回
+  method_refs:
+  - 6d.drive.6_3
+  - 6d.drive.6_4
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session2.metric-trend-and-trace-case.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: bad-case-to-controlled-next-version
+  keywords:
+  - Bad Case
+  - 根因假设
+  - 更新提案
+  - 修复集
+  - 保留集
+  - 安全集
+  - 变更包
+  method_refs:
+  - 6d.drive.6_4
+  - 6d.drive.6_5
+  - 6d.drive.6_6
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session2.bad-case-to-controlled-next-version.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 100
+- topic_id: w7s2-classroom-qa
+  keywords:
+  - 可观测需求
+  - 埋点
+  - 私有化
+  - 业务标签
+  - 微调
+  - LangSmith
+  - 6D
+  method_refs:
+  - 6d.drive.6_3
+  - 6d.drive.6_4
+  - 6d.drive.6_5
+  - 6d.drive.6_6
+  primary_source_ref: articles/illustrated-blog.md
+  section_refs:
+  - section:course.w7-session2.w7s2-classroom-qa.s1
+  routing_basis: explicit_heading_pattern+keyword_score
+  routing_score: 1000
+excluded_assets:
+- images
+- pptx
+- raw_asr
+- internal_review
+- credentials
+retrieval:
+  select_one_unit: true
+  select_one_topic: true
+  min_sections: 1
+  max_sections: 3
+  ordinary_pm_course_files_read: 0
+  broken_ref_result: knowledge_not_ready
+  hash_conflict_result: knowledge_not_ready
+  source_conflict_result: knowledge_not_ready
+  production_directory_fallback: forbidden
+  six_d_skill_fallback: forbidden
+  model_memory_fallback: forbidden
+source_validation:
+  all_required_before_publish: true
+  required_checks:
+  - source_hashes
+  - runtime_hashes
+  - topic_mapping
+  - section_refs
+  - qa_provenance
+  failure_result: knowledge_not_ready
