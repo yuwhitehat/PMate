@@ -532,6 +532,11 @@ async function dismissSaveReport() {
 
 // ===== 阶段推进（六阶推进法纪律：上一阶段有结论才允许进入下一阶段）=====
 const genStageReport = ref(true)   // 进阶段确认卡上的勾选项：同时生成阶段总结报告
+// 勾选项文案里的阶段短名 = 刚走完的阶段（报告总结的是它，不是即将进入的阶段）
+const doneStageShort = computed(() => {
+  const idx = STAGES.findIndex(s => s.id === cur.value?.stage)
+  return idx >= 0 ? (STAGES[idx].label || '').split('·')[0].trim() : ''
+})
 const stageReportBusy = ref(false) // 后台整理报告中
 
 // 后台整理阶段总结报告：不进对话流，基于项目全部对话历史直接产出 → 存入报告页
@@ -573,16 +578,27 @@ async function confirmAdvanceStage() {
   await stripActionsFromLastMsg(['advance_stage']) // 已确认：剥掉进阶段标记，防止刷新后卡片复活
   const st = pendingStage.value
   const proj = cur.value
+  // 报告总结的是"刚走完的阶段"（当前所处阶段），不是即将进入的阶段——
+  // 否则收敛收尾的报告会被标成"设计阶段总结"（ISS-33）
+  const doneStageMeta = STAGES.find(s => s.id === proj.stage) || st
   // 勾选了"生成阶段总结" → 先后台整理归档（失败不阻塞进阶段）
+  // 去重守卫：报告页已有同名阶段总结（如用户刚通过 ⯀入报告 卡归档过）→ 跳过重复生成（ISS-33）
   if (genStageReport.value) {
-    stageReportBusy.value = true
-    try {
-      const title = await generateStageReport(proj.id, proj.name, st)
-      await addMessage({ projectId: proj.id, role: 'assistant', content: `📋 已整理好阶段总结《${title}》并放入「报告」页，可随时下载。`, createdAt: Date.now() })
-    } catch (e) {
-      await addMessage({ projectId: proj.id, role: 'assistant', content: `⚠️ 阶段总结报告生成失败（${e.message}）。不影响进入新阶段，之后想生成随时说一声。`, createdAt: Date.now() })
-    } finally {
-      stageReportBusy.value = false
+    const dupTitle = `${proj.name}-${doneStageShort.value}阶段总结`
+    const dupCount = await db.reports.where('projectId').equals(proj.id)
+      .filter(r => r.title === dupTitle).count()
+    if (dupCount > 0) {
+      await addMessage({ projectId: proj.id, role: 'assistant', content: `📋 检测到报告页已有《${dupTitle}》，本次进入新阶段不再重复生成。`, createdAt: Date.now() })
+    } else {
+      stageReportBusy.value = true
+      try {
+        const title = await generateStageReport(proj.id, proj.name, doneStageMeta)
+        await addMessage({ projectId: proj.id, role: 'assistant', content: `📋 已整理好阶段总结《${title}》并放入「报告」页，可随时下载。`, createdAt: Date.now() })
+      } catch (e) {
+        await addMessage({ projectId: proj.id, role: 'assistant', content: `⚠️ 阶段总结报告生成失败（${e.message}）。不影响进入新阶段，之后想生成随时说一声。`, createdAt: Date.now() })
+      } finally {
+        stageReportBusy.value = false
+      }
     }
   }
   await db.projects.update(proj.id, {
@@ -687,7 +703,7 @@ async function dismissAdvanceStage() {
           <div class="kv"><span class="k">阶段说明：</span><span>{{ pendingStage.intro }}</span></div>
           <label class="kv gen-report-check">
             <input type="checkbox" v-model="genStageReport" :disabled="stageReportBusy" />
-            <span>进入前自动整理<b>《{{ cur?.name }}-{{ pendingStage.id.charAt(0).toUpperCase() + pendingStage.id.slice(1) }}阶段总结》</b>放入报告页</span>
+            <span>进入前自动整理<b>《{{ cur?.name }}-{{ doneStageShort }}阶段总结》</b>放入报告页</span>
           </label>
           <div class="note-actions">
             <button class="btn btn-sm btn-primary" :disabled="stageReportBusy" @click="confirmAdvanceStage">
